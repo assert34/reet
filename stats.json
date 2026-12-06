@@ -17,20 +17,20 @@
    "icon": "assets\\hood_customs\\pfp.png",
    "reports": 2,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 0,
-    "closed": 1,
-    "received": 1
+    "closed": 2,
+    "received": 2
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
      "reports": 2,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
-      "closed": 1,
-      "received": 1
+      "closed": 2,
+      "received": 2
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 2
@@ -12567,8 +12567,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 22:27:30",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 22:29:31"
   }
  ],
  "messages_analyzed": 131856,
@@ -12578,17 +12578,17 @@
  "reports_failed": 9,
  "last_report_time": "2026-12-06 22:27:30",
  "outcome_actioned": 295,
- "outcome_closed": 1346,
- "outcome_received": 1940,
+ "outcome_closed": 1347,
+ "outcome_received": 1941,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 22:27:44",
+ "saved_at": "2026-12-06 22:29:34",
  "summary": {
   "filed": 3735,
   "accepted": 295,
-  "denied": 1346,
+  "denied": 1347,
   "failed": 9,
-  "pending": 2085,
+  "pending": 2084,
   "accept_rate": 7.9,
-  "markdown": "## Reporter\n3,735 filed\n295 accepted · 1,346 denied · 9 failed\n-# 8% accepted"
+  "markdown": "## Reporter\n3,735 filed\n295 accepted · 1,347 denied · 9 failed\n-# 8% accepted"
  }
 }

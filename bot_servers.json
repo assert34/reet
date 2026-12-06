@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 01:31:20",
+ "updated_at": "2026-12-07 01:33:13",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -568,8 +568,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41355,
-   "reports": 99,
+   "member_count": 41356,
+   "reports": 103,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -729,7 +729,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 99
+     "reports": 103
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1032,7 +1032,12 @@
      "reports": 0
     },
     "1579277399412179084": {
-     "name": "bondritual's channel",
+     "name": "meowuu7293's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579279174919528479": {
+     "name": "wokd.'s channel",
      "type": "voice",
      "reports": 0
     }
@@ -2255,11 +2260,6 @@
      "type": "category",
      "reports": 0
     },
-    "1579240855343202416": {
-     "name": "georgina's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1578562984190410792": {
      "name": "・cmds",
      "type": "text",
@@ -2290,11 +2290,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579257090088763575": {
-     "name": "Limefnr's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1573349126555439174": {
      "name": "Join to Create",
      "type": "voice",
@@ -2312,11 +2307,6 @@
     },
     "1579270498003587153": {
      "name": "thc's channel",
-     "type": "voice",
-     "reports": 0
-    },
-    "1579273526936997929": {
-     "name": "paranoia's channel",
      "type": "voice",
      "reports": 0
     },
@@ -2423,6 +2413,11 @@
     "1578888938741825668": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579279199221457037": {
+     "name": "georgina's channel",
+     "type": "voice",
      "reports": 0
     }
    }

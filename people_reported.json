@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 60,
+   "reports": 62,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 23:02:50",
+   "last_report": "2026-12-06 23:07:39",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -813,6 +813,30 @@
      "filed_at": "2026-12-06 23:02:50",
      "status": "rejected",
      "responded_at": "2026-12-06 23:05:15"
+    },
+    {
+     "report_id": "1579242713956622508",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "if he dms me im raping you",
+     "message_id": "1575909677613711563",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575909677613711563",
+     "filed_at": "2026-12-06 23:06:44",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:07:26"
+    },
+    {
+     "report_id": "1579242942193860750",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga said grey MM",
+     "message_id": "1575806831287210056",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575806831287210056",
+     "filed_at": "2026-12-06 23:07:39",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -14078,5 +14102,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 23:05:53"
+ "updated_at": "2026-12-06 23:07:44"
 }

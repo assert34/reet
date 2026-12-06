@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 89,
+   "reports": 95,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 23:16:52",
+   "last_report": "2026-12-06 23:18:14",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -1027,8 +1027,8 @@
      "message_id": "1575309255941169213",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575309255941169213",
      "filed_at": "2026-12-06 23:14:51",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:16:27"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:18:42"
     },
     {
      "report_id": "1579244769928810660",
@@ -1063,8 +1063,8 @@
      "message_id": "1575308570088448183",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575308570088448183",
      "filed_at": "2026-12-06 23:15:17",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:16:27"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:18:44"
     },
     {
      "report_id": "1579244954985701557",
@@ -1087,8 +1087,8 @@
      "message_id": "1575308338298888193",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575308338298888193",
      "filed_at": "2026-12-06 23:15:42",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:16:27"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:18:44"
     },
     {
      "report_id": "1579245049420710080",
@@ -1099,8 +1099,8 @@
      "message_id": "1575308211827769511",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575308211827769511",
      "filed_at": "2026-12-06 23:16:01",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:16:27"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:18:42"
     },
     {
      "report_id": "1579245070907867148",
@@ -1123,8 +1123,8 @@
      "message_id": "1575306672983904349",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575306672983904349",
      "filed_at": "2026-12-06 23:16:25",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:42"
     },
     {
      "report_id": "1579245167448293449",
@@ -1135,8 +1135,8 @@
      "message_id": "1575305477993136194",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575305477993136194",
      "filed_at": "2026-12-06 23:16:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:44"
     },
     {
      "report_id": "1579245247697784984",
@@ -1147,8 +1147,8 @@
      "message_id": "1575086692153557003",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575086692153557003",
      "filed_at": "2026-12-06 23:16:48",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:42"
     },
     {
      "report_id": "1579245264072482878",
@@ -1159,8 +1159,80 @@
      "message_id": "1575085526610874379",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575085526610874379",
      "filed_at": "2026-12-06 23:16:52",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:44"
+    },
+    {
+     "report_id": "1579245367189573634",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1575084164963893300",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575084164963893300",
+     "filed_at": "2026-12-06 23:17:17",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:42"
+    },
+    {
+     "report_id": "1579245384348475494",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "hes in zors shitty guild",
+     "message_id": "1574853914145063014",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574853914145063014",
+     "filed_at": "2026-12-06 23:17:21",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:44"
+    },
+    {
+     "report_id": "1579245490447450232",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_coppa",
+     "content": "my name is victor im 1^^^^6 years old and i live in the USA and i play soccer !",
+     "message_id": "1574853679411101760",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574853679411101760",
+     "filed_at": "2026-12-06 23:17:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:42"
+    },
+    {
+     "report_id": "1579245505966383276",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "are you an idiot",
+     "message_id": "1574852225627463864",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574852225627463864",
+     "filed_at": "2026-12-06 23:17:50",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:44"
+    },
+    {
+     "report_id": "1579245592180162600",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@1414251132058079277> get him out of my dms faggot",
+     "message_id": "1574851991149215745",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574851991149215745",
+     "filed_at": "2026-12-06 23:18:10",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:42"
+    },
+    {
+     "report_id": "1579245607040851999",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@1544034034445979729> this nigga spammed his face in that gc",
+     "message_id": "1574848037056946277",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574848037056946277",
+     "filed_at": "2026-12-06 23:18:14",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:18:44"
     }
    ]
   },
@@ -14426,5 +14498,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 23:17:04"
+ "updated_at": "2026-12-06 23:18:54"
 }

@@ -14814,7 +14814,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1084142384100679796/d613ea5570c7907de44fd71de8b84a53.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:25:20",
    "last_report": "2026-12-07 01:25:20",
    "messages": [
@@ -14827,12 +14827,60 @@
      "message_id": "1579277586998100099",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579277586998100099",
      "filed_at": "2026-12-07 01:25:20",
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:28:30"
+    }
+   ]
+  },
+  "1579243935027691697": {
+   "username": "kimch0314",
+   "display_name": "kimch",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 01:28:15",
+   "last_report": "2026-12-07 01:28:15",
+   "messages": [
+    {
+     "report_id": "1579278329004036187",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "Do u able to send via crypto addy",
+     "message_id": "1579278322289086510",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579278322289086510",
+     "filed_at": "2026-12-07 01:28:15",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 01:26:14"
+     "responded_at": "2026-12-07 01:28:30"
+    }
+   ]
+  },
+  "1528241095891488778": {
+   "username": "sexiestbladeefan",
+   "display_name": "sexiestbladeefan",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:29:11",
+   "last_report": "2026-12-07 01:29:11",
+   "messages": [
+    {
+     "report_id": "1579278564338049145",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "I WILL RAPE UR LINE",
+     "message_id": "1579278558684254279",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579278558684254279",
+     "filed_at": "2026-12-07 01:29:11",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 45,
- "updated_at": "2026-12-07 01:27:31"
+ "count": 47,
+ "updated_at": "2026-12-07 01:29:21"
 }

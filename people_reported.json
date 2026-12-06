@@ -14562,7 +14562,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1009593540176793701/eb88cb0d487c566ddf6ab35532fca770.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:07:44",
    "last_report": "2026-12-07 01:07:44",
    "messages": [
@@ -14575,12 +14575,96 @@
      "message_id": "1579272370898862224",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579272370898862224",
      "filed_at": "2026-12-07 01:07:44",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:09:09"
+    }
+   ]
+  },
+  "1189763204860084234": {
+   "username": "b0sh_.",
+   "display_name": "Bosh",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 01:07:47",
+   "last_report": "2026-12-07 01:07:47",
+   "messages": [
+    {
+     "report_id": "1579273177111208007",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga u got one too",
+     "message_id": "1579272417732337686",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579272417732337686",
+     "filed_at": "2026-12-07 01:07:47",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:09:09"
+    }
+   ]
+  },
+  "1413366953631813642": {
+   "username": "asfjahfhj",
+   "display_name": "xx",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
+   "pfp": null,
+   "reports": 2,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 01:07:52",
+   "last_report": "2026-12-07 01:07:57",
+   "messages": [
+    {
+     "report_id": "1579273198568996965",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579272458668871806",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579272458668871806",
+     "filed_at": "2026-12-07 01:07:52",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:09:09"
+    },
+    {
+     "report_id": "1579273222212559048",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga we monstas",
+     "message_id": "1579272497814044756",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579272497814044756",
+     "filed_at": "2026-12-07 01:07:57",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:09:09"
+    }
+   ]
+  },
+  "1573022838992937111": {
+   "username": "79784773733792",
+   "display_name": "awake",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:09:22",
+   "last_report": "2026-12-07 01:09:22",
+   "messages": [
+    {
+     "report_id": "1579273578153779270",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "jewish negro",
+     "message_id": "1579273572722024592",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579252250084376707/1579273572722024592",
+     "filed_at": "2026-12-07 01:09:22",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 38,
- "updated_at": "2026-12-07 01:07:44"
+ "count": 41,
+ "updated_at": "2026-12-07 01:09:36"
 }

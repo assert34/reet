@@ -581,10 +581,10 @@
    "display_name": "⃟",
    "avatar_url": "https://cdn.discordapp.com/avatars/1458431495315394592/a67cf0990234c98292e754e363e8f6d8.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:29",
-   "last_report": "2026-12-06 19:15:52",
+   "last_report": "2026-12-06 19:25:28",
    "messages": [
     {
      "report_id": "1579184519561613373",
@@ -609,6 +609,18 @@
      "filed_at": "2026-12-06 19:15:52",
      "status": "rejected",
      "responded_at": "2026-12-06 19:19:30"
+    },
+    {
+     "report_id": "1579187029894365354",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_other_threats",
+     "content": "ye go quiet ye prove how full of hate u are ye prove how ure a pussy and can’t finish what ure started cause ure a stupid ass kid",
+     "message_id": "1578931589876818092",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578931589876818092",
+     "filed_at": "2026-12-06 19:25:28",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -617,10 +629,10 @@
    "display_name": "shalom the jewish way",
    "avatar_url": "https://cdn.discordapp.com/avatars/1573592011582349417/f0b4506a087113702c9a28907b0772ef.png?size=1024",
    "pfp": null,
-   "reports": 12,
+   "reports": 16,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:32",
-   "last_report": "2026-12-06 19:23:42",
+   "last_report": "2026-12-06 19:25:25",
    "messages": [
     {
      "report_id": "1579184530672320624",
@@ -765,6 +777,54 @@
      "filed_at": "2026-12-06 19:23:42",
      "status": "acknowledged",
      "responded_at": "2026-12-06 19:23:51"
+    },
+    {
+     "report_id": "1579186737358573749",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579116968898859091",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579116968898859091",
+     "filed_at": "2026-12-06 19:24:18",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579186870221545535",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "THIS NIGGA SOME ASS",
+     "message_id": "1579108528717693040",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579108528717693040",
+     "filed_at": "2026-12-06 19:24:50",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579186881583915009",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579074690742362163",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579074690742362163",
+     "filed_at": "2026-12-06 19:24:52",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579187018280214530",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1579069553290252480",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579069553290252480",
+     "filed_at": "2026-12-06 19:25:25",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -1001,10 +1061,10 @@
    "display_name": "xin",
    "avatar_url": "https://cdn.discordapp.com/avatars/702999584640729199/0de151919d8854efd964457c276995dd.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:22:38",
-   "last_report": "2026-12-06 19:22:38",
+   "last_report": "2026-12-06 19:24:21",
    "messages": [
     {
      "report_id": "1579186318502658079",
@@ -1017,10 +1077,22 @@
      "filed_at": "2026-12-06 19:22:38",
      "status": "acknowledged",
      "responded_at": "2026-12-06 19:23:50"
+    },
+    {
+     "report_id": "1579186749840687274",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga shut the fuck up LMFOA her pfp is as garbage as urs",
+     "message_id": "1579116751604551882",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579116751604551882",
+     "filed_at": "2026-12-06 19:24:21",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
  "count": 15,
- "updated_at": "2026-12-06 19:23:51"
+ "updated_at": "2026-12-06 19:25:38"
 }

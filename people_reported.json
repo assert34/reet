@@ -351,12 +351,12 @@
   "1455949180970336399": {
    "username": "needlecalifornia",
    "display_name": "nenas soul stealer",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1455949180970336399/55ceae8b144ec294abc0008de6c9d224.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1455949180970336399/4087f27d81e2a3ac74f8624d47d05bda.png?size=1024",
    "pfp": "assets\\people\\needlecalifornia\\pfp.png",
-   "reports": 4,
+   "reports": 5,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:11:12",
-   "last_report": "2026-12-06 19:11:50",
+   "last_report": "2026-12-06 19:34:21",
    "messages": [
     {
      "report_id": "1579183442812211373",
@@ -405,6 +405,18 @@
      "filed_at": "2026-12-06 19:11:50",
      "status": "acknowledged",
      "responded_at": "2026-12-06 19:12:21"
+    },
+    {
+     "report_id": "1579189266368569447",
+     "server": "DM",
+     "channel": "<-- kyra",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "annoying ass nigga",
+     "message_id": "1578675770077749401",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578675770077749401",
+     "filed_at": "2026-12-06 19:34:21",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:29"
     }
    ]
   },
@@ -641,10 +653,10 @@
    "display_name": "shalom the jewish way",
    "avatar_url": "https://cdn.discordapp.com/avatars/1573592011582349417/f0b4506a087113702c9a28907b0772ef.png?size=1024",
    "pfp": null,
-   "reports": 26,
+   "reports": 30,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:32",
-   "last_report": "2026-12-06 19:32:09",
+   "last_report": "2026-12-06 19:33:49",
    "messages": [
     {
      "report_id": "1579184530672320624",
@@ -931,8 +943,8 @@
      "message_id": "1578713821412065393",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578713821412065393",
      "filed_at": "2026-12-06 19:31:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:32:21"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:34:31"
     },
     {
      "report_id": "1579188701089632376",
@@ -943,8 +955,8 @@
      "message_id": "1578713622346203187",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578713622346203187",
      "filed_at": "2026-12-06 19:32:06",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:32:21"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:34:29"
     },
     {
      "report_id": "1579188712984674314",
@@ -955,8 +967,56 @@
      "message_id": "1578712060055785634",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578712060055785634",
      "filed_at": "2026-12-06 19:32:09",
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:34:31"
+    },
+    {
+     "report_id": "1579188970653491370",
+     "server": "DM",
+     "channel": "?",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1578700597949890594",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578700597949890594",
+     "filed_at": "2026-12-06 19:33:10",
      "status": "acknowledged",
-     "responded_at": "2026-12-06 19:32:21"
+     "responded_at": "2026-12-06 19:34:29"
+    },
+    {
+     "report_id": "1579188984851071147",
+     "server": "DM",
+     "channel": "?",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas think they funny w their ai reporter bro",
+     "message_id": "1578698859989831761",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578698859989831761",
+     "filed_at": "2026-12-06 19:33:14",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:31"
+    },
+    {
+     "report_id": "1579189122055147612",
+     "server": "DM",
+     "channel": "?",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "dumb nigga",
+     "message_id": "1578698330240851979",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578698330240851979",
+     "filed_at": "2026-12-06 19:33:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:29"
+    },
+    {
+     "report_id": "1579189134235537490",
+     "server": "DM",
+     "channel": "<-- kyra",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i js know this nigga gets pushed around in school",
+     "message_id": "1578677768239972414",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578677768239972414",
+     "filed_at": "2026-12-06 19:33:49",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:31"
     }
    ]
   },
@@ -1038,7 +1098,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1550652788545949779/089069dc64ea49b30cca9ec73403b4ca.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-06 19:15:49",
    "last_report": "2026-12-06 19:31:35",
    "messages": [
@@ -1063,8 +1123,8 @@
      "message_id": "1578714768896692246",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578714768896692246",
      "filed_at": "2026-12-06 19:31:35",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:32:21"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:34:31"
     }
    ]
   },
@@ -1315,8 +1375,8 @@
      "message_id": "1578700738018672731",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578700738018672731",
      "filed_at": "2026-12-06 19:32:41",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:31"
     }
    ]
   },
@@ -1362,7 +1422,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1162754748244574268/a1742bd59fef8cfa3d8c2b2e69f4606c.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-06 19:32:37",
    "last_report": "2026-12-06 19:32:37",
    "messages": [
@@ -1375,12 +1435,36 @@
      "message_id": "1578710752527786087",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578710752527786087",
      "filed_at": "2026-12-06 19:32:37",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:29"
+    }
+   ]
+  },
+  "944860355539116063": {
+   "username": "btclarp9e7nqz0f3e8",
+   "display_name": "koi no yokan",
+   "avatar_url": "https://cdn.discordapp.com/avatars/944860355539116063/0a3b437b52457eab4cb2a4a986c9c444.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-06 19:34:24",
+   "last_report": "2026-12-06 19:34:24",
+   "messages": [
+    {
+     "report_id": "1579189278339235840",
+     "server": "DM",
+     "channel": "<-- kyra",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "stfu nigga wytb",
+     "message_id": "1578644360411746457",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578644360411746457",
+     "filed_at": "2026-12-06 19:34:24",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:34:31"
     }
    ]
   }
  },
- "count": 17,
- "updated_at": "2026-12-06 19:32:46"
+ "count": 18,
+ "updated_at": "2026-12-06 19:34:38"
 }

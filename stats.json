@@ -1,86 +1,6 @@
 {
- "servers": {
-  "1534414814007267399": {
-   "name": "avengers drop",
-   "icon": null,
-   "reports": 3,
-   "statuses": {
-    "pending": 1,
-    "actioned": 1,
-    "closed": 1,
-    "received": 0
-   },
-   "channels": {
-    "1576703718965911642": {
-     "name": "You're both crackheads",
-     "reports": 2,
-     "statuses": {
-      "pending": 0,
-      "actioned": 1,
-      "closed": 1,
-      "received": 0
-     },
-     "reasons": {
-      "threatening_behavior": 1,
-      "sub_other_threats": 1
-     },
-     "last_report": "2026-12-06 05:01:08"
-    },
-    "1578581854288740374": {
-     "name": "general",
-     "reports": 1,
-     "statuses": {
-      "pending": 1,
-      "actioned": 0,
-      "closed": 0,
-      "received": 0
-     },
-     "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 1
-     },
-     "last_report": "2026-12-06 05:01:08"
-    }
-   }
-  }
- },
- "reports": [
-  {
-   "id": "90042",
-   "server_id": "1534414814007267399",
-   "server": "avengers drop",
-   "channel_id": "1576703718965911642",
-   "channel": "You're both crackheads",
-   "reason": "threatening_behavior",
-   "confidence": 0.9,
-   "filed_at": "2026-12-06 05:01:08",
-   "status": "closed",
-   "responded_at": "2026-12-06 05:01:08"
-  },
-  {
-   "id": "90042",
-   "server_id": "1534414814007267399",
-   "server": "avengers drop",
-   "channel_id": "1576703718965911642",
-   "channel": "You're both crackheads",
-   "reason": "sub_other_threats",
-   "confidence": 0.9,
-   "filed_at": "2026-12-06 05:01:08",
-   "status": "pending",
-   "responded_at": null
-  },
-  {
-   "id": "90074",
-   "server_id": "1534414814007267399",
-   "server": "avengers drop",
-   "channel_id": "1578581854288740374",
-   "channel": "general",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.9,
-   "filed_at": "2026-12-06 05:01:08",
-   "status": "pending",
-   "responded_at": null
-  }
- ],
+ "servers": {},
+ "reports": [],
  "messages_analyzed": 69819,
  "violations_found": 2546,
  "reports_queued": 2546,
@@ -91,5 +11,5 @@
  "outcome_closed": 438,
  "outcome_received": 502,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 05:01:08"
+ "saved_at": "2026-12-06 05:01:17"
 }

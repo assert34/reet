@@ -15041,10 +15041,10 @@
    "display_name": "://",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
    "pfp": null,
-   "reports": 6,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:35:09",
-   "last_report": "2026-12-07 01:38:29",
+   "last_report": "2026-12-07 01:40:55",
    "messages": [
     {
      "report_id": "1579280065169203281",
@@ -15117,6 +15117,18 @@
      "filed_at": "2026-12-07 01:38:29",
      "status": "acknowledged",
      "responded_at": "2026-12-07 01:40:14"
+    },
+    {
+     "report_id": "1579281516494590053",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "js in the chair watching us bitch its slut",
+     "message_id": "1579281510228557867",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579281510228557867",
+     "filed_at": "2026-12-07 01:40:55",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -15146,5 +15158,5 @@
   }
  },
  "count": 52,
- "updated_at": "2026-12-07 01:40:29"
+ "updated_at": "2026-12-07 01:45:14"
 }

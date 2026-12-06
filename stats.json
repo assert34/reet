@@ -490,9 +490,9 @@
   "dm": {
    "name": "Direct Messages",
    "icon": null,
-   "reports": 70,
+   "reports": 77,
    "statuses": {
-    "pending": 1,
+    "pending": 8,
     "actioned": 0,
     "closed": 51,
     "received": 69
@@ -500,22 +500,22 @@
    "channels": {
     "1576703718965911642": {
      "name": "Why this random block me",
-     "reports": 70,
+     "reports": 77,
      "statuses": {
-      "pending": 1,
+      "pending": 8,
       "actioned": 0,
       "closed": 51,
       "received": 69
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 56,
+      "sub_racist_or_discriminatory_language_or_imagery": 62,
       "sub_other_threats": 9,
       "sub_self_harm_encouragement": 1,
       "sub_icaam": 2,
       "threatening_behavior": 1,
-      "sub_csam": 1
+      "sub_csam": 2
      },
-     "last_report": "2026-12-06 19:32:37"
+     "last_report": "2026-12-06 19:34:24"
     }
    }
   }
@@ -1684,26 +1684,110 @@
    "filed_at": "2026-12-06 19:32:37",
    "status": "pending",
    "responded_at": null
+  },
+  {
+   "id": "1579188845629669501",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_csam",
+   "confidence": 0.97,
+   "filed_at": "2026-12-06 19:32:41",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579188970653491370",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:33:10",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579188984851071147",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:33:14",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579189122055147612",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:33:46",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579189134235537490",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:33:49",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579189266368569447",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:34:21",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579189278339235840",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:34:24",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 100769,
+ "messages_analyzed": 100818,
  "violations_found": 4535,
  "reports_queued": 4535,
- "reports_filed": 2290,
+ "reports_filed": 2297,
  "reports_failed": 8,
- "last_report_time": "2026-12-06 19:32:37",
+ "last_report_time": "2026-12-06 19:34:24",
  "outcome_actioned": 183,
  "outcome_closed": 500,
  "outcome_received": 606,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 19:32:38",
+ "saved_at": "2026-12-06 19:34:27",
  "summary": {
-  "filed": 2290,
+  "filed": 2297,
   "accepted": 183,
   "denied": 500,
   "failed": 8,
-  "pending": 1599,
-  "accept_rate": 7.99,
-  "markdown": "## Reporter\n2,290 filed\n183 accepted · 500 denied · 8 failed\n-# 8% accepted"
+  "pending": 1606,
+  "accept_rate": 7.97,
+  "markdown": "## Reporter\n2,297 filed\n183 accepted · 500 denied · 8 failed\n-# 8% accepted"
  }
 }

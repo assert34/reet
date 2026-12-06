@@ -90,7 +90,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
    "reports": 102,
-   "status": "acknowledged",
+   "status": "suspended",
    "first_report": "2026-12-06 19:10:38",
    "last_report": "2026-12-06 23:21:12",
    "messages": [
@@ -1051,8 +1051,8 @@
      "message_id": "1575308511762579479",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575308511762579479",
      "filed_at": "2026-12-06 23:15:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:16:27"
+     "status": "suspended",
+     "responded_at": "2026-12-06 23:23:11"
     },
     {
      "report_id": "1579244969804308531",
@@ -1243,8 +1243,8 @@
      "message_id": "1574731396058972241",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574731396058972241",
      "filed_at": "2026-12-06 23:19:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:20:59"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:23:12"
     },
     {
      "report_id": "1579246083773566979",
@@ -1255,8 +1255,8 @@
      "message_id": "1574729355496525959",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574729355496525959",
      "filed_at": "2026-12-06 23:20:08",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:20:56"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:23:11"
     },
     {
      "report_id": "1579246167773020200",
@@ -1267,8 +1267,8 @@
      "message_id": "1574729266489331765",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574729266489331765",
      "filed_at": "2026-12-06 23:20:27",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:20:59"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:23:12"
     },
     {
      "report_id": "1579246186982932500",
@@ -1279,8 +1279,8 @@
      "message_id": "1574728467667353601",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574728467667353601",
      "filed_at": "2026-12-06 23:20:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:20:56"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:23:11"
     },
     {
      "report_id": "1579246356512636988",
@@ -1291,8 +1291,8 @@
      "message_id": "1574705065506381865",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574705065506381865",
      "filed_at": "2026-12-06 23:21:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:23:12"
     }
    ]
   },
@@ -14558,5 +14558,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 23:22:34"
+ "updated_at": "2026-12-06 23:24:24"
 }

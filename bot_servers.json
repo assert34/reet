@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 01:17:08",
+ "updated_at": "2026-12-07 01:18:59",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -568,7 +568,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41354,
+   "member_count": 41353,
    "reports": 94,
    "channels": {
     "1391711444860407929": {
@@ -1937,6 +1937,11 @@
     "1572136878554091592": {
      "name": "$",
      "type": "category",
+     "reports": 0
+    },
+    "1579275550558519377": {
+     "name": "Enforcer™ 速's room",
+     "type": "voice",
      "reports": 0
     }
    }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 22:26:09",
+ "updated_at": "2026-12-06 22:27:59",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -564,7 +564,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41328,
-   "reports": 1,
+   "reports": 2,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -724,7 +724,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 1
+     "reports": 2
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1480,11 +1480,6 @@
     },
     "1578905868836147472": {
      "name": "___hidden___",
-     "type": "voice",
-     "reports": 0
-    },
-    "1579223166512009327": {
-     "name": ";('s channel",
      "type": "voice",
      "reports": 0
     }
@@ -2360,11 +2355,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579224820544045159": {
-     "name": "shirrs's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1577711598821449920": {
      "name": "・polls",
      "type": "text",
@@ -2468,6 +2458,11 @@
     "1579232141043040326": {
      "name": "・gift",
      "type": "text",
+     "reports": 0
+    },
+    "1579232547932733470": {
+     "name": "shirrs's channel",
+     "type": "voice",
      "reports": 0
     }
    }

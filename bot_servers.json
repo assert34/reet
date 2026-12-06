@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 23:09:41",
+ "updated_at": "2026-12-06 23:11:31",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -563,8 +563,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41334,
-   "reports": 50,
+   "member_count": 41333,
+   "reports": 54,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -714,7 +714,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 50
+     "reports": 54
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1133,6 +1133,11 @@
      "name": "stage",
      "type": "stage_voice",
      "reports": 0
+    },
+    "1579243631649235026": {
+     "name": "war's Channel",
+     "type": "voice",
+     "reports": 0
     }
    }
   },
@@ -1209,16 +1214,6 @@
     },
     "1579240355889549352": {
      "name": "txt",
-     "type": "text",
-     "reports": 0
-    },
-    "1579242796290801744": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579243346545614989": {
-     "name": "___hidden___",
      "type": "text",
      "reports": 0
     }
@@ -1686,11 +1681,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579241498912755892": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1579243156329865347": {
      "name": "___hidden___",
      "type": "text",
@@ -1701,7 +1691,7 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1316,
+   "member_count": 1317,
    "reports": 0,
    "channels": {
     "1569405604487897108": {
@@ -2316,7 +2306,7 @@
      "reports": 0
     },
     "1579238193260138597": {
-     "name": "goombaaaaaaaaaaaaaaa's channel",
+     "name": "Slufa's channel",
      "type": "voice",
      "reports": 0
     },
@@ -2462,6 +2452,11 @@
     },
     "1579243428112240640": {
      "name": "msdbs pork❤️❤️'s channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579243904061145130": {
+     "name": "x's channel",
      "type": "voice",
      "reports": 0
     }

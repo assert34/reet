@@ -19,7 +19,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 45,
+    "closed": 47,
     "received": 48
    },
    "channels": {
@@ -29,7 +29,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 45,
+      "closed": 47,
       "received": 48
      },
      "reasons": {
@@ -12559,8 +12559,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 23:02:01",
-   "status": "received",
-   "responded_at": "2026-12-06 23:03:02"
+   "status": "closed",
+   "responded_at": "2026-12-06 23:05:16"
   },
   {
    "id": "1579241732795801683",
@@ -12571,28 +12571,28 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 23:02:50",
-   "status": "received",
-   "responded_at": "2026-12-06 23:03:03"
+   "status": "closed",
+   "responded_at": "2026-12-06 23:05:15"
   }
  ],
- "messages_analyzed": 132789,
+ "messages_analyzed": 132794,
  "violations_found": 6555,
  "reports_queued": 6555,
  "reports_filed": 3783,
  "reports_failed": 9,
  "last_report_time": "2026-12-06 23:02:50",
  "outcome_actioned": 299,
- "outcome_closed": 1394,
+ "outcome_closed": 1396,
  "outcome_received": 1989,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 23:03:56",
+ "saved_at": "2026-12-06 23:05:46",
  "summary": {
   "filed": 3783,
   "accepted": 299,
-  "denied": 1394,
+  "denied": 1396,
   "failed": 9,
-  "pending": 2081,
+  "pending": 2079,
   "accept_rate": 7.9,
-  "markdown": "## Reporter\n3,783 filed\n299 accepted · 1,394 denied · 9 failed\n-# 8% accepted"
+  "markdown": "## Reporter\n3,783 filed\n299 accepted · 1,396 denied · 9 failed\n-# 8% accepted"
  }
 }

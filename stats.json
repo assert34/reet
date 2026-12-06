@@ -494,7 +494,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 111,
-    "closed": 895,
+    "closed": 896,
     "received": 1401
    },
    "channels": {
@@ -504,7 +504,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 111,
-      "closed": 892,
+      "closed": 893,
       "received": 1398
      },
      "reasons": {
@@ -1416,8 +1416,8 @@
    "reason": "sub_icaam",
    "confidence": 0.92,
    "filed_at": "2026-12-06 20:38:19",
-   "status": "received",
-   "responded_at": "2026-12-06 20:39:28"
+   "status": "closed",
+   "responded_at": "2026-12-06 22:15:34"
   },
   {
    "id": "1579205378506367026",
@@ -12563,17 +12563,17 @@
  "reports_failed": 8,
  "last_report_time": "2026-12-06 21:46:37",
  "outcome_actioned": 295,
- "outcome_closed": 1344,
+ "outcome_closed": 1345,
  "outcome_received": 1939,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 22:14:56",
+ "saved_at": "2026-12-06 22:17:33",
  "summary": {
   "filed": 3733,
   "accepted": 295,
-  "denied": 1344,
+  "denied": 1345,
   "failed": 8,
-  "pending": 2086,
+  "pending": 2085,
   "accept_rate": 7.9,
-  "markdown": "## Reporter\n3,733 filed\n295 accepted · 1,344 denied · 8 failed\n-# 8% accepted"
+  "markdown": "## Reporter\n3,733 filed\n295 accepted · 1,345 denied · 8 failed\n-# 8% accepted"
  }
 }

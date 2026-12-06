@@ -490,35 +490,35 @@
   "dm": {
    "name": "Direct Messages",
    "icon": null,
-   "reports": 730,
+   "reports": 753,
    "statuses": {
-    "pending": 23,
-    "actioned": 20,
-    "closed": 234,
-    "received": 692
+    "pending": 9,
+    "actioned": 27,
+    "closed": 258,
+    "received": 730
    },
    "channels": {
     "1576703718965911642": {
      "name": "Why this random block me",
-     "reports": 727,
+     "reports": 750,
      "statuses": {
-      "pending": 23,
-      "actioned": 20,
-      "closed": 231,
-      "received": 689
+      "pending": 9,
+      "actioned": 27,
+      "closed": 255,
+      "received": 727
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 580,
-      "sub_other_threats": 94,
+      "sub_racist_or_discriminatory_language_or_imagery": 600,
+      "sub_other_threats": 96,
       "sub_self_harm_encouragement": 2,
       "sub_icaam": 5,
       "threatening_behavior": 25,
-      "sub_csam": 14,
+      "sub_csam": 15,
       "sub_ncp": 5,
       "sub_other_cybercrime": 1,
       "sub_glorifying_violence": 1
      },
-     "last_report": "2026-12-06 20:48:10"
+     "last_report": "2026-12-06 20:49:31"
     },
     "1577843116474368141": {
      "name": "1577843116474368141",
@@ -6753,8 +6753,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 20:30:59",
-   "status": "received",
-   "responded_at": "2026-12-06 20:32:29"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:50"
   },
   {
    "id": "1579203528818430147",
@@ -7737,8 +7737,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:36:09",
-   "status": "received",
-   "responded_at": "2026-12-06 20:37:04"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:52"
   },
   {
    "id": "1579204831002763356",
@@ -7761,8 +7761,8 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-06 20:36:14",
-   "status": "received",
-   "responded_at": "2026-12-06 20:37:04"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:53"
   },
   {
    "id": "1579205209698336848",
@@ -7773,8 +7773,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:37:42",
-   "status": "received",
-   "responded_at": "2026-12-06 20:39:29"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:55"
   },
   {
    "id": "1579205226412638379",
@@ -7785,8 +7785,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:37:46",
-   "status": "received",
-   "responded_at": "2026-12-06 20:39:29"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:56"
   },
   {
    "id": "1579205243147911200",
@@ -7893,8 +7893,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:38:23",
-   "status": "received",
-   "responded_at": "2026-12-06 20:39:28"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:53"
   },
   {
    "id": "1579205394528739539",
@@ -7917,8 +7917,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:38:30",
-   "status": "received",
-   "responded_at": "2026-12-06 20:39:28"
+   "status": "actioned",
+   "responded_at": "2026-12-06 20:48:54"
   },
   {
    "id": "1579205428267589796",
@@ -9033,8 +9033,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:45:15",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207119302033459",
@@ -9045,8 +9045,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:17",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207129472962692",
@@ -9057,8 +9057,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:20",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207139140833290",
@@ -9069,8 +9069,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:45:22",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207148682875092",
@@ -9081,8 +9081,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:24",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207162662490252",
@@ -9093,8 +9093,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:28",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207173437919323",
@@ -9105,8 +9105,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:31",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207188784750822",
@@ -9117,8 +9117,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:34",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207198683172975",
@@ -9129,8 +9129,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:36",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207207738802239",
@@ -9141,8 +9141,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.8,
    "filed_at": "2026-12-06 20:45:38",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207216878194882",
@@ -9153,8 +9153,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:45:41",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207227716411514",
@@ -9165,8 +9165,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:45:43",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207240160776283",
@@ -9177,8 +9177,8 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-06 20:45:46",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:42"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:48:59"
   },
   {
    "id": "1579207318799913003",
@@ -9189,8 +9189,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:05",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207330099109919",
@@ -9201,8 +9201,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:07",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207342225100971",
@@ -9213,8 +9213,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:10",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207354199703583",
@@ -9225,8 +9225,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:13",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207365855674368",
@@ -9237,8 +9237,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:16",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207378266497126",
@@ -9249,8 +9249,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:19",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207390090363001",
@@ -9261,8 +9261,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 20:46:22",
-   "status": "received",
-   "responded_at": "2026-12-06 20:46:30"
+   "status": "closed",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207401687486494",
@@ -9273,8 +9273,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:25",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207413423407286",
@@ -9285,8 +9285,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:27",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207424064098337",
@@ -9297,8 +9297,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:30",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207435695034399",
@@ -9309,8 +9309,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:33",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207447460188343",
@@ -9321,8 +9321,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:36",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207458587676814",
@@ -9333,8 +9333,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:38",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207468758868069",
@@ -9345,8 +9345,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:41",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207487511330889",
@@ -9357,8 +9357,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:45",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207499045937222",
@@ -9369,8 +9369,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:48",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207509313454281",
@@ -9381,8 +9381,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:50",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207521644585071",
@@ -9393,8 +9393,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:53",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207533153886308",
@@ -9405,8 +9405,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:56",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207545363370086",
@@ -9417,8 +9417,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:46:59",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:03"
   },
   {
    "id": "1579207643531190353",
@@ -9429,8 +9429,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:22",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207660153348186",
@@ -9441,8 +9441,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:47:26",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207672446849074",
@@ -9453,8 +9453,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 20:47:29",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207685142880307",
@@ -9465,8 +9465,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:32",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207696991789076",
@@ -9477,8 +9477,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:35",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207709688070275",
@@ -9489,8 +9489,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:38",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207721930989760",
@@ -9501,8 +9501,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:41",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:07"
   },
   {
    "id": "1579207733746475059",
@@ -9513,8 +9513,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:44",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207748103577600",
@@ -9525,8 +9525,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:47",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207761332277289",
@@ -9537,8 +9537,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:50",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207773600878622",
@@ -9549,8 +9549,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:53",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207786200441033",
@@ -9561,8 +9561,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:56",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207796992512160",
@@ -9573,8 +9573,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:47:59",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207808530915490",
@@ -9585,8 +9585,8 @@
    "reason": "sub_csam",
    "confidence": 0.97,
    "filed_at": "2026-12-06 20:48:02",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207819012477181",
@@ -9597,8 +9597,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:48:04",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207830462930954",
@@ -9609,8 +9609,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:48:07",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
   },
   {
    "id": "1579207843272196096",
@@ -9621,28 +9621,304 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 20:48:10",
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
+  },
+  {
+   "id": "1579207854378713219",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:13",
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
+  },
+  {
+   "id": "1579207865993011300",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:15",
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
+  },
+  {
+   "id": "1579207877472821459",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:18",
+   "status": "received",
+   "responded_at": "2026-12-06 20:49:06"
+  },
+  {
+   "id": "1579207962226851961",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:38",
+   "status": "received",
+   "responded_at": "2026-12-06 20:48:54"
+  },
+  {
+   "id": "1579207973287235736",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 20:48:41",
+   "status": "received",
+   "responded_at": "2026-12-06 20:48:54"
+  },
+  {
+   "id": "1579207985039941652",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:44",
+   "status": "received",
+   "responded_at": "2026-12-06 20:48:54"
+  },
+  {
+   "id": "1579207995466973234",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:46",
+   "status": "received",
+   "responded_at": "2026-12-06 20:48:54"
+  },
+  {
+   "id": "1579208005684166696",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:48",
+   "status": "received",
+   "responded_at": "2026-12-06 20:48:54"
+  },
+  {
+   "id": "1579208016698413126",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:51",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208028857827449",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.86,
+   "filed_at": "2026-12-06 20:48:54",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208040157151263",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:57",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208051066413240",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:48:59",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208061329871054",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:02",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208076098146355",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_csam",
+   "confidence": 0.97,
+   "filed_at": "2026-12-06 20:49:06",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208090673352755",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:09",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208101930868857",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:11",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208113171730452",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:14",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208123892113418",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:17",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208134956949697",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:19",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208145421606923",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 20:49:22",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208159153754173",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.86,
+   "filed_at": "2026-12-06 20:49:25",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208171816357920",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:28",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579208182683934742",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 20:49:31",
    "status": "pending",
    "responded_at": null
   }
  ],
- "messages_analyzed": 131551,
+ "messages_analyzed": 131552,
  "violations_found": 6506,
  "reports_queued": 6506,
- "reports_filed": 2950,
+ "reports_filed": 2973,
  "reports_failed": 8,
- "last_report_time": "2026-12-06 20:48:10",
- "outcome_actioned": 203,
- "outcome_closed": 683,
- "outcome_received": 1229,
+ "last_report_time": "2026-12-06 20:49:31",
+ "outcome_actioned": 210,
+ "outcome_closed": 707,
+ "outcome_received": 1267,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 20:48:10",
+ "saved_at": "2026-12-06 20:49:59",
  "summary": {
-  "filed": 2950,
-  "accepted": 203,
-  "denied": 683,
+  "filed": 2973,
+  "accepted": 210,
+  "denied": 707,
   "failed": 8,
-  "pending": 2056,
-  "accept_rate": 6.88,
-  "markdown": "## Reporter\n2,950 filed\n203 accepted · 683 denied · 8 failed\n-# 7% accepted"
+  "pending": 2048,
+  "accept_rate": 7.06,
+  "markdown": "## Reporter\n2,973 filed\n210 accepted · 707 denied · 8 failed\n-# 7% accepted"
  }
 }

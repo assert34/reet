@@ -14861,10 +14861,10 @@
    "display_name": "sexiestbladeefan",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
-   "reports": 1,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:29:11",
-   "last_report": "2026-12-07 01:29:11",
+   "last_report": "2026-12-07 01:32:35",
    "messages": [
     {
      "report_id": "1579278564338049145",
@@ -14877,6 +14877,42 @@
      "filed_at": "2026-12-07 01:29:11",
      "status": "acknowledged",
      "responded_at": "2026-12-07 01:30:48"
+    },
+    {
+     "report_id": "1579279092015169681",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1579279085614530663",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579279085614530663",
+     "filed_at": "2026-12-07 01:31:17",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579279395091128382",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "UR A LOSER",
+     "message_id": "1579279388153880637",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579279388153880637",
+     "filed_at": "2026-12-07 01:32:29",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579279417673257063",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "U FAT ASS BITCH",
+     "message_id": "1579279412367458325",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579279412367458325",
+     "filed_at": "2026-12-07 01:32:35",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -14909,10 +14945,10 @@
    "display_name": "vs",
    "avatar_url": "https://cdn.discordapp.com/avatars/1489647026978291725/81fc05f7d1dc936d0bee3c4c40707bd6.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "filed",
    "first_report": "2026-12-07 01:30:51",
-   "last_report": "2026-12-07 01:30:51",
+   "last_report": "2026-12-07 01:32:44",
    "messages": [
     {
      "report_id": "1579278984531812463",
@@ -14925,10 +14961,46 @@
      "filed_at": "2026-12-07 01:30:51",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579279455820710041",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "This the e whore",
+     "message_id": "1579279450321985579",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579279450321985579",
+     "filed_at": "2026-12-07 01:32:44",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1366062693164908554": {
+   "username": "user132",
+   "display_name": "aoki",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1366062693164908554/717271ebdcc750a37720f44f9fe591a1.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:32:12",
+   "last_report": "2026-12-07 01:32:12",
+   "messages": [
+    {
+     "report_id": "1579279321380683827",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "your gf shitty asfk she’s useless",
+     "message_id": "1579279315583897742",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579279315583897742",
+     "filed_at": "2026-12-07 01:32:12",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 49,
- "updated_at": "2026-12-07 01:31:12"
+ "count": 50,
+ "updated_at": "2026-12-07 01:33:05"
 }

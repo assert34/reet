@@ -353,10 +353,10 @@
    "display_name": "nenas helper",
    "avatar_url": "https://cdn.discordapp.com/avatars/1455949180970336399/4087f27d81e2a3ac74f8624d47d05bda.png?size=1024",
    "pfp": "assets\\people\\needlecalifornia\\pfp.png",
-   "reports": 16,
+   "reports": 18,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:11:12",
-   "last_report": "2026-12-06 19:42:00",
+   "last_report": "2026-12-06 19:43:41",
    "messages": [
     {
      "report_id": "1579183442812211373",
@@ -523,8 +523,8 @@
      "message_id": "1578581188464083036",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578581188464083036",
      "filed_at": "2026-12-06 19:41:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:43:03"
     },
     {
      "report_id": "1579191181084983316",
@@ -535,8 +535,8 @@
      "message_id": "1578580880904032277",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578580880904032277",
      "filed_at": "2026-12-06 19:41:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:43:01"
     },
     {
      "report_id": "1579191192900346049",
@@ -547,6 +547,30 @@
      "message_id": "1578580647801524306",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578580647801524306",
      "filed_at": "2026-12-06 19:42:00",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:43:01"
+    },
+    {
+     "report_id": "1579191312131948629",
+     "server": "DM",
+     "channel": "mahd said he likes kyras brown nipple",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "BRO NIGGAS CALL POK THE UGLY UNCLE",
+     "message_id": "1578580237548130456",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578580237548130456",
+     "filed_at": "2026-12-06 19:42:29",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:43:01"
+    },
+    {
+     "report_id": "1579191613480243376",
+     "server": "DM",
+     "channel": "mahd said he likes kyras brown nipple",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1578580029972021381",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578580029972021381",
+     "filed_at": "2026-12-06 19:43:41",
      "status": "filed",
      "responded_at": null
     }
@@ -1470,7 +1494,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/702999584640729199/0de151919d8854efd964457c276995dd.png?size=1024",
    "pfp": null,
    "reports": 3,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-06 19:22:38",
    "last_report": "2026-12-06 19:32:41",
    "messages": [
@@ -1507,8 +1531,8 @@
      "message_id": "1578700738018672731",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578700738018672731",
      "filed_at": "2026-12-06 19:32:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:34:31"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:43:03"
     }
    ]
   },
@@ -1627,8 +1651,8 @@
      "message_id": "1578581283678851183",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578581283678851183",
      "filed_at": "2026-12-06 19:40:43",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:40:53"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:43:01"
     },
     {
      "report_id": "1579191015141539910",
@@ -1639,8 +1663,8 @@
      "message_id": "1578581107115294861",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578581107115294861",
      "filed_at": "2026-12-06 19:41:18",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:43:01"
     }
    ]
   },
@@ -1649,10 +1673,10 @@
    "display_name": "postals",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
    "pfp": null,
-   "reports": 1,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:34:59",
-   "last_report": "2026-12-06 19:34:59",
+   "last_report": "2026-12-06 19:43:45",
    "messages": [
     {
      "report_id": "1579189425651454064",
@@ -1665,6 +1689,30 @@
      "filed_at": "2026-12-06 19:34:59",
      "status": "acknowledged",
      "responded_at": "2026-12-06 19:36:38"
+    },
+    {
+     "report_id": "1579191324458885270",
+     "server": "DM",
+     "channel": "mahd said he likes kyras brown nipple",
+     "reason": "sub_other_threats",
+     "content": "yo retard",
+     "message_id": "1578580072041021751",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578580072041021751",
+     "filed_at": "2026-12-06 19:42:32",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:43:01"
+    },
+    {
+     "report_id": "1579191630790000660",
+     "server": "DM",
+     "channel": "mahd said he likes kyras brown nipple",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga maria has sand in her vaigna",
+     "message_id": "1578579944391577682",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578579944391577682",
+     "filed_at": "2026-12-06 19:43:45",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -1766,5 +1814,5 @@
   }
  },
  "count": 20,
- "updated_at": "2026-12-06 19:42:06"
+ "updated_at": "2026-12-06 19:43:55"
 }

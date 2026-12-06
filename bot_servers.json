@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 00:01:00",
+ "updated_at": "2026-12-07 00:02:53",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -568,7 +568,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41336,
+   "member_count": 41337,
    "reports": 90,
    "channels": {
     "1391711444860407929": {
@@ -1164,7 +1164,7 @@
   "1551200149248671824": {
    "name": "Chatpacks #2026",
    "icon": "https://cdn.discordapp.com/icons/1551200149248671824/a_b96677c1de44bafe4b7b2c7385bd533e.gif?size=1024",
-   "member_count": 468,
+   "member_count": 469,
    "reports": 0,
    "channels": {
     "1551206848407801927": {
@@ -1513,7 +1513,7 @@
   "1563281124468330638": {
    "name": "..",
    "icon": "https://cdn.discordapp.com/icons/1563281124468330638/e7a127021ea9fbe2ef283790ef678554.png?size=1024",
-   "member_count": 415,
+   "member_count": 416,
    "reports": 0,
    "channels": {
     "1573501729864024235": {
@@ -1716,7 +1716,7 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1325,
+   "member_count": 1324,
    "reports": 0,
    "channels": {
     "1569405604487897108": {
@@ -2477,6 +2477,11 @@
     },
     "1579256158802411631": {
      "name": "cruores's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579256526474846410": {
+     "name": "bulimic's channel",
      "type": "voice",
      "reports": 0
     }

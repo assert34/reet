@@ -13493,10 +13493,10 @@
    "display_name": "idc",
    "avatar_url": "https://cdn.discordapp.com/avatars/1414251132058079277/86f4cc7399d5941ac259ea2300b08f9e.png?size=1024",
    "pfp": null,
-   "reports": 4,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-06 22:21:02",
-   "last_report": "2026-12-06 22:32:15",
+   "last_report": "2026-12-06 22:33:39",
    "messages": [
     {
      "report_id": "1579231210847215797",
@@ -13531,8 +13531,8 @@
      "message_id": "1577050257001545780",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577050257001545780",
      "filed_at": "2026-12-06 22:32:11",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:33:56"
     },
     {
      "report_id": "1579234035123617805",
@@ -13543,12 +13543,36 @@
      "message_id": "1577050173010477237",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577050173010477237",
      "filed_at": "2026-12-06 22:32:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:33:54"
+    },
+    {
+     "report_id": "1579234366742208674",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "dont laugh with me indian faggot",
+     "message_id": "1577048803473629336",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577048803473629336",
+     "filed_at": "2026-12-06 22:33:34",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:33:56"
+    },
+    {
+     "report_id": "1579234385063055503",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "eren u bullied u nigga wytb",
+     "message_id": "1577048531724795996",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577048531724795996",
+     "filed_at": "2026-12-06 22:33:39",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:33:54"
     }
    ]
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 22:33:21"
+ "updated_at": "2026-12-06 22:39:11"
 }

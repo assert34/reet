@@ -14923,8 +14923,8 @@
      "message_id": "1579280141694144614",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280141694144614",
      "filed_at": "2026-12-07 01:35:31",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:37:59"
     }
    ]
   },
@@ -14995,8 +14995,8 @@
      "message_id": "1579280005077401631",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280005077401631",
      "filed_at": "2026-12-07 01:35:06",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:35:36"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:37:59"
     }
    ]
   },
@@ -15006,7 +15006,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1366062693164908554/717271ebdcc750a37720f44f9fe591a1.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:32:12",
    "last_report": "2026-12-07 01:35:23",
    "messages": [
@@ -15031,8 +15031,8 @@
      "message_id": "1579280116624654347",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280116624654347",
      "filed_at": "2026-12-07 01:35:23",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:37:59"
     }
    ]
   },
@@ -15041,10 +15041,10 @@
    "display_name": "://",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
    "pfp": null,
-   "reports": 3,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:35:09",
-   "last_report": "2026-12-07 01:36:27",
+   "last_report": "2026-12-07 01:38:29",
    "messages": [
     {
      "report_id": "1579280065169203281",
@@ -15055,8 +15055,8 @@
      "message_id": "1579280030335246468",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280030335246468",
      "filed_at": "2026-12-07 01:35:09",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:35:36"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:37:59"
     },
     {
      "report_id": "1579280146018476032",
@@ -15067,8 +15067,8 @@
      "message_id": "1579280139638800427",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280139638800427",
      "filed_at": "2026-12-07 01:35:28",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:37:59"
     },
     {
      "report_id": "1579280390710100142",
@@ -15079,12 +15079,72 @@
      "message_id": "1579280379699793952",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280379699793952",
      "filed_at": "2026-12-07 01:36:27",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:37:59"
+    },
+    {
+     "report_id": "1579280557400137759",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga begging someone to buy it something in its statues",
+     "message_id": "1579280547153313897",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280547153313897",
+     "filed_at": "2026-12-07 01:37:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:37:59"
+    },
+    {
+     "report_id": "1579280664253956238",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "so stop begging niggas to buy u shit",
+     "message_id": "1579280656641302589",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280656641302589",
+     "filed_at": "2026-12-07 01:37:32",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:37:59"
+    },
+    {
+     "report_id": "1579280905556725771",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga ducked band body and face",
+     "message_id": "1579280899546288232",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579280899546288232",
+     "filed_at": "2026-12-07 01:38:29",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1517027067596767383": {
+   "username": "banknoter",
+   "display_name": "devo",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1517027067596767383/166594626acf7feef85a5b52a43c4970.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:37:56",
+   "last_report": "2026-12-07 01:37:56",
+   "messages": [
+    {
+     "report_id": "1579280765647327283",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga eating medium alive",
+     "message_id": "1579280756537299139",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579252250084376707/1579280756537299139",
+     "filed_at": "2026-12-07 01:37:56",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 51,
- "updated_at": "2026-12-07 01:36:47"
+ "count": 52,
+ "updated_at": "2026-12-07 01:38:38"
 }

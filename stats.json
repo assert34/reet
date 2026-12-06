@@ -49,20 +49,20 @@
    "icon": "assets\\hood_customs\\pfp.png",
    "reports": 95,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 1,
     "closed": 85,
-    "received": 94
+    "received": 95
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
      "reports": 95,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 1,
       "closed": 85,
-      "received": 94
+      "received": 95
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 61,
@@ -12619,11 +12619,11 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-07 01:25:20",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 01:26:14"
   }
  ],
- "messages_analyzed": 134984,
+ "messages_analyzed": 135117,
  "violations_found": 6614,
  "reports_queued": 6614,
  "reports_filed": 3850,
@@ -12631,9 +12631,9 @@
  "last_report_time": "2026-12-07 01:25:20",
  "outcome_actioned": 301,
  "outcome_closed": 1447,
- "outcome_received": 2054,
+ "outcome_received": 2056,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 01:25:32",
+ "saved_at": "2026-12-07 01:27:23",
  "summary": {
   "filed": 3850,
   "accepted": 301,

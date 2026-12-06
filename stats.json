@@ -115,7 +115,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 6,
+    "closed": 7,
     "received": 27
    },
    "channels": {
@@ -225,7 +225,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 0,
+      "closed": 1,
       "received": 1
      },
      "reasons": {
@@ -490,32 +490,32 @@
   "dm": {
    "name": "Direct Messages",
    "icon": null,
-   "reports": 49,
+   "reports": 55,
    "statuses": {
-    "pending": 6,
+    "pending": 4,
     "actioned": 0,
-    "closed": 36,
-    "received": 42
+    "closed": 43,
+    "received": 49
    },
    "channels": {
     "1576703718965911642": {
      "name": "Why this random block me",
-     "reports": 49,
+     "reports": 55,
      "statuses": {
-      "pending": 6,
+      "pending": 4,
       "actioned": 0,
-      "closed": 36,
-      "received": 42
+      "closed": 43,
+      "received": 49
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 41,
-      "sub_other_threats": 4,
+      "sub_racist_or_discriminatory_language_or_imagery": 45,
+      "sub_other_threats": 6,
       "sub_self_harm_encouragement": 1,
       "sub_icaam": 1,
       "threatening_behavior": 1,
       "sub_csam": 1
      },
-     "last_report": "2026-12-06 19:25:28"
+     "last_report": "2026-12-06 19:27:02"
     }
    }
   }
@@ -734,8 +734,8 @@
    "reason": "sub_ncp",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:30",
-   "status": "received",
-   "responded_at": "2026-12-06 19:12:21"
+   "status": "closed",
+   "responded_at": "2026-12-06 19:25:54"
   },
   {
    "id": "1579183528598437939",
@@ -1298,8 +1298,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:22:35",
-   "status": "received",
-   "responded_at": "2026-12-06 19:23:51"
+   "status": "closed",
+   "responded_at": "2026-12-06 19:26:01"
   },
   {
    "id": "1579186318502658079",
@@ -1310,8 +1310,8 @@
    "reason": "sub_csam",
    "confidence": 0.97,
    "filed_at": "2026-12-06 19:22:38",
-   "status": "received",
-   "responded_at": "2026-12-06 19:23:50"
+   "status": "closed",
+   "responded_at": "2026-12-06 19:25:57"
   },
   {
    "id": "1579186445019775137",
@@ -1322,8 +1322,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:23:08",
-   "status": "received",
-   "responded_at": "2026-12-06 19:23:51"
+   "status": "closed",
+   "responded_at": "2026-12-06 19:26:01"
   },
   {
    "id": "1579186456675618878",
@@ -1334,8 +1334,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:23:11",
-   "status": "received",
-   "responded_at": "2026-12-06 19:23:50"
+   "status": "closed",
+   "responded_at": "2026-12-06 19:25:57"
   },
   {
    "id": "1579186586325753987",
@@ -1346,8 +1346,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:23:42",
-   "status": "received",
-   "responded_at": "2026-12-06 19:23:51"
+   "status": "closed",
+   "responded_at": "2026-12-06 19:26:01"
   },
   {
    "id": "1579186599046942730",
@@ -1358,8 +1358,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:23:45",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:25:57"
   },
   {
    "id": "1579186737358573749",
@@ -1370,8 +1370,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:24:18",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:26:01"
   },
   {
    "id": "1579186749840687274",
@@ -1382,8 +1382,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:24:21",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:25:57"
   },
   {
    "id": "1579186870221545535",
@@ -1394,8 +1394,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:24:50",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:26:01"
   },
   {
    "id": "1579186881583915009",
@@ -1406,8 +1406,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:24:52",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:25:57"
   },
   {
    "id": "1579187018280214530",
@@ -1418,8 +1418,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:25:25",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:26:01"
   },
   {
    "id": "1579187029894365354",
@@ -1430,6 +1430,78 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:25:28",
+   "status": "received",
+   "responded_at": "2026-12-06 19:25:57"
+  },
+  {
+   "id": "1579187152997195897",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:25:57",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579187163566706831",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:26:00",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579187286707404881",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:26:29",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579187297373389002",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:26:31",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579187415208435814",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:27:00",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579187426650230836",
+   "server_id": "dm",
+   "server": "Direct Messages",
+   "channel_id": "1576703718965911642",
+   "channel": "Why this random block me",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:27:02",
    "status": "pending",
    "responded_at": null
   }
@@ -1437,21 +1509,21 @@
  "messages_analyzed": 100740,
  "violations_found": 4533,
  "reports_queued": 4533,
- "reports_filed": 2269,
+ "reports_filed": 2275,
  "reports_failed": 8,
- "last_report_time": "2026-12-06 19:25:28",
+ "last_report_time": "2026-12-06 19:27:02",
  "outcome_actioned": 183,
- "outcome_closed": 484,
- "outcome_received": 579,
+ "outcome_closed": 492,
+ "outcome_received": 586,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 19:25:32",
+ "saved_at": "2026-12-06 19:27:19",
  "summary": {
-  "filed": 2269,
+  "filed": 2275,
   "accepted": 183,
-  "denied": 484,
+  "denied": 492,
   "failed": 8,
-  "pending": 1594,
-  "accept_rate": 8.07,
-  "markdown": "## Reporter\n2,269 filed\n183 accepted · 484 denied · 8 failed\n-# 8% accepted"
+  "pending": 1592,
+  "accept_rate": 8.04,
+  "markdown": "## Reporter\n2,275 filed\n183 accepted · 492 denied · 8 failed\n-# 8% accepted"
  }
 }

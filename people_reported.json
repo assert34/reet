@@ -14838,7 +14838,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:28:15",
    "last_report": "2026-12-07 01:28:15",
    "messages": [
@@ -14851,8 +14851,8 @@
      "message_id": "1579278322289086510",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579278322289086510",
      "filed_at": "2026-12-07 01:28:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:28:30"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:30:48"
     }
    ]
   },
@@ -14862,7 +14862,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:29:11",
    "last_report": "2026-12-07 01:29:11",
    "messages": [
@@ -14875,12 +14875,60 @@
      "message_id": "1579278558684254279",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579278558684254279",
      "filed_at": "2026-12-07 01:29:11",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:30:48"
+    }
+   ]
+  },
+  "1054075384720801793": {
+   "username": "gloryscar",
+   "display_name": "icy",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1054075384720801793/e2c68a86aed9758caae78f3d0f51a94a.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 01:30:24",
+   "last_report": "2026-12-07 01:30:24",
+   "messages": [
+    {
+     "report_id": "1579278869758877956",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "go sleep then nigga",
+     "message_id": "1579278863597572198",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579252250084376707/1579278863597572198",
+     "filed_at": "2026-12-07 01:30:24",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:30:47"
+    }
+   ]
+  },
+  "1489647026978291725": {
+   "username": "labdz",
+   "display_name": "vs",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1489647026978291725/81fc05f7d1dc936d0bee3c4c40707bd6.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:30:51",
+   "last_report": "2026-12-07 01:30:51",
+   "messages": [
+    {
+     "report_id": "1579278984531812463",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Yall niggas still doing this",
+     "message_id": "1579278978135494659",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579278978135494659",
+     "filed_at": "2026-12-07 01:30:51",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 47,
- "updated_at": "2026-12-07 01:29:21"
+ "count": 49,
+ "updated_at": "2026-12-07 01:31:12"
 }

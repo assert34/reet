@@ -12582,18 +12582,18 @@
  "reports_filed": 3825,
  "reports_failed": 9,
  "last_report_time": "2026-12-06 23:21:12",
- "outcome_actioned": 300,
+ "outcome_actioned": 301,
  "outcome_closed": 1432,
  "outcome_received": 2031,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 23:35:14",
+ "saved_at": "2026-12-06 23:37:03",
  "summary": {
   "filed": 3825,
-  "accepted": 300,
+  "accepted": 301,
   "denied": 1432,
   "failed": 9,
-  "pending": 2084,
-  "accept_rate": 7.84,
-  "markdown": "## Reporter\n3,825 filed\n300 accepted · 1,432 denied · 9 failed\n-# 8% accepted"
+  "pending": 2083,
+  "accept_rate": 7.87,
+  "markdown": "## Reporter\n3,825 filed\n301 accepted · 1,432 denied · 9 failed\n-# 8% accepted"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 22:53:09",
+ "updated_at": "2026-12-06 22:54:58",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -563,8 +563,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41336,
-   "reports": 9,
+   "member_count": 41335,
+   "reports": 17,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -719,7 +719,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 9
+     "reports": 17
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1576,11 +1576,6 @@
      "type": "news",
      "reports": 0
     },
-    "1579236380645531699": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1564332188571533533": {
      "name": "꒱hlp",
      "type": "category",
@@ -1685,13 +1680,18 @@
      "name": "___hidden___",
      "type": "text",
      "reports": 0
+    },
+    "1579239400544669756": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
     }
    }
   },
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1317,
+   "member_count": 1316,
    "reports": 0,
    "channels": {
     "1569405604487897108": {
@@ -2252,7 +2252,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1094,
+   "member_count": 1096,
    "reports": 0,
    "channels": {
     "1579210428192526490": {
@@ -2440,7 +2440,12 @@
      "type": "text",
      "reports": 0
     },
-    "1579238758551912571": {
+    "1579239593809813635": {
+     "name": "icy's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579239688865063095": {
      "name": "Khia's channel",
      "type": "voice",
      "reports": 0

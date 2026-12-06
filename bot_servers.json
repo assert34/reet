@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 23:19:03",
+ "updated_at": "2026-12-06 23:20:52",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -564,7 +564,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41333,
-   "reports": 83,
+   "reports": 89,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -714,7 +714,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 83
+     "reports": 89
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1154,7 +1154,7 @@
   "1551200149248671824": {
    "name": "Chatpacks #2026",
    "icon": "https://cdn.discordapp.com/icons/1551200149248671824/a_b96677c1de44bafe4b7b2c7385bd533e.gif?size=1024",
-   "member_count": 463,
+   "member_count": 464,
    "reports": 0,
    "channels": {
     "1551206848407801927": {
@@ -1690,18 +1690,13 @@
      "name": "___hidden___",
      "type": "text",
      "reports": 0
-    },
-    "1579243156329865347": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
     }
    }
   },
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1317,
+   "member_count": 1318,
    "reports": 0,
    "channels": {
     "1569405604487897108": {
@@ -1959,7 +1954,7 @@
      "type": "voice",
      "reports": 0
     },
-    "1579245361963208765": {
+    "1579246122537586799": {
      "name": "・txt",
      "type": "text",
      "reports": 0
@@ -2257,7 +2252,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1096,
+   "member_count": 1097,
    "reports": 0,
    "channels": {
     "1579210428192526490": {
@@ -2457,6 +2452,11 @@
     },
     "1579244726874280062": {
      "name": "zeroproxys's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579246067101212815": {
+     "name": "lkjfdkfjdkldfk's channel",
      "type": "voice",
      "reports": 0
     }

@@ -1,42 +1,5 @@
 {
- "people": {
-  "555": {
-   "username": "chiikrya",
-   "display_name": "chii",
-   "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
-   "pfp": "assets\\people\\chiikrya\\pfp.png",
-   "reports": 2,
-   "status": "suspended",
-   "first_report": "2026-12-06 05:04:32",
-   "last_report": "2026-12-06 05:04:32",
-   "messages": [
-    {
-     "report_id": "991",
-     "server": "avengers drop",
-     "channel": "You're both crackheads",
-     "reason": "threatening_behavior",
-     "content": "im gonna beat you after school",
-     "message_id": "991001",
-     "jump_url": "https://discord.com/channels/1576703718965911642/1578931589876818092/991001",
-     "filed_at": "2026-12-06 05:04:32",
-     "status": "suspended",
-     "responded_at": "2026-12-06 05:04:32"
-    },
-    {
-     "report_id": "992",
-     "server": "avengers drop",
-     "channel": "You're both crackheads",
-     "reason": "sub_other_threats",
-     "content": "you dumb ass",
-     "message_id": "991001",
-     "jump_url": "https://discord.com/channels/1576703718965911642/1578931589876818092/991001",
-     "filed_at": "2026-12-06 05:04:32",
-     "status": "rejected",
-     "responded_at": "2026-12-06 05:04:32"
-    }
-   ]
-  }
- },
- "count": 1,
- "updated_at": "2026-12-06 05:04:34"
+ "people": {},
+ "count": 0,
+ "updated_at": "2026-12-06 05:04:40"
 }

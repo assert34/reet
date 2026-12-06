@@ -111,22 +111,22 @@
   "1567792710851498057": {
    "name": "avengers drop",
    "icon": "assets\\avengers_drop\\pfp.png",
-   "reports": 20,
+   "reports": 27,
    "statuses": {
-    "pending": 20,
+    "pending": 0,
     "actioned": 0,
-    "closed": 0,
-    "received": 0
+    "closed": 2,
+    "received": 27
    },
    "channels": {
     "1570102214930993162": {
      "name": "ami",
      "reports": 6,
      "statuses": {
-      "pending": 6,
+      "pending": 0,
       "actioned": 0,
-      "closed": 0,
-      "received": 0
+      "closed": 2,
+      "received": 6
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 2,
@@ -138,10 +138,10 @@
      "name": "embarrassing",
      "reports": 2,
      "statuses": {
-      "pending": 2,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 2
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 2
@@ -152,10 +152,10 @@
      "name": "messages",
      "reports": 4,
      "statuses": {
-      "pending": 4,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 4
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 3,
@@ -167,10 +167,10 @@
      "name": "kwn",
      "reports": 1,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 1
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 1
@@ -181,10 +181,10 @@
      "name": "messages",
      "reports": 1,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 1
      },
      "reasons": {
       "threatening_behavior": 1
@@ -195,10 +195,10 @@
      "name": "disgusting",
      "reports": 1,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 1
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 1
@@ -209,10 +209,10 @@
      "name": "jane-getting-cucked",
      "reports": 2,
      "statuses": {
-      "pending": 2,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 2
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 2
@@ -223,10 +223,10 @@
      "name": "shit-talking-her-fg",
      "reports": 1,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 1
      },
      "reasons": {
       "sub_ncp": 1
@@ -235,17 +235,87 @@
     },
     "1568420603529273464": {
      "name": "delusion-desperation",
-     "reports": 2,
+     "reports": 4,
      "statuses": {
-      "pending": 2,
+      "pending": 0,
       "actioned": 0,
       "closed": 0,
-      "received": 0
+      "received": 4
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 2
+      "sub_racist_or_discriminatory_language_or_imagery": 4
      },
-     "last_report": "2026-12-06 19:11:36"
+     "last_report": "2026-12-06 19:11:42"
+    },
+    "1568991532495929455": {
+     "name": "projection",
+     "reports": 1,
+     "statuses": {
+      "pending": 0,
+      "actioned": 0,
+      "closed": 0,
+      "received": 1
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-06 19:11:45"
+    },
+    "1567840118591717406": {
+     "name": "messages",
+     "reports": 1,
+     "statuses": {
+      "pending": 0,
+      "actioned": 0,
+      "closed": 0,
+      "received": 1
+     },
+     "reasons": {
+      "sub_other_threats": 1
+     },
+     "last_report": "2026-12-06 19:11:47"
+    },
+    "1570037692660588634": {
+     "name": "catfishing",
+     "reports": 1,
+     "statuses": {
+      "pending": 0,
+      "actioned": 0,
+      "closed": 0,
+      "received": 1
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-06 19:11:50"
+    },
+    "1578530687290712124": {
+     "name": "psa",
+     "reports": 1,
+     "statuses": {
+      "pending": 0,
+      "actioned": 0,
+      "closed": 0,
+      "received": 1
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-06 19:11:52"
+    },
+    "1577915637093761185": {
+     "name": "ami-debunks",
+     "reports": 1,
+     "statuses": {
+      "pending": 0,
+      "actioned": 0,
+      "closed": 0,
+      "received": 1
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-06 19:11:58"
     }
    }
   },
@@ -284,8 +354,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:10:18",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183242198913066",
@@ -296,8 +366,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:10:25",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
   },
   {
    "id": "1579183253275803780",
@@ -308,8 +378,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:10:27",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183264143376407",
@@ -320,8 +390,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:10:30",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183275652423894",
@@ -332,8 +402,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:10:33",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
   },
   {
    "id": "1579183287643938877",
@@ -344,8 +414,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:10:35",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183298695929996",
@@ -356,8 +426,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 19:10:38",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183321206882464",
@@ -368,8 +438,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:10:43",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183333366309017",
@@ -380,8 +450,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:10:46",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183387577549021",
@@ -392,8 +462,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.86,
    "filed_at": "2026-12-06 19:10:59",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183398709362760",
@@ -404,8 +474,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-06 19:11:02",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
   },
   {
    "id": "1579183409727545456",
@@ -416,8 +486,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:05",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183420180004904",
@@ -428,8 +498,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:07",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183442812211373",
@@ -440,8 +510,8 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-06 19:11:12",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183466988179709",
@@ -452,8 +522,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:18",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
   },
   {
    "id": "1579183478874972357",
@@ -464,8 +534,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:21",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183504644644997",
@@ -476,8 +546,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:27",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
   },
   {
    "id": "1579183516284100708",
@@ -488,8 +558,8 @@
    "reason": "sub_ncp",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:30",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183528598437939",
@@ -500,8 +570,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:33",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   },
   {
    "id": "1579183541890187305",
@@ -512,28 +582,112 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-06 19:11:36",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
+  },
+  {
+   "id": "1579183555093725354",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1568420603529273464",
+   "channel": "delusion-desperation",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:39",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
+  },
+  {
+   "id": "1579183566527529122",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1568420603529273464",
+   "channel": "delusion-desperation",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:42",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
+  },
+  {
+   "id": "1579183577780715621",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1568991532495929455",
+   "channel": "projection",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:45",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
+  },
+  {
+   "id": "1579183588564406322",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1567840118591717406",
+   "channel": "messages",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:11:47",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
+  },
+  {
+   "id": "1579183599209545951",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570037692660588634",
+   "channel": "catfishing",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:50",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
+  },
+  {
+   "id": "1579183609368027177",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1578530687290712124",
+   "channel": "psa",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:52",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:19"
+  },
+  {
+   "id": "1579183632122380330",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1577915637093761185",
+   "channel": "ami-debunks",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:58",
+   "status": "received",
+   "responded_at": "2026-12-06 19:12:21"
   }
  ],
  "messages_analyzed": 70319,
  "violations_found": 2573,
  "reports_queued": 2573,
- "reports_filed": 2212,
+ "reports_filed": 2220,
  "reports_failed": 8,
- "last_report_time": "2026-12-06 19:11:36",
+ "last_report_time": "2026-12-06 19:11:58",
  "outcome_actioned": 183,
- "outcome_closed": 438,
- "outcome_received": 502,
+ "outcome_closed": 442,
+ "outcome_received": 536,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 19:11:38",
+ "saved_at": "2026-12-06 19:13:23",
  "summary": {
-  "filed": 2212,
+  "filed": 2220,
   "accepted": 183,
-  "denied": 438,
+  "denied": 442,
   "failed": 8,
-  "pending": 1583,
-  "accept_rate": 8.27,
-  "markdown": "## Reporter\n2,212 filed\n183 accepted · 438 denied · 8 failed\n-# 8% accepted"
+  "pending": 1587,
+  "accept_rate": 8.24,
+  "markdown": "## Reporter\n2,220 filed\n183 accepted · 442 denied · 8 failed\n-# 8% accepted"
  }
 }

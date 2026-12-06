@@ -115,14 +115,29 @@
   "1563281124468330638": {
    "name": "..",
    "icon": "assets\\server\\pfp.png",
-   "reports": 0,
+   "reports": 1,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 0,
     "received": 0
    },
-   "channels": {}
+   "channels": {
+    "1577791053933846711": {
+     "name": "txt",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-07 01:50:52"
+    }
+   }
   },
   "1563563840619286610": {
    "name": "/strongest",
@@ -622,18 +637,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579206520221073550",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_other_threats",
-   "confidence": 0.63,
-   "filed_at": "2026-12-06 20:42:54",
-   "status": "closed",
-   "responded_at": "2026-12-06 20:46:34"
-  },
   {
    "id": "1579206534305685514",
    "server_id": "dm",
@@ -12621,26 +12624,38 @@
    "filed_at": "2026-12-07 01:46:50",
    "status": "pending",
    "responded_at": null
+  },
+  {
+   "id": "1579284018149593089",
+   "server_id": "1563281124468330638",
+   "server": "..",
+   "channel_id": "1577791053933846711",
+   "channel": "txt",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 01:50:52",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 136579,
- "violations_found": 6638,
- "reports_queued": 6638,
- "reports_filed": 3883,
+ "messages_analyzed": 136709,
+ "violations_found": 6641,
+ "reports_queued": 6641,
+ "reports_filed": 3885,
  "reports_failed": 12,
- "last_report_time": "2026-12-07 01:46:50",
+ "last_report_time": "2026-12-07 01:50:52",
  "outcome_actioned": 301,
  "outcome_closed": 1471,
  "outcome_received": 2083,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 01:50:22",
+ "saved_at": "2026-12-07 01:52:10",
  "summary": {
-  "filed": 3883,
+  "filed": 3885,
   "accepted": 301,
   "denied": 1471,
   "failed": 12,
-  "pending": 2099,
+  "pending": 2101,
   "accept_rate": 7.75,
-  "markdown": "## Reporter\n3,883 filed\n301 accepted · 1,471 denied · 12 failed\n-# 8% accepted"
+  "markdown": "## Reporter\n3,885 filed\n301 accepted · 1,471 denied · 12 failed\n-# 8% accepted"
  }
 }

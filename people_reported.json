@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 20,
+   "reports": 21,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 22:49:57",
+   "last_report": "2026-12-06 22:51:22",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -331,8 +331,20 @@
      "message_id": "1577409076948639778",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577409076948639778",
      "filed_at": "2026-12-06 22:49:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:51:47"
+    },
+    {
+     "report_id": "1579238846443421728",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "shut the fuck up nigga",
+     "message_id": "1577222937382096950",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577222937382096950",
+     "filed_at": "2026-12-06 22:51:22",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:51:49"
     }
    ]
   },
@@ -13598,5 +13610,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 22:51:12"
+ "updated_at": "2026-12-06 22:53:01"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 00:35:39",
+ "updated_at": "2026-12-07 00:37:29",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -568,7 +568,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41343,
+   "member_count": 41345,
    "reports": 90,
    "channels": {
     "1391711444860407929": {
@@ -1048,6 +1048,11 @@
     },
     "1579264848330621000": {
      "name": "interpolates's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579265380994785451": {
+     "name": "antlbrow's channel",
      "type": "voice",
      "reports": 0
     }
@@ -1968,13 +1973,18 @@
      "name": "addison's room",
      "type": "voice",
      "reports": 0
+    },
+    "1579265291391598724": {
+     "name": "addison's room",
+     "type": "voice",
+     "reports": 0
     }
    }
   },
   "1565841598405939303": {
    "name": "/ways 1k",
    "icon": "https://cdn.discordapp.com/icons/1565841598405939303/a_38aef7a07f10852b7e63767a2e0f745c.gif?size=1024",
-   "member_count": 1277,
+   "member_count": 1278,
    "reports": 0,
    "channels": {
     "1577740715134558288": {
@@ -2267,7 +2277,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1098,
+   "member_count": 1099,
    "reports": 0,
    "channels": {
     "1579210428192526490": {
@@ -2472,11 +2482,6 @@
     },
     "1579261269259718656": {
      "name": "me>you's channel",
-     "type": "voice",
-     "reports": 0
-    },
-    "1579262644249166006": {
-     "name": "марко☦'s channel",
      "type": "voice",
      "reports": 0
     }

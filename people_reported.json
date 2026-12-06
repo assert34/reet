@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 21,
+   "reports": 29,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 22:51:22",
+   "last_report": "2026-12-06 22:54:41",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -343,8 +343,104 @@
      "message_id": "1577222937382096950",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577222937382096950",
      "filed_at": "2026-12-06 22:51:22",
+     "status": "rejected",
+     "responded_at": "2026-12-06 22:54:01"
+    },
+    {
+     "report_id": "1579239337315278981",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "shut up nigga",
+     "message_id": "1577051026429575340",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577051026429575340",
+     "filed_at": "2026-12-06 22:53:19",
      "status": "acknowledged",
-     "responded_at": "2026-12-06 22:51:49"
+     "responded_at": "2026-12-06 22:54:00"
+    },
+    {
+     "report_id": "1579239350326137065",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "zor ignore this nigga",
+     "message_id": "1577049495978381333",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577049495978381333",
+     "filed_at": "2026-12-06 22:53:22",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:54:01"
+    },
+    {
+     "report_id": "1579239438066909267",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga im tryna turn them all off",
+     "message_id": "1577049031585169499",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577049031585169499",
+     "filed_at": "2026-12-06 22:53:43",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:54:00"
+    },
+    {
+     "report_id": "1579239451857526867",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "zor suck my dirty cock",
+     "message_id": "1577048853511675915",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577048853511675915",
+     "filed_at": "2026-12-06 22:53:47",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 22:54:01"
+    },
+    {
+     "report_id": "1579239534791630868",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "stab who is this",
+     "message_id": "1577044125390209068",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577044125390209068",
+     "filed_at": "2026-12-06 22:54:06",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579239549773807626",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1577043858120773755",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577043858120773755",
+     "filed_at": "2026-12-06 22:54:09",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579239657235939563",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "me and stab are cool dont lie on my name",
+     "message_id": "1577043853381341307",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577043853381341307",
+     "filed_at": "2026-12-06 22:54:35",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579239678958244022",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "larping as umi the ugly chink 🤔",
+     "message_id": "1577043010569633856",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577043010569633856",
+     "filed_at": "2026-12-06 22:54:41",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -13610,5 +13706,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 22:53:01"
+ "updated_at": "2026-12-06 22:54:50"
 }

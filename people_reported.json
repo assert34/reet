@@ -89,23 +89,11 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 95,
+   "reports": 101,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 23:18:14",
+   "last_report": "2026-12-06 23:20:32",
    "messages": [
-    {
-     "report_id": "1579183298695929996",
-     "server": "avengers drop",
-     "channel": "embarrassing",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "faggot started spamming his own leaks",
-     "message_id": "1575087782903423037",
-     "jump_url": "https://discord.com/channels/1567792710851498057/1574490020478320852/1575087782903423037",
-     "filed_at": "2026-12-06 19:10:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:12:21"
-    },
     {
      "report_id": "1579183321206882464",
      "server": "avengers drop",
@@ -1233,6 +1221,78 @@
      "filed_at": "2026-12-06 23:18:14",
      "status": "acknowledged",
      "responded_at": "2026-12-06 23:18:44"
+    },
+    {
+     "report_id": "1579245863178604615",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1574742585245696112",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574742585245696112",
+     "filed_at": "2026-12-06 23:19:15",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579245882262425691",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1574732343552376965",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574732343552376965",
+     "filed_at": "2026-12-06 23:19:19",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579245972465127465",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga why the fuck did zor tell me",
+     "message_id": "1574731396058972241",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574731396058972241",
+     "filed_at": "2026-12-06 23:19:41",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579246083773566979",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "LOL stab has her pussy",
+     "message_id": "1574729355496525959",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574729355496525959",
+     "filed_at": "2026-12-06 23:20:08",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579246167773020200",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "umi shut the fuck up you ugly little fag",
+     "message_id": "1574729266489331765",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574729266489331765",
+     "filed_at": "2026-12-06 23:20:27",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579246186982932500",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "<@1479934207374524446> you retard me and lana are not dating",
+     "message_id": "1574728467667353601",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1574728467667353601",
+     "filed_at": "2026-12-06 23:20:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -14498,5 +14558,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 23:18:54"
+ "updated_at": "2026-12-06 23:20:44"
 }

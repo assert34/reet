@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 23:06:02",
+ "updated_at": "2026-12-06 23:07:53",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -563,8 +563,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41335,
-   "reports": 48,
+   "member_count": 41334,
+   "reports": 50,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -714,7 +714,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 48
+     "reports": 50
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1035,11 +1035,6 @@
      "name": "___hidden___",
      "type": "text",
      "reports": 0
-    },
-    "1579242273110106227": {
-     "name": "uwapupi's channel",
-     "type": "voice",
-     "reports": 0
     }
    }
   },
@@ -1214,6 +1209,11 @@
     },
     "1579240355889549352": {
      "name": "txt",
+     "type": "text",
+     "reports": 0
+    },
+    "1579242796290801744": {
+     "name": "___hidden___",
      "type": "text",
      "reports": 0
     }
@@ -2315,11 +2315,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579233461066268692": {
-     "name": "V's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1573349126555439174": {
      "name": "Join to Create",
      "type": "voice",
@@ -2453,6 +2448,11 @@
     "1579241833870131242": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579242893007265944": {
+     "name": "V's channel",
+     "type": "voice",
      "reports": 0
     }
    }

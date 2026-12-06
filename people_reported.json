@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 52,
+   "reports": 59,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 22:59:49",
+   "last_report": "2026-12-06 23:02:01",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -595,8 +595,8 @@
      "message_id": "1576861684403019857",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576861684403019857",
      "filed_at": "2026-12-06 22:57:21",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 22:58:35"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:00:51"
     },
     {
      "report_id": "1579240367704772731",
@@ -607,8 +607,8 @@
      "message_id": "1576860273879285872",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576860273879285872",
      "filed_at": "2026-12-06 22:57:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 22:58:35"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:00:52"
     },
     {
      "report_id": "1579240467550175373",
@@ -619,8 +619,8 @@
      "message_id": "1576860211216392333",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576860211216392333",
      "filed_at": "2026-12-06 22:57:48",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 22:58:35"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:00:51"
     },
     {
      "report_id": "1579240490291953816",
@@ -631,8 +631,8 @@
      "message_id": "1576859760014131353",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576859760014131353",
      "filed_at": "2026-12-06 22:57:54",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 22:58:35"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:00:52"
     },
     {
      "report_id": "1579240570369613917",
@@ -643,8 +643,8 @@
      "message_id": "1576859199777013853",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576859199777013853",
      "filed_at": "2026-12-06 22:58:13",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 22:58:35"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:00:51"
     },
     {
      "report_id": "1579240584910999652",
@@ -655,8 +655,8 @@
      "message_id": "1576858171564228619",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576858171564228619",
      "filed_at": "2026-12-06 22:58:16",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 22:58:35"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:00:52"
     },
     {
      "report_id": "1579240664498049186",
@@ -667,8 +667,8 @@
      "message_id": "1576858080153440318",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576858080153440318",
      "filed_at": "2026-12-06 22:58:35",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:51"
     },
     {
      "report_id": "1579240679756922910",
@@ -679,8 +679,8 @@
      "message_id": "1576857240026087516",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576857240026087516",
      "filed_at": "2026-12-06 22:58:40",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:52"
     },
     {
      "report_id": "1579240789022867499",
@@ -691,8 +691,8 @@
      "message_id": "1576856299017211956",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576856299017211956",
      "filed_at": "2026-12-06 22:59:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:51"
     },
     {
      "report_id": "1579240801479688212",
@@ -703,8 +703,8 @@
      "message_id": "1576783998011580509",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576783998011580509",
      "filed_at": "2026-12-06 22:59:08",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:52"
     },
     {
      "report_id": "1579240973358338068",
@@ -715,6 +715,90 @@
      "message_id": "1576769760547315715",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576769760547315715",
      "filed_at": "2026-12-06 22:59:49",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:49"
+    },
+    {
+     "report_id": "1579241116702871632",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "jvc in stab",
+     "message_id": "1576769266433265706",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576769266433265706",
+     "filed_at": "2026-12-06 23:00:23",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:52"
+    },
+    {
+     "report_id": "1579241132867715288",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "either art killed her parents or he did nothing",
+     "message_id": "1576744507213488189",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576744507213488189",
+     "filed_at": "2026-12-06 23:00:27",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:00:49"
+    },
+    {
+     "report_id": "1579241214429892651",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "are we deadass nigga <@1576738894475436117> @im savi i cf and larp",
+     "message_id": "1576741146137460757",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576741146137460757",
+     "filed_at": "2026-12-06 23:00:46",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579241230590672926",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "are we deadass nigga <@1576738894475436117> <@1567588720306159646>",
+     "message_id": "1576741122871525611",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576741122871525611",
+     "filed_at": "2026-12-06 23:00:51",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579241326975651872",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "are you retard",
+     "message_id": "1576739133521526818",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576739133521526818",
+     "filed_at": "2026-12-06 23:01:13",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579241342939176990",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "Plzzz Depo Plzzz Send Addy?",
+     "message_id": "1576617210913493104",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576617210913493104",
+     "filed_at": "2026-12-06 23:01:17",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579241529686495393",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1576616214447521925",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576616214447521925",
+     "filed_at": "2026-12-06 23:02:01",
      "status": "filed",
      "responded_at": null
     }
@@ -13982,5 +14066,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 23:00:22"
+ "updated_at": "2026-12-06 23:02:13"
 }

@@ -319,8 +319,8 @@
      "message_id": "1579127962958176257",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579127962958176257",
      "filed_at": "2026-12-06 19:22:35",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:23:51"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:26:01"
     }
    ]
   },
@@ -451,8 +451,8 @@
      "message_id": "1568421405010165772",
      "jump_url": "https://discord.com/channels/1567792710851498057/1567800119896580126/1568421405010165772",
      "filed_at": "2026-12-06 19:11:30",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:12:21"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:25:54"
     },
     {
      "report_id": "1579183528598437939",
@@ -581,10 +581,10 @@
    "display_name": "⃟",
    "avatar_url": "https://cdn.discordapp.com/avatars/1458431495315394592/a67cf0990234c98292e754e363e8f6d8.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:29",
-   "last_report": "2026-12-06 19:25:28",
+   "last_report": "2026-12-06 19:25:57",
    "messages": [
     {
      "report_id": "1579184519561613373",
@@ -619,6 +619,18 @@
      "message_id": "1578931589876818092",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578931589876818092",
      "filed_at": "2026-12-06 19:25:28",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:25:57"
+    },
+    {
+     "report_id": "1579187152997195897",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_other_threats",
+     "content": "stupid bitchass kid",
+     "message_id": "1578930302909288529",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578930302909288529",
+     "filed_at": "2026-12-06 19:25:57",
      "status": "filed",
      "responded_at": null
     }
@@ -629,10 +641,10 @@
    "display_name": "shalom the jewish way",
    "avatar_url": "https://cdn.discordapp.com/avatars/1573592011582349417/f0b4506a087113702c9a28907b0772ef.png?size=1024",
    "pfp": null,
-   "reports": 16,
+   "reports": 21,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:32",
-   "last_report": "2026-12-06 19:25:25",
+   "last_report": "2026-12-06 19:27:02",
    "messages": [
     {
      "report_id": "1579184530672320624",
@@ -751,8 +763,8 @@
      "message_id": "1579118897393836053",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579118897393836053",
      "filed_at": "2026-12-06 19:23:08",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:23:51"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:26:01"
     },
     {
      "report_id": "1579186456675618878",
@@ -763,8 +775,8 @@
      "message_id": "1579118694481797393",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579118694481797393",
      "filed_at": "2026-12-06 19:23:11",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:23:50"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:25:57"
     },
     {
      "report_id": "1579186586325753987",
@@ -775,8 +787,8 @@
      "message_id": "1579118511903608925",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579118511903608925",
      "filed_at": "2026-12-06 19:23:42",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:23:51"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:26:01"
     },
     {
      "report_id": "1579186737358573749",
@@ -787,8 +799,8 @@
      "message_id": "1579116968898859091",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579116968898859091",
      "filed_at": "2026-12-06 19:24:18",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:26:01"
     },
     {
      "report_id": "1579186870221545535",
@@ -799,8 +811,8 @@
      "message_id": "1579108528717693040",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579108528717693040",
      "filed_at": "2026-12-06 19:24:50",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:26:01"
     },
     {
      "report_id": "1579186881583915009",
@@ -811,8 +823,8 @@
      "message_id": "1579074690742362163",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579074690742362163",
      "filed_at": "2026-12-06 19:24:52",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:25:57"
     },
     {
      "report_id": "1579187018280214530",
@@ -823,6 +835,66 @@
      "message_id": "1579069553290252480",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579069553290252480",
      "filed_at": "2026-12-06 19:25:25",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:26:01"
+    },
+    {
+     "report_id": "1579187163566706831",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "how can niggas talk to pok without puking",
+     "message_id": "1578869282488713327",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578869282488713327",
+     "filed_at": "2026-12-06 19:25:59",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579187286707404881",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA NO",
+     "message_id": "1578869125038477534",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578869125038477534",
+     "filed_at": "2026-12-06 19:26:29",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579187297373389002",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "AMI VOCIE REVEALED NIGGA",
+     "message_id": "1578869067777835110",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578869067777835110",
+     "filed_at": "2026-12-06 19:26:31",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579187415208435814",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "sybau nigga",
+     "message_id": "1578823440545091766",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578823440545091766",
+     "filed_at": "2026-12-06 19:27:00",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579187426650230836",
+     "server": "DM",
+     "channel": "Why this random block me",
+     "reason": "sub_other_threats",
+     "content": "dipshit",
+     "message_id": "1578768222705033338",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578768222705033338",
+     "filed_at": "2026-12-06 19:27:02",
      "status": "filed",
      "responded_at": null
     }
@@ -1051,8 +1123,8 @@
      "message_id": "1579117666784903239",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579117666784903239",
      "filed_at": "2026-12-06 19:23:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:25:57"
     }
    ]
   },
@@ -1075,8 +1147,8 @@
      "message_id": "1579118966956363928",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579118966956363928",
      "filed_at": "2026-12-06 19:22:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 19:23:50"
+     "status": "rejected",
+     "responded_at": "2026-12-06 19:25:57"
     },
     {
      "report_id": "1579186749840687274",
@@ -1087,12 +1159,12 @@
      "message_id": "1579116751604551882",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579116751604551882",
      "filed_at": "2026-12-06 19:24:21",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 19:25:57"
     }
    ]
   }
  },
  "count": 15,
- "updated_at": "2026-12-06 19:25:38"
+ "updated_at": "2026-12-06 19:27:24"
 }

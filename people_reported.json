@@ -14585,10 +14585,10 @@
    "display_name": "Bosh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 01:07:47",
-   "last_report": "2026-12-07 01:07:47",
+   "last_report": "2026-12-07 01:14:50",
    "messages": [
     {
      "report_id": "1579273177111208007",
@@ -14601,6 +14601,18 @@
      "filed_at": "2026-12-07 01:07:47",
      "status": "rejected",
      "responded_at": "2026-12-07 01:11:26"
+    },
+    {
+     "report_id": "1579274952090320917",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "threatening_behavior",
+     "content": "bro i could beat u and i got 100 exe",
+     "message_id": "1579274945689554985",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579274945689554985",
+     "filed_at": "2026-12-07 01:14:50",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -14610,7 +14622,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/807b42115ef3dba83e4c73468a8ae3db.png?size=1024",
    "pfp": null,
    "reports": 4,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:07:52",
    "last_report": "2026-12-07 01:10:29",
    "messages": [
@@ -14647,8 +14659,8 @@
      "message_id": "1579273837911085193",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313358972948542/1579273837911085193",
      "filed_at": "2026-12-07 01:10:26",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:11:26"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:13:42"
     },
     {
      "report_id": "1579273856701702274",
@@ -14659,8 +14671,8 @@
      "message_id": "1579273840616538133",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313358972948542/1579273840616538133",
      "filed_at": "2026-12-07 01:10:29",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:11:26"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:13:42"
     }
    ]
   },
@@ -14694,7 +14706,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1578151800156979342/3b9c67b63ece6389aa6902e5141ed6fd.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:12:15",
    "last_report": "2026-12-07 01:12:24",
    "messages": [
@@ -14707,8 +14719,8 @@
      "message_id": "1579274293747916831",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579274293747916831",
      "filed_at": "2026-12-07 01:12:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:13:43"
     },
     {
      "report_id": "1579274341374501006",
@@ -14719,12 +14731,60 @@
      "message_id": "1579274314539335882",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579274314539335882",
      "filed_at": "2026-12-07 01:12:24",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:13:43"
+    }
+   ]
+  },
+  "1385358946570862864": {
+   "username": "asfsajh",
+   "display_name": "x_x",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1385358946570862864/a43b134f8669705ff94d3b3459aa210e.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:13:39",
+   "last_report": "2026-12-07 01:13:39",
+   "messages": [
+    {
+     "report_id": "1579274656828104816",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_other_threats",
+     "content": "i dont play this shitty game",
+     "message_id": "1579274634337976452",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579274634337976452",
+     "filed_at": "2026-12-07 01:13:39",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1462527840951210136": {
+   "username": "uwapupi",
+   "display_name": "😓",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1462527840951210136/f470ee3998cc909c6abf3220c614e87c.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:14:09",
+   "last_report": "2026-12-07 01:14:09",
+   "messages": [
+    {
+     "report_id": "1579274777804410992",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "I WISH I WASNT BORN RETARDED",
+     "message_id": "1579274772360200406",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579274772360200406",
+     "filed_at": "2026-12-07 01:14:09",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 42,
- "updated_at": "2026-12-07 01:13:17"
+ "count": 44,
+ "updated_at": "2026-12-07 01:15:08"
 }

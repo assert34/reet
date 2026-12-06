@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 23:31:50",
+ "updated_at": "2026-12-06 23:33:39",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -563,7 +563,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41333,
+   "member_count": 41334,
    "reports": 90,
    "channels": {
     "1391711444860407929": {
@@ -1031,11 +1031,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579244644573913098": {
-     "name": "patternology's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1579245201342464181": {
      "name": "n____________n's channel",
      "type": "voice",
@@ -1146,6 +1141,11 @@
     },
     "1579243631649235026": {
      "name": "war's Channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579249087092359300": {
+     "name": "ohwill's Channel",
      "type": "voice",
      "reports": 0
     }
@@ -2467,6 +2467,16 @@
     },
     "1579248842388537496": {
      "name": "me>you's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579249182114578443": {
+     "name": "vinny's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579249463891984510": {
+     "name": "Human's channel",
      "type": "voice",
      "reports": 0
     }

@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 66,
+   "reports": 70,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 23:11:13",
+   "last_report": "2026-12-06 23:13:10",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -835,8 +835,8 @@
      "message_id": "1575806831287210056",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575806831287210056",
      "filed_at": "2026-12-06 23:07:39",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 23:09:38"
+     "status": "rejected",
+     "responded_at": "2026-12-06 23:11:51"
     },
     {
      "report_id": "1579243554751123456",
@@ -847,8 +847,8 @@
      "message_id": "1575603141485924517",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575603141485924517",
      "filed_at": "2026-12-06 23:10:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:11:51"
     },
     {
      "report_id": "1579243640071397492",
@@ -859,8 +859,8 @@
      "message_id": "1575564279174791199",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575564279174791199",
      "filed_at": "2026-12-06 23:10:24",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:11:51"
     },
     {
      "report_id": "1579243654843732118",
@@ -871,8 +871,8 @@
      "message_id": "1575563646929473647",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575563646929473647",
      "filed_at": "2026-12-06 23:10:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:11:51"
     },
     {
      "report_id": "1579243840731222201",
@@ -883,6 +883,54 @@
      "message_id": "1575563600142143575",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575563600142143575",
      "filed_at": "2026-12-06 23:11:13",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 23:11:51"
+    },
+    {
+     "report_id": "1579244108218892319",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "you niggas are actually broke as fuck im crying",
+     "message_id": "1575320741241557086",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575320741241557086",
+     "filed_at": "2026-12-06 23:12:16",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579244196571644016",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nah ong im gonna fuck this nigga omar up",
+     "message_id": "1575319232839946301",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575319232839946301",
+     "filed_at": "2026-12-06 23:12:37",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579244214611611739",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1575317995398504490",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575317995398504490",
+     "filed_at": "2026-12-06 23:12:42",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579244333020872849",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "no ur worthless",
+     "message_id": "1575315633015496717",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1575315633015496717",
+     "filed_at": "2026-12-06 23:13:10",
      "status": "filed",
      "responded_at": null
     }
@@ -14150,5 +14198,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 23:11:23"
+ "updated_at": "2026-12-06 23:13:14"
 }

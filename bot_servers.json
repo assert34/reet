@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 23:15:18",
+ "updated_at": "2026-12-06 23:17:12",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -563,8 +563,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41334,
-   "reports": 69,
+   "member_count": 41333,
+   "reports": 77,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -714,7 +714,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 69
+     "reports": 77
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1040,6 +1040,11 @@
      "name": "patternology's channel",
      "type": "voice",
      "reports": 0
+    },
+    "1579245201342464181": {
+     "name": "n____________n's channel",
+     "type": "voice",
+     "reports": 0
     }
    }
   },
@@ -1222,9 +1227,9 @@
      "type": "text",
      "reports": 0
     },
-    "1579244755357802507": {
+    "1579245348407353354": {
      "name": "___hidden___",
-     "type": "voice",
+     "type": "text",
      "reports": 0
     }
    }
@@ -1961,11 +1966,6 @@
     },
     "1579243989926805616": {
      "name": ";('s room",
-     "type": "voice",
-     "reports": 0
-    },
-    "1579244500402962472": {
-     "name": "ifakemymedication's room",
      "type": "voice",
      "reports": 0
     }

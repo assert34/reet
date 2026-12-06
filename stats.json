@@ -7,18 +7,18 @@
  "reports_filed": 2185,
  "reports_failed": 8,
  "last_report_time": "2026-12-06 03:40:26",
- "outcome_actioned": 173,
+ "outcome_actioned": 183,
  "outcome_closed": 438,
  "outcome_received": 502,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 05:04:41",
+ "saved_at": "2026-12-06 19:10:00",
  "summary": {
   "filed": 2185,
-  "accepted": 173,
+  "accepted": 183,
   "denied": 438,
   "failed": 8,
-  "pending": 1566,
-  "accept_rate": 7.92,
-  "markdown": "## Reporter\n2,185 filed\n173 accepted · 438 denied · 8 failed\n-# 8% accepted"
+  "pending": 1556,
+  "accept_rate": 8.38,
+  "markdown": "## Reporter\n2,185 filed\n183 accepted · 438 denied · 8 failed\n-# 8% accepted"
  }
 }

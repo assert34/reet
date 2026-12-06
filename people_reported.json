@@ -86,13 +86,13 @@
   },
   "674786312888516608": {
    "username": "nagatasuki",
-   "display_name": "drugs",
+   "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 19,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 20:49:09",
+   "last_report": "2026-12-06 22:49:57",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -321,6 +321,18 @@
      "filed_at": "2026-12-06 20:49:09",
      "status": "acknowledged",
      "responded_at": "2026-12-06 20:51:35"
+    },
+    {
+     "report_id": "1579238491789721641",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1577409076948639778",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1577409076948639778",
+     "filed_at": "2026-12-06 22:49:57",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -13586,5 +13598,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 22:49:28"
+ "updated_at": "2026-12-06 22:51:12"
 }

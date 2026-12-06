@@ -14687,8 +14687,44 @@
      "responded_at": "2026-12-07 01:11:27"
     }
    ]
+  },
+  "1578151800156979342": {
+   "username": "kisulyamiau",
+   "display_name": "-_-",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578151800156979342/3b9c67b63ece6389aa6902e5141ed6fd.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 01:12:15",
+   "last_report": "2026-12-07 01:12:24",
+   "messages": [
+    {
+     "report_id": "1579274302094704751",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "kisulyamiau negro",
+     "message_id": "1579274293747916831",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579274293747916831",
+     "filed_at": "2026-12-07 01:12:15",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579274341374501006",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "suck my dick",
+     "message_id": "1579274314539335882",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579274314539335882",
+     "filed_at": "2026-12-07 01:12:24",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 41,
- "updated_at": "2026-12-07 01:11:27"
+ "count": 42,
+ "updated_at": "2026-12-07 01:13:17"
 }

@@ -247,8 +247,8 @@
      "message_id": "1578193525940424916",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193525940424916",
      "filed_at": "2026-12-06 20:44:20",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579207108333797397",
@@ -259,8 +259,8 @@
      "message_id": "1578192515666812999",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192515666812999",
      "filed_at": "2026-12-06 20:45:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207129472962692",
@@ -271,8 +271,8 @@
      "message_id": "1578192437300428982",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192437300428982",
      "filed_at": "2026-12-06 20:45:20",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207207738802239",
@@ -283,8 +283,8 @@
      "message_id": "1578190336675684454",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190336675684454",
      "filed_at": "2026-12-06 20:45:38",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207240160776283",
@@ -295,8 +295,8 @@
      "message_id": "1578190039572291655",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190039572291655",
      "filed_at": "2026-12-06 20:45:46",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     }
    ]
   },
@@ -2237,10 +2237,10 @@
    "display_name": "shalom the jewish way",
    "avatar_url": "https://cdn.discordapp.com/avatars/1573592011582349417/cd0171cbb5a44bdcf52570addadb8f55.png?size=1024",
    "pfp": "assets\\people\\xvxzxvczxvxxz\\pfp.png",
-   "reports": 67,
+   "reports": 83,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:32",
-   "last_report": "2026-12-06 20:46:27",
+   "last_report": "2026-12-06 20:47:59",
    "messages": [
     {
      "report_id": "1579184530672320624",
@@ -2995,8 +2995,8 @@
      "message_id": "1578174723781566475",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578174723781566475",
      "filed_at": "2026-12-06 20:46:07",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579207342225100971",
@@ -3007,8 +3007,8 @@
      "message_id": "1578174403470958603",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578174403470958603",
      "filed_at": "2026-12-06 20:46:10",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579207390090363001",
@@ -3019,8 +3019,8 @@
      "message_id": "1578173691748028428",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173691748028428",
      "filed_at": "2026-12-06 20:46:22",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579207401687486494",
@@ -3043,6 +3043,198 @@
      "message_id": "1578173231829876748",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173231829876748",
      "filed_at": "2026-12-06 20:46:27",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207424064098337",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ur ugly as fuck nigga u have to larp as ami to gain relevancy",
+     "message_id": "1578173216420012063",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173216420012063",
+     "filed_at": "2026-12-06 20:46:30",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207435695034399",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ur ugly as fuck nigga",
+     "message_id": "1578173161113911327",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173161113911327",
+     "filed_at": "2026-12-06 20:46:33",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207447460188343",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "dumbass nigga shut the fuck up pok",
+     "message_id": "1578173123101073530",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173123101073530",
+     "filed_at": "2026-12-06 20:46:35",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207458587676814",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i wanna pull out this niggas organs and play w them like slime",
+     "message_id": "1578173105992507464",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173105992507464",
+     "filed_at": "2026-12-06 20:46:38",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207468758868069",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i deadass wanna punch on this niggas pregnant mother or wife to relieve my stress",
+     "message_id": "1578173060937293916",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173060937293916",
+     "filed_at": "2026-12-06 20:46:41",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207487511330889",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "dumbass nigga",
+     "message_id": "1578172978041069800",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578172978041069800",
+     "filed_at": "2026-12-06 20:46:45",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207499045937222",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ugly ass nigga",
+     "message_id": "1578172938908078232",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578172938908078232",
+     "filed_at": "2026-12-06 20:46:48",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207509313454281",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1578170938829045771",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578170938829045771",
+     "filed_at": "2026-12-06 20:46:50",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207521644585071",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA SHUT GHE FUCK UP",
+     "message_id": "1578169343450292346",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578169343450292346",
+     "filed_at": "2026-12-06 20:46:53",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207533153886308",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1578168780104794133",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578168780104794133",
+     "filed_at": "2026-12-06 20:46:56",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207545363370086",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1578168437019250831",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578168437019250831",
+     "filed_at": "2026-12-06 20:46:59",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207696991789076",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i’m not done w u nigga",
+     "message_id": "1578162554964938833",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162554964938833",
+     "filed_at": "2026-12-06 20:47:35",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207721930989760",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ur santa nigga",
+     "message_id": "1578162148469899457",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162148469899457",
+     "filed_at": "2026-12-06 20:47:41",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207733746475059",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1578162072401870899",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162072401870899",
+     "filed_at": "2026-12-06 20:47:44",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207748103577600",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "now i have to execute u nigga",
+     "message_id": "1578162013698261064",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162013698261064",
+     "filed_at": "2026-12-06 20:47:47",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207796992512160",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA SHUT THE FUCK UP POK",
+     "message_id": "1578161690498044017",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578161690498044017",
+     "filed_at": "2026-12-06 20:47:59",
      "status": "filed",
      "responded_at": null
     }
@@ -3329,23 +3521,11 @@
    "display_name": ",limited",
    "avatar_url": "https://cdn.discordapp.com/avatars/1487815143747354696/9897668af4d37775b23267eb9b2961e4.png?size=1024",
    "pfp": "assets\\people\\sextorals\\pfp.png",
-   "reports": 178,
+   "reports": 179,
    "status": "suspended",
    "first_report": "2026-12-06 19:15:55",
-   "last_report": "2026-12-06 20:43:15",
+   "last_report": "2026-12-06 20:48:15",
    "messages": [
-    {
-     "report_id": "1579203528818430147",
-     "server": "DM",
-     "channel": "damn kyra ian know u can throw it back",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "i will never claim you nigga",
-     "message_id": "1578398592819929171",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578398592819929171",
-     "filed_at": "2026-12-06 20:31:01",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:32:29"
-    },
     {
      "report_id": "1579203541170397284",
      "server": "DM",
@@ -4147,8 +4327,8 @@
      "message_id": "1578371164794003607",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578371164794003607",
      "filed_at": "2026-12-06 20:40:21",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:41:52"
+     "status": "suspended",
+     "responded_at": "2026-12-06 20:46:29"
     },
     {
      "report_id": "1579205888437256333",
@@ -4159,8 +4339,8 @@
      "message_id": "1578371142929088606",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578371142929088606",
      "filed_at": "2026-12-06 20:40:24",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:41:52"
+     "status": "suspended",
+     "responded_at": "2026-12-06 20:46:31"
     },
     {
      "report_id": "1579205903058735144",
@@ -4171,8 +4351,8 @@
      "message_id": "1578371120300826675",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578371120300826675",
      "filed_at": "2026-12-06 20:40:27",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:41:52"
+     "status": "suspended",
+     "responded_at": "2026-12-06 20:46:32"
     },
     {
      "report_id": "1579205917415833764",
@@ -4183,8 +4363,8 @@
      "message_id": "1578370956064329739",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578370956064329739",
      "filed_at": "2026-12-06 20:40:31",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:41:52"
+     "status": "suspended",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579205948721991723",
@@ -4447,8 +4627,8 @@
      "message_id": "1578368020240277648",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578368020240277648",
      "filed_at": "2026-12-06 20:42:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206474075471995",
@@ -4459,8 +4639,8 @@
      "message_id": "1578367898899062858",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367898899062858",
      "filed_at": "2026-12-06 20:42:43",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206508670091295",
@@ -4483,8 +4663,8 @@
      "message_id": "1578367780183613491",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367780183613491",
      "filed_at": "2026-12-06 20:42:54",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206534305685514",
@@ -4495,8 +4675,8 @@
      "message_id": "1578367645726543953",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367645726543953",
      "filed_at": "2026-12-06 20:42:58",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206566169813034",
@@ -4507,8 +4687,8 @@
      "message_id": "1578367451048181791",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367451048181791",
      "filed_at": "2026-12-06 20:43:05",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206578152804492",
@@ -4519,8 +4699,8 @@
      "message_id": "1578367404101337149",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367404101337149",
      "filed_at": "2026-12-06 20:43:08",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206603939254372",
@@ -4531,8 +4711,20 @@
      "message_id": "1578331693629182064",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578331693629182064",
      "filed_at": "2026-12-06 20:43:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:11"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
+    },
+    {
+     "report_id": "1579207865993011300",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "fuck yes nigga",
+     "message_id": "1578158058205618369",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578158058205618369",
+     "filed_at": "2026-12-06 20:48:15",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -4541,10 +4733,10 @@
    "display_name": "xin",
    "avatar_url": "https://cdn.discordapp.com/avatars/702999584640729199/0de151919d8854efd964457c276995dd.png?size=1024",
    "pfp": "assets\\people\\comllarp\\pfp.png",
-   "reports": 98,
+   "reports": 99,
    "status": "suspended",
    "first_report": "2026-12-06 19:22:38",
-   "last_report": "2026-12-06 20:43:11",
+   "last_report": "2026-12-06 20:48:07",
    "messages": [
     {
      "report_id": "1579186318502658079",
@@ -5467,8 +5659,8 @@
      "message_id": "1578375449128738869",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578375449128738869",
      "filed_at": "2026-12-06 20:36:04",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:37:04"
+     "status": "suspended",
+     "responded_at": "2026-12-06 20:46:28"
     },
     {
      "report_id": "1579204831002763356",
@@ -5587,8 +5779,8 @@
      "message_id": "1578370941602234369",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578370941602234369",
      "filed_at": "2026-12-06 20:40:34",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:41:52"
+     "status": "suspended",
+     "responded_at": "2026-12-06 20:46:28"
     },
     {
      "report_id": "1579205979298594857",
@@ -5683,8 +5875,8 @@
      "message_id": "1578367862790160596",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367862790160596",
      "filed_at": "2026-12-06 20:42:46",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206496091373590",
@@ -5695,8 +5887,8 @@
      "message_id": "1578367827386310750",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367827386310750",
      "filed_at": "2026-12-06 20:42:49",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206553356210238",
@@ -5707,8 +5899,8 @@
      "message_id": "1578367564189540403",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578367564189540403",
      "filed_at": "2026-12-06 20:43:02",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206591058808853",
@@ -5719,8 +5911,20 @@
      "message_id": "1578358481549922400",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578358481549922400",
      "filed_at": "2026-12-06 20:43:11",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:12"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
+    },
+    {
+     "report_id": "1579207830462930954",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga just here to clit suck",
+     "message_id": "1578159159868661842",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578159159868661842",
+     "filed_at": "2026-12-06 20:48:07",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -6197,10 +6401,10 @@
    "display_name": "social when im engineering",
    "avatar_url": "https://cdn.discordapp.com/avatars/1577611964211920951/f4f089afc8fcfb633e5cb17a57c9c7e7.png?size=1024",
    "pfp": "assets\\people\\xxxvq5\\pfp.png",
-   "reports": 62,
+   "reports": 65,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:36:41",
-   "last_report": "2026-12-06 20:43:54",
+   "last_report": "2026-12-06 20:47:32",
    "messages": [
     {
      "report_id": "1579189856167395491",
@@ -6931,8 +7135,8 @@
      "message_id": "1578207734539616297",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578207734539616297",
      "filed_at": "2026-12-06 20:43:52",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:02"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206771816407050",
@@ -6945,6 +7149,42 @@
      "filed_at": "2026-12-06 20:43:54",
      "status": "acknowledged",
      "responded_at": "2026-12-06 20:44:02"
+    },
+    {
+     "report_id": "1579207660153348186",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i said i was gonna get pizza faggot",
+     "message_id": "1578162967487320107",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162967487320107",
+     "filed_at": "2026-12-06 20:47:26",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207672446849074",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "stop being kinky with me i dont want it faggot",
+     "message_id": "1578162620131708969",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162620131708969",
+     "filed_at": "2026-12-06 20:47:29",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207685142880307",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "fuck up nigga",
+     "message_id": "1578162582630563923",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162582630563923",
+     "filed_at": "2026-12-06 20:47:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -7087,8 +7327,8 @@
      "message_id": "1578213619940724829",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578213619940724829",
      "filed_at": "2026-12-06 20:43:22",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:11"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206648189419665",
@@ -7099,8 +7339,8 @@
      "message_id": "1578213192377700393",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578213192377700393",
      "filed_at": "2026-12-06 20:43:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:11"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206658767454289",
@@ -7111,8 +7351,8 @@
      "message_id": "1578213047493988363",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578213047493988363",
      "filed_at": "2026-12-06 20:43:28",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:11"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579206671279067317",
@@ -7123,8 +7363,8 @@
      "message_id": "1578212623579746387",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578212623579746387",
      "filed_at": "2026-12-06 20:43:30",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:11"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     },
     {
      "report_id": "1579207162662490252",
@@ -7135,8 +7375,8 @@
      "message_id": "1578190937488629791",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190937488629791",
      "filed_at": "2026-12-06 20:45:28",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207173437919323",
@@ -7147,8 +7387,8 @@
      "message_id": "1578190611587006467",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190611587006467",
      "filed_at": "2026-12-06 20:45:31",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207188784750822",
@@ -7159,8 +7399,8 @@
      "message_id": "1578190582327546008",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190582327546008",
      "filed_at": "2026-12-06 20:45:34",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     }
    ]
   },
@@ -7361,10 +7601,10 @@
    "display_name": "ami the hoer",
    "avatar_url": "https://cdn.discordapp.com/avatars/1564901335881613322/fd5acfbe63055deeab3cbe9a082a2417.png?size=1024",
    "pfp": null,
-   "reports": 37,
+   "reports": 46,
    "status": "acknowledged",
    "first_report": "2026-12-06 20:19:21",
-   "last_report": "2026-12-06 20:46:19",
+   "last_report": "2026-12-06 20:48:13",
    "messages": [
     {
      "report_id": "1579200592545587340",
@@ -7423,8 +7663,8 @@
      "message_id": "1578197221491347497",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578197221491347497",
      "filed_at": "2026-12-06 20:43:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:02"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206793622724789",
@@ -7435,8 +7675,8 @@
      "message_id": "1578194922492665877",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578194922492665877",
      "filed_at": "2026-12-06 20:44:00",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206814791110777",
@@ -7459,8 +7699,8 @@
      "message_id": "1578194267485114381",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578194267485114381",
      "filed_at": "2026-12-06 20:44:07",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:44"
     },
     {
      "report_id": "1579206834454135017",
@@ -7471,8 +7711,8 @@
      "message_id": "1578194191371215051",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578194191371215051",
      "filed_at": "2026-12-06 20:44:09",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:44"
     },
     {
      "report_id": "1579206844411289682",
@@ -7483,8 +7723,8 @@
      "message_id": "1578194159326470196",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578194159326470196",
      "filed_at": "2026-12-06 20:44:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:44"
     },
     {
      "report_id": "1579206855572590683",
@@ -7495,8 +7735,8 @@
      "message_id": "1578193656177754163",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193656177754163",
      "filed_at": "2026-12-06 20:44:14",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206865043062795",
@@ -7507,8 +7747,8 @@
      "message_id": "1578193565119549551",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193565119549551",
      "filed_at": "2026-12-06 20:44:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206889525346356",
@@ -7519,8 +7759,8 @@
      "message_id": "1578193443509772300",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193443509772300",
      "filed_at": "2026-12-06 20:44:22",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206899335954533",
@@ -7531,8 +7771,8 @@
      "message_id": "1578193440112513229",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193440112513229",
      "filed_at": "2026-12-06 20:44:25",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206909058228335",
@@ -7543,8 +7783,8 @@
      "message_id": "1578193356918628445",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193356918628445",
      "filed_at": "2026-12-06 20:44:27",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206920168935586",
@@ -7555,8 +7795,8 @@
      "message_id": "1578193191490953287",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193191490953287",
      "filed_at": "2026-12-06 20:44:30",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206929660514305",
@@ -7567,8 +7807,8 @@
      "message_id": "1578193127640924275",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193127640924275",
      "filed_at": "2026-12-06 20:44:32",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206942113534103",
@@ -7579,8 +7819,8 @@
      "message_id": "1578193057931595959",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578193057931595959",
      "filed_at": "2026-12-06 20:44:35",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206951957561516",
@@ -7591,8 +7831,8 @@
      "message_id": "1578192956760788993",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192956760788993",
      "filed_at": "2026-12-06 20:44:37",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579206962187337749",
@@ -7603,8 +7843,8 @@
      "message_id": "1578192901228335216",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192901228335216",
      "filed_at": "2026-12-06 20:44:40",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:43"
     },
     {
      "report_id": "1579207033641504930",
@@ -7615,8 +7855,8 @@
      "message_id": "1578192898233737320",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192898233737320",
      "filed_at": "2026-12-06 20:44:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207045314515078",
@@ -7627,8 +7867,8 @@
      "message_id": "1578192873956970558",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192873956970558",
      "filed_at": "2026-12-06 20:45:00",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207054847909990",
@@ -7639,8 +7879,8 @@
      "message_id": "1578192853220466729",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192853220466729",
      "filed_at": "2026-12-06 20:45:03",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207068857147523",
@@ -7651,8 +7891,8 @@
      "message_id": "1578192816864104582",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192816864104582",
      "filed_at": "2026-12-06 20:45:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207079426654239",
@@ -7663,8 +7903,8 @@
      "message_id": "1578192687054590003",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192687054590003",
      "filed_at": "2026-12-06 20:45:08",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207089127952535",
@@ -7675,8 +7915,8 @@
      "message_id": "1578192686236836004",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192686236836004",
      "filed_at": "2026-12-06 20:45:10",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207098598821993",
@@ -7687,8 +7927,8 @@
      "message_id": "1578192669958737962",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192669958737962",
      "filed_at": "2026-12-06 20:45:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207119302033459",
@@ -7699,8 +7939,8 @@
      "message_id": "1578192454908125379",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578192454908125379",
      "filed_at": "2026-12-06 20:45:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207139140833290",
@@ -7711,8 +7951,8 @@
      "message_id": "1578191828568768533",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578191828568768533",
      "filed_at": "2026-12-06 20:45:22",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207148682875092",
@@ -7723,8 +7963,8 @@
      "message_id": "1578190976319627275",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190976319627275",
      "filed_at": "2026-12-06 20:45:24",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207198683172975",
@@ -7735,8 +7975,8 @@
      "message_id": "1578190546546200727",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190546546200727",
      "filed_at": "2026-12-06 20:45:36",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207216878194882",
@@ -7747,8 +7987,8 @@
      "message_id": "1578190275879116833",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190275879116833",
      "filed_at": "2026-12-06 20:45:41",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207227716411514",
@@ -7759,8 +7999,8 @@
      "message_id": "1578190076352008434",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578190076352008434",
      "filed_at": "2026-12-06 20:45:43",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:42"
     },
     {
      "report_id": "1579207318799913003",
@@ -7771,8 +8011,8 @@
      "message_id": "1578189984677236757",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578189984677236757",
      "filed_at": "2026-12-06 20:46:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579207354199703583",
@@ -7783,8 +8023,8 @@
      "message_id": "1578173873235697796",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173873235697796",
      "filed_at": "2026-12-06 20:46:13",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579207365855674368",
@@ -7795,8 +8035,8 @@
      "message_id": "1578173733208727622",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173733208727622",
      "filed_at": "2026-12-06 20:46:16",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
     },
     {
      "report_id": "1579207378266497126",
@@ -7807,6 +8047,114 @@
      "message_id": "1578173694113480856",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173694113480856",
      "filed_at": "2026-12-06 20:46:19",
+     "status": "acknowledged",
+     "responded_at": "2026-12-06 20:46:30"
+    },
+    {
+     "report_id": "1579207643531190353",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas are vultures",
+     "message_id": "1578166855661518879",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578166855661518879",
+     "filed_at": "2026-12-06 20:47:22",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207709688070275",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "that nigga ami coming for ur friend cause of pok 🐍 🐍",
+     "message_id": "1578162214400168068",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578162214400168068",
+     "filed_at": "2026-12-06 20:47:38",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207761332277289",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga in the toilet",
+     "message_id": "1578161904923447421",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578161904923447421",
+     "filed_at": "2026-12-06 20:47:50",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207773600878622",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga tryna be draco jr the nigga i enslaved to beat omar up",
+     "message_id": "1578161852104314951",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578161852104314951",
+     "filed_at": "2026-12-06 20:47:53",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207786200441033",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ugly ass nigga",
+     "message_id": "1578161772605608090",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578161772605608090",
+     "filed_at": "2026-12-06 20:47:56",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207808530915490",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_csam",
+     "content": "i send child porn to men daily cause im a slut",
+     "message_id": "1578159460071776300",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578159460071776300",
+     "filed_at": "2026-12-06 20:48:02",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207819012477181",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "oh my god nigga shut up",
+     "message_id": "1578159442409824267",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578159442409824267",
+     "filed_at": "2026-12-06 20:48:04",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207843272196096",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga took a hike over you and flagged you as his bitch after i got done twisting ur vaginas hair",
+     "message_id": "1578158655789072465",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578158655789072465",
+     "filed_at": "2026-12-06 20:48:10",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579207854378713219",
+     "server": "DM",
+     "channel": "it’s a happy taco tuesday",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i dont care nigga",
+     "message_id": "1578158077772046459",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578158077772046459",
+     "filed_at": "2026-12-06 20:48:13",
      "status": "filed",
      "responded_at": null
     }
@@ -7878,7 +8226,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1537308046366085230/b261663f3159a0af089713f9952379b4.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-06 20:43:19",
    "last_report": "2026-12-06 20:43:19",
    "messages": [
@@ -7891,8 +8239,8 @@
      "message_id": "1578289609022906380",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578289609022906380",
      "filed_at": "2026-12-06 20:43:19",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:44:11"
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:34"
     }
    ]
   },
@@ -7902,7 +8250,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1254066802473046039/646e249df10f05f77c13eb907c757ef0.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "rejected",
    "first_report": "2026-12-06 20:44:02",
    "last_report": "2026-12-06 20:44:02",
    "messages": [
@@ -7915,12 +8263,12 @@
      "message_id": "1578194890817413332",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578194890817413332",
      "filed_at": "2026-12-06 20:44:02",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-06 20:46:43"
     }
    ]
   }
  },
  "count": 29,
- "updated_at": "2026-12-06 20:46:27"
+ "updated_at": "2026-12-06 20:48:17"
 }

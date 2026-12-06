@@ -1,276 +1,561 @@
 {
- "updated_at": "2026-12-06 21:45:36",
- "count": 16,
+ "updated_at": "2026-12-06 22:00:16",
+ "count": 13,
  "servers": {
-  "821660544581763093": {
-   "name": ".fmbot",
-   "icon": "https://cdn.discordapp.com/icons/821660544581763093/466a0bc0004e180c25f447da1949233c.png?size=1024",
-   "member_count": 46939,
+  "1265805611908730931": {
+   "name": "✯  𝙍𝘿𝙉𝘼",
+   "icon": "https://cdn.discordapp.com/icons/1265805611908730931/a_d526a54a6765ca7bccf90a6ffe4dcd9a.gif?size=1024",
+   "member_count": 2777,
    "reports": 0,
    "channels": {
-    "831563282090557460": {
-     "name": "starboard",
-     "type": "text",
-     "reports": 0
-    },
-    "856212952305893376": {
-     "name": "frequently-asked",
-     "type": "text",
-     "reports": 0
-    },
-    "821661736109080596": {
+    "1278469896266711080": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "821662428785410078": {
-     "name": "github-feed",
-     "type": "text",
-     "reports": 0
-    },
-    "1288923615319822398": {
-     "name": "___hidden___",
-     "type": "forum",
-     "reports": 0
-    },
-    "920443843902582784": {
+    "1422741135851520151": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "821660918831382528": {
-     "name": "rules-info",
-     "type": "text",
-     "reports": 0
-    },
-    "1414016956683522208": {
+    "1423444042259103864": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1053441071276892180": {
+    "1317629268943179857": {
+     "name": "❋﹃﹄𝐑𝐨𝐥𝐞-𝐈𝐧𝐟𝐨",
+     "type": "text",
+     "reports": 0
+    },
+    "1270171736591302656": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1526304524468355103": {
+     "name": "✝〚𝙏𝙤𝙥-𝘾𝙡𝙖𝙣𝙨〛✝",
+     "type": "text",
+     "reports": 0
+    },
+    "1578623353273581651": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1265805612537872431": {
+     "name": "𝙂𝙚𝙣𝙚𝙧𝙖𝙡",
+     "type": "voice",
+     "reports": 0
+    },
+    "1526313291645718608": {
+     "name": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "type": "text",
+     "reports": 0
+    },
+    "1526308959177281607": {
+     "name": "࿏〘✟〙𝑨𝒏𝒏𝒐𝒖𝒏𝒄𝒆𝒎𝒆𝒏𝒕𝒔",
+     "type": "text",
+     "reports": 0
+    },
+    "1423444062257545316": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1270171385129340983": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1526314852610474186": {
+     "name": "✝〚𝙇𝙞𝙨𝙩𝙚𝙙-𝘾𝙡𝙖𝙣𝙨〛✝",
+     "type": "text",
+     "reports": 0
+    },
+    "1266852123241353309": {
+     "name": "♆〔𝙏𝙤𝙥-𝙈𝙤𝙗𝙞𝙡𝙚〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1573610584321298583": {
+     "name": "♆〔𝙏𝙤𝙥-𝙏𝙧𝙞𝙤𝙨〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1519506341972938972": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1284588448841465928": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1526313358972948542": {
+     "name": "✧「𝑴𝒆𝒅𝒊𝒂」⌑",
+     "type": "text",
+     "reports": 0
+    },
+    "1353204212334596127": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1266576666273120276": {
+     "name": "𝙝𝙖𝙣𝙜𝙤𝙪𝙩",
+     "type": "voice",
+     "reports": 0
+    },
+    "1297553982469701774": {
+     "name": "𝙍𝘿𝙉𝘼 𝙏𝙤𝙪𝙧𝙣𝙖𝙢𝙚𝙣𝙩𝙨 ✬",
+     "type": "stage_voice",
+     "reports": 0
+    },
+    "1274586520937959425": {
      "name": "___hidden___",
      "type": "voice",
      "reports": 0
     },
-    "821660970912710667": {
-     "name": "beta-changelog",
-     "type": "news",
-     "reports": 0
-    },
-    "821660949701853231": {
-     "name": "news",
-     "type": "news",
-     "reports": 0
-    },
-    "821660544581763096": {
+    "1578943016520126525": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "930575892730773555": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "984542772444925972": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "821660544581763094": {
-     "name": "General",
+    "1265826324719861770": {
+     "name": "❪.𝐠𝐠/𝐫𝐝𝐧𝐚❫   ✵  𝐂𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲  ✵",
      "type": "category",
      "reports": 0
     },
-    "821661197496614933": {
+    "1578557359666634833": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "821661209634799617": {
+    "1575264222168883232": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1482478766776254505": {
+    "1579174261522964643": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1077351542568534046": {
+    "1578535920687255634": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "821661066488578049": {
+    "1284586403791114330": {
      "name": "___hidden___",
      "type": "category",
      "reports": 0
     },
-    "1349142415394476062": {
-     "name": "downtime",
-     "type": "news",
-     "reports": 0
-    },
-    "1250567453663039509": {
-     "name": "jumble",
-     "type": "text",
-     "reports": 0
-    },
-    "898241166456266772": {
-     "name": "Use .fmbot",
+    "1266117647112867920": {
+     "name": "{.𝐠𝐠/𝐫𝐝𝐧𝐚}    ★   𝐈𝐧𝐢𝐭𝐢𝐚𝐥 𝐆𝐚𝐭𝐞    ★",
      "type": "category",
      "reports": 0
     },
-    "821660691282395177": {
-     "name": "Info",
-     "type": "category",
-     "reports": 0
-    },
-    "821661122708766720": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "875804524147798016": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "821661091566190613": {
+    "1423444073884160050": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1209161589715107950": {
+    "1266969729923551232": {
+     "name": "✝〚𝙒𝙖𝙧-𝙍𝙖𝙞𝙙-𝙇𝙤𝙜𝙨〛✝",
+     "type": "text",
+     "reports": 0
+    },
+    "1432187112350023881": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "974379082399772743": {
+    "1277032888675729478": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1006526334316576859": {
-     "name": "help",
-     "type": "forum",
+    "1526309812953022645": {
+     "name": "࿏〘✟〙𝑷𝒐𝒍𝒍𝒔",
+     "type": "text",
      "reports": 0
     },
-    "1073993559331590285": {
+    "1526303160321314916": {
+     "name": "♆〔𝙏𝙤𝙥-𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1265832785806102559": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1439825290540093614": {
      "name": "___hidden___",
      "type": "voice",
      "reports": 0
     },
-    "1260344928165167164": {
-     "name": "pixel",
+    "1442339963977994300": {
+     "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1024612908820353084": {
+    "1423444014597931231": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1278476424088653945": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1526310074723864769": {
+     "name": "❋﹃﹄𝐑𝐃𝐍𝐀-𝐀𝐃",
+     "type": "text",
+     "reports": 0
+    },
+    "1526309792748933280": {
+     "name": "〘𝑮𝒊𝒗𝒆𝒂𝒘𝒂𝒚𝒔〙",
+     "type": "text",
+     "reports": 0
+    },
+    "1526306855096160317": {
+     "name": "✝〚𝙉𝙚𝙬𝙨〛✝",
+     "type": "text",
+     "reports": 0
+    },
+    "1442966210718203904": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1332841704683737109": {
+     "name": "❋﹃﹄𝐁𝐨𝐨𝐬𝐭𝐢𝐧𝐠-𝐏𝐞𝐫𝐤𝐬",
+     "type": "text",
+     "reports": 0
+    },
+    "1526310637360250880": {
+     "name": "♆〔𝙏𝙞𝙘𝙠𝙚𝙩-𝘾𝙧𝙚𝙖𝙩𝙞𝙤𝙣〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1526304200777011261": {
+     "name": "✝〚𝙇𝘽-𝙇𝙤𝙜𝙨〛✝",
+     "type": "text",
+     "reports": 0
+    },
+    "1305382092196020296": {
      "name": "___hidden___",
      "type": "category",
      "reports": 0
     },
-    "1414016628282228886": {
-     "name": "general-2",
+    "1332839808187502642": {
+     "name": "❋    〘𝗥𝗗𝗡𝗔 𝗦𝗨𝗣𝗣𝗢𝗥𝗧〙",
+     "type": "category",
+     "reports": 0
+    },
+    "1266178993690906756": {
+     "name": "♆〔𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙-𝙇𝙤𝙜𝙨〕",
      "type": "text",
      "reports": 0
     },
-    "964933021532823632": {
-     "name": "get-supporter",
-     "type": "text",
+    "1265826364066500628": {
+     "name": "（ .𝐠𝐠/𝐫𝐝𝐧𝐚） ✺   𝑪𝒐𝒎𝒑𝒆𝒕𝒊𝒕𝒊𝒗𝒆 𝑹𝑫    ✺",
+     "type": "category",
      "reports": 0
     },
-    "822535565395755050": {
+    "1265805612537872426": {
+     "name": "〚.𝒈𝒈/𝒓𝒅𝒏𝒂〛 ❃    𝑪𝒉𝒂𝒕𝒕𝒊𝒏𝒈    ❃",
+     "type": "category",
+     "reports": 0
+    },
+    "1423444025922420736": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "898235723893850163": {
-     "name": "commands-2",
-     "type": "text",
-     "reports": 0
-    },
-    "1493889268626624533": {
-     "name": "honey-pot",
-     "type": "text",
-     "reports": 0
-    },
-    "1414575182357725246": {
+    "1265808900788195410": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "821660721925586974": {
+    "1423197333985955870": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1233811040358367325": {
+    "1266764599877832841": {
+     "name": "《.𝐠𝐠/𝐫𝐝𝐧𝐚》    ❁   𝐂𝐨𝐦𝐩𝐞𝐭𝐢𝐭𝐢𝐯𝐞 𝐂𝐥𝐚𝐧𝐬    ❁",
+     "type": "category",
+     "reports": 0
+    },
+    "1526313579119116410": {
+     "name": "✧「𝑯𝒂𝒍𝒍-𝒐𝒇-𝑭𝒂𝒎𝒆」⌑",
+     "type": "text",
+     "reports": 0
+    },
+    "1277093050195378176": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1319821167875457045": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1435705545016475699": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1265805612537872428": {
+     "name": "〘.𝒈𝒈/𝒓𝒅𝒏𝒂〙   ✧     𝑽𝒐𝒊𝒄𝒆 𝑪𝒉𝒂𝒏𝒏𝒆𝒍𝒔      ✧",
+     "type": "category",
+     "reports": 0
+    },
+    "1268318810260115639": {
+     "name": "♆〔𝙏𝙤𝙥-𝘾𝙤𝙣𝙩𝙧𝙤𝙡𝙡𝙚𝙧〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1515415976307593317": {
      "name": "___hidden___",
      "type": "voice",
      "reports": 0
     },
-    "956641038850732052": {
-     "name": "___hidden___",
+    "1526307312552378398": {
+     "name": "♆〔𝙏𝙤𝙥-𝘽𝘿𝘼〕",
      "type": "text",
      "reports": 0
     },
-    "821660746453745694": {
-     "name": "commands",
-     "type": "text",
-     "reports": 0
-    },
-    "821662409047146546": {
-     "name": "featured",
-     "type": "text",
-     "reports": 0
-    },
-    "821661793151090759": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1414016272274034890": {
-     "name": "general",
-     "type": "text",
-     "reports": 0
-    },
-    "1093620112197701632": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "917880954297667645": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "821661156652875856": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "821661709214154762": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "821661754697711636": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1260344851824775289": {
-     "name": "Games",
+    "1327080953071538218": {
+     "name": "⋆ .𝐠𝐠/𝐫𝐝𝐧𝐚  ♯  『𝖯𝗋𝗂𝗓𝖾𝖽 𝖤𝗏𝖾𝗇𝗍𝗌』  ৲",
      "type": "category",
      "reports": 0
     },
-    "1377022111859605655": {
+    "1278471497253654620": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1423415500226039961": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1526309676487016619": {
+     "name": "࿏〘✟〙𝑨𝒓𝒕𝒘𝒐𝒓𝒌",
+     "type": "text",
+     "reports": 0
+    },
+    "1526310646860222636": {
+     "name": "〘𝑻𝒐𝒖𝒓𝒏𝒂𝒎𝒆𝒏𝒕𝒔〙",
+     "type": "text",
+     "reports": 0
+    },
+    "1297550639567736923": {
+     "name": "〖.𝐠𝐠/𝐫𝐝𝐧𝐚〗   ❊  𝑪𝒐𝒎𝒑𝒆𝒕𝒊𝒕𝒊𝒗𝒆 𝑺𝒕𝒂𝒈𝒆𝒔   ❊",
+     "type": "category",
+     "reports": 0
+    },
+    "1272665961639448660": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1317629212831649802": {
+     "name": "࿏〘✟〙𝑼𝒑𝒅𝒂𝒕𝒆𝒔",
+     "type": "text",
+     "reports": 0
+    },
+    "1578108198638985288": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1282441780616232981": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1267012462545338521": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1274518637969145918": {
+     "name": "𝖯𝖠𝖢𝖪𝖨𝖭𝖦",
+     "type": "voice",
+     "reports": 0
+    },
+    "1270172118608379924": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1266576612946739222": {
+     "name": "𝙏𝙤𝙪𝙧𝙣𝙖𝙢𝙚𝙣𝙩𝙨",
+     "type": "voice",
+     "reports": 0
+    },
+    "1265808900788195409": {
+     "name": "⿻﹒𝐋𝐚𝐰𝐬",
+     "type": "text",
+     "reports": 0
+    },
+    "1526313609842528497": {
+     "name": "✧「𝑯𝒂𝒍𝒍-𝒐𝒇-𝑺𝒉𝒂𝒎𝒆」⌑",
+     "type": "text",
+     "reports": 0
+    },
+    "1266975296150700052": {
+     "name": "✧「𝑳𝒆𝒗𝒆𝒍𝒔」⌑",
+     "type": "text",
+     "reports": 0
+    },
+    "1267620131974938756": {
+     "name": "✝〚𝘽𝙡𝙖𝙘𝙠𝙡𝙞𝙨𝙩𝙨〛✝",
+     "type": "text",
+     "reports": 0
+    },
+    "1432193087706239026": {
+     "name": "Support",
+     "type": "category",
+     "reports": 0
+    },
+    "1423433511234179262": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1266574201884643440": {
+     "name": "♆〔𝙏𝙤𝙥-𝘽𝙧𝙚𝙖𝙩𝙝𝙞𝙣𝙜𝙨〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1317625195548250133": {
+     "name": "࿏〘✟〙𝑷𝒂𝒓𝒕𝒏𝒆𝒓𝒔𝒉𝒊𝒑",
+     "type": "text",
+     "reports": 0
+    },
+    "1271636034127401031": {
+     "name": "Movie-Night",
+     "type": "voice",
+     "reports": 0
+    },
+    "1423443762847416421": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1578615711784501278": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1316886389270249533": {
+     "name": "events",
+     "type": "category",
+     "reports": 0
+    },
+    "1266138835247431873": {
+     "name": "⿻﹒𝐒𝐞𝐥𝐟﹐𝐑𝐨𝐥𝐞𝐬",
+     "type": "text",
+     "reports": 0
+    },
+    "1270172373076672582": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1266184637772857375": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1266985103960313866": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1436424398214004919": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1305269465633652787": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1327081552882176021": {
+     "name": "〘𝑷𝒓𝒐𝒐𝒇-𝑶𝒇-𝑷𝒖𝒓𝒄𝒉𝒂𝒔𝒆〙",
+     "type": "text",
+     "reports": 0
+    },
+    "1332841290672373800": {
+     "name": "❋﹃﹄𝐑𝐞𝐩-𝐕𝐚𝐧𝐢𝐭𝐲",
+     "type": "text",
+     "reports": 0
+    },
+    "1270171673014046800": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1266157192122339358": {
+     "name": "❋﹃﹄𝐁𝐨𝐨𝐬𝐭𝐞𝐫𝐬",
+     "type": "text",
+     "reports": 0
+    },
+    "1266117977107861514": {
+     "name": "⿻﹒𝐖𝐞𝐥𝐜𝐨𝐦𝐞",
+     "type": "text",
+     "reports": 0
+    },
+    "1268318451781603388": {
+     "name": "♆〔𝙏𝙤𝙥-𝘿𝙪𝙤𝙨〕",
+     "type": "text",
+     "reports": 0
+    },
+    "1578261388546023588": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1526330259484446750": {
+     "name": "✧「𝑪𝒐𝒎𝒎𝒂𝒏𝒅𝒔」⌑",
+     "type": "text",
+     "reports": 0
+    },
+    "1526307699661213766": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1577804926783070288": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1526309548787368067": {
+     "name": "࿏〘✟〙𝑪𝒐𝒏𝒕𝒆𝒏𝒕",
+     "type": "text",
+     "reports": 0
+    },
+    "1578606293785120828": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1423196950546747404": {
+     "name": "___hidden___",
+     "type": "category",
      "reports": 0
     }
    }
@@ -278,7 +563,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41323,
+   "member_count": 41322,
    "reports": 0,
    "channels": {
     "1391711444860407929": {
@@ -326,11 +611,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579194621383409715": {
-     "name": "ONLY: SHAMAYAS..",
-     "type": "voice",
-     "reports": 0
-    },
     "1570900469256163511": {
      "name": "___hidden___",
      "type": "text",
@@ -361,11 +641,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579130864972075211": {
-     "name": "nnauvie's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1522024301715263659": {
      "name": "___hidden___",
      "type": "text",
@@ -394,6 +669,11 @@
     "1418809829954289785": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579217432965292032": {
+     "name": "mhcua's channel",
+     "type": "voice",
      "reports": 0
     },
     "1573184349744922775": {
@@ -454,6 +734,11 @@
     "1391715759117303808": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579204357931536525": {
+     "name": "0gz's channel",
+     "type": "voice",
      "reports": 0
     },
     "1391713299065864313": {
@@ -551,6 +836,11 @@
      "type": "text",
      "reports": 0
     },
+    "1579210050222817363": {
+     "name": "africanjew's channel",
+     "type": "voice",
+     "reports": 0
+    },
     "1392230164066209956": {
      "name": "boosters",
      "type": "text",
@@ -586,6 +876,11 @@
      "type": "text",
      "reports": 0
     },
+    "1579213975491453039": {
+     "name": "nnauvie's channel",
+     "type": "voice",
+     "reports": 0
+    },
     "1558210934772596776": {
      "name": "strikes",
      "type": "category",
@@ -614,6 +909,11 @@
     "1569157324491194389": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579225030691131576": {
+     "name": "seluena's channel",
+     "type": "voice",
      "reports": 0
     },
     "1391715676632121404": {
@@ -681,6 +981,11 @@
      "type": "voice",
      "reports": 0
     },
+    "1579208845862117497": {
+     "name": "cncbunnymisery's channel",
+     "type": "voice",
+     "reports": 0
+    },
     "1392230214125486314": {
      "name": "hall-of-fame",
      "type": "text",
@@ -735,983 +1040,678 @@
      "name": "___hidden___",
      "type": "text",
      "reports": 0
+    }
+   }
+  },
+  "1527925090661175316": {
+   "name": "oh",
+   "icon": "https://cdn.discordapp.com/icons/1527925090661175316/6adf1a9703b819c1292d70007044dbe2.png?size=1024",
+   "member_count": 272,
+   "reports": 0,
+   "channels": {
+    "1527925091458089010": {
+     "name": "02",
+     "type": "category",
+     "reports": 0
     },
-    "1579204357931536525": {
-     "name": "0gz's channel",
+    "1527925636595978331": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1527926310087954473": {
+     "name": "┃law",
+     "type": "text",
+     "reports": 0
+    },
+    "1527926310087954476": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1534527340393136188": {
+     "name": "┃cmds",
+     "type": "text",
+     "reports": 0
+    },
+    "1538126618021855273": {
+     "name": "┃psa",
+     "type": "news",
+     "reports": 0
+    },
+    "1541229547280666665": {
+     "name": "┃gen",
+     "type": "text",
+     "reports": 0
+    },
+    "1541581039409827890": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1561915266273771691": {
+     "name": "┃gate",
+     "type": "text",
+     "reports": 0
+    },
+    "1563416585027322008": {
+     "name": "04",
+     "type": "category",
+     "reports": 0
+    },
+    "1563427067830472724": {
+     "name": "Join to Create",
      "type": "voice",
      "reports": 0
     },
-    "1579208845862117497": {
-     "name": "cncbunnymisery's channel",
-     "type": "voice",
+    "1576929474816122983": {
+     "name": "03",
+     "type": "category",
      "reports": 0
     },
-    "1579210050222817363": {
-     "name": "africanjew's channel",
-     "type": "voice",
+    "1576929566428233759": {
+     "name": "┃female",
+     "type": "text",
      "reports": 0
     },
-    "1579213975491453039": {
-     "name": "nnauvie's channel",
-     "type": "voice",
+    "1576929579728248892": {
+     "name": "┃male",
+     "type": "text",
      "reports": 0
     },
-    "1579217432965292032": {
-     "name": "aideral's channel",
-     "type": "voice",
+    "1576932404617150484": {
+     "name": "01",
+     "type": "category",
      "reports": 0
     },
-    "1579219462479941747": {
-     "name": "patternology's channel",
-     "type": "voice",
+    "1576959004926673018": {
+     "name": "┃hos",
+     "type": "text",
      "reports": 0
     },
-    "1579221191548469399": {
-     "name": "qvskivv's channel",
-     "type": "voice",
+    "1576960062272839680": {
+     "name": "┃setup",
+     "type": "text",
+     "reports": 0
+    },
+    "1577012564049535157": {
+     "name": "stage",
+     "type": "stage_voice",
      "reports": 0
     }
    }
   },
-  "1530904014693077044": {
-   "name": "stuck in a dream 2018's server",
-   "icon": null,
-   "member_count": 1,
+  "1551200149248671824": {
+   "name": "Chatpacks #2026",
+   "icon": "https://cdn.discordapp.com/icons/1551200149248671824/a_b96677c1de44bafe4b7b2c7385bd533e.gif?size=1024",
+   "member_count": 462,
    "reports": 0,
    "channels": {
-    "1530904015833923595": {
-     "name": "Voice Channels",
-     "type": "category",
-     "reports": 0
-    },
-    "1530904015833923597": {
-     "name": "General",
-     "type": "voice",
-     "reports": 0
-    },
-    "1576340733600866424": {
-     "name": "a",
-     "type": "text",
-     "reports": 0
-    }
-   }
-  },
-  "1533189077627830302": {
-   "name": "Fanyu Archive",
-   "icon": "https://cdn.discordapp.com/icons/1533189077627830302/bc4f29f14ddf56e32ce90372b7d82d38.png?size=1024",
-   "member_count": 73,
-   "reports": 0,
-   "channels": {
-    "1533189803280044053": {
-     "name": "Information",
-     "type": "category",
-     "reports": 0
-    },
-    "1533189849228509275": {
-     "name": "conduct",
-     "type": "text",
-     "reports": 0
-    },
-    "1533189849228509278": {
+    "1551206848407801927": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1533190242759348425": {
-     "name": "Fanyu / Kaiden",
-     "type": "category",
-     "reports": 0
-    },
-    "1533191352521719869": {
-     "name": "all",
-     "type": "news",
-     "reports": 0
-    },
-    "1533193987903459469": {
-     "name": "c-cked",
-     "type": "news",
-     "reports": 0
-    },
-    "1533194546173968515": {
-     "name": "beg",
-     "type": "news",
-     "reports": 0
-    },
-    "1533194760293191771": {
-     "name": "shift",
-     "type": "news",
-     "reports": 0
-    },
-    "1533195077889823062": {
-     "name": "log",
-     "type": "news",
-     "reports": 0
-    },
-    "1533195226636881950": {
-     "name": "fabricated",
-     "type": "news",
-     "reports": 0
-    },
-    "1533195543864672458": {
-     "name": "switching-coms",
-     "type": "news",
-     "reports": 0
-    },
-    "1533195800815993073": {
-     "name": "audio",
-     "type": "news",
-     "reports": 0
-    },
-    "1533196263900577842": {
-     "name": "plus",
-     "type": "news",
-     "reports": 0
-    },
-    "1533196501730328698": {
-     "name": "new",
-     "type": "news",
-     "reports": 0
-    },
-    "1533196681762308306": {
-     "name": "s-xts",
-     "type": "news",
-     "reports": 0
-    },
-    "1533197345812910203": {
-     "name": "instagram",
-     "type": "news",
-     "reports": 0
-    },
-    "1533198275656679455": {
-     "name": "tender",
-     "type": "news",
-     "reports": 0
-    },
-    "1533199084175888414": {
-     "name": "face",
-     "type": "news",
-     "reports": 0
-    },
-    "1533199324912160849": {
-     "name": "parasocial",
-     "type": "news",
-     "reports": 0
-    },
-    "1533199853952307200": {
-     "name": "sub",
-     "type": "news",
-     "reports": 0
-    },
-    "1533200698794053876": {
-     "name": "public-embarrassment",
-     "type": "news",
-     "reports": 0
-    },
-    "1533201327180742706": {
-     "name": "obsession",
-     "type": "news",
-     "reports": 0
-    },
-    "1533201805314494544": {
-     "name": "reliant",
-     "type": "news",
-     "reports": 0
-    },
-    "1533202083669610616": {
-     "name": "h-mo",
-     "type": "news",
-     "reports": 0
-    },
-    "1533202598973280316": {
-     "name": "disregarded",
-     "type": "news",
-     "reports": 0
-    },
-    "1533202888699019536": {
-     "name": "ew",
-     "type": "news",
-     "reports": 0
-    },
-    "1533203333307830443": {
-     "name": "poor",
-     "type": "news",
-     "reports": 0
-    },
-    "1533203645980737536": {
-     "name": "outcasted",
-     "type": "news",
-     "reports": 0
-    },
-    "1533204118728868072": {
-     "name": "quit",
-     "type": "news",
-     "reports": 0
-    },
-    "1533204307715817623": {
-     "name": "fanned-out",
-     "type": "news",
-     "reports": 0
-    }
-   }
-  },
-  "1541255013270167674": {
-   "name": "plattmaade's server",
-   "icon": null,
-   "member_count": 1,
-   "reports": 0,
-   "channels": {
-    "1541255013790122064": {
-     "name": "Text Channels",
-     "type": "category",
-     "reports": 0
-    },
-    "1541255013790122065": {
-     "name": "Voice Channels",
-     "type": "category",
-     "reports": 0
-    },
-    "1541255013790122067": {
-     "name": "General",
-     "type": "voice",
-     "reports": 0
-    },
-    "1574417761315197038": {
-     "name": "x",
-     "type": "text",
-     "reports": 0
-    }
-   }
-  },
-  "1545500426755899443": {
-   "name": "/dial",
-   "icon": "https://cdn.discordapp.com/icons/1545500426755899443/0a899d9f234b99a822e5f642d6935e77.png?size=1024",
-   "member_count": 328,
-   "reports": 0,
-   "channels": {
-    "1565774178605596772": {
-     "name": "___hidden___",
+    "1575928915132682301": {
+     "name": "rules",
      "type": "text",
      "reports": 0
     },
-    "1570445356058280078": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656647976583268": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "1570656773675941959": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656792239804416": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656807284637798": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656821893402684": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656838159171764": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656852247584889": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570656866910998659": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1570661796262580394": {
+    "1575929028907634788": {
      "name": "psa",
      "type": "news",
      "reports": 0
     },
-    "1570897785648316426": {
-     "name": "icons",
-     "type": "forum",
-     "reports": 0
-    },
-    "1570900359818510416": {
-     "name": "⊹ ࣪ ˖ ໒꒱",
+    "1576217203169169480": {
+     "name": "⃟",
      "type": "category",
      "reports": 0
     },
-    "1575654364998275192": {
-     "name": "PRIV VC",
+    "1577423994280222741": {
+     "name": "⃟",
      "type": "category",
      "reports": 0
     },
-    "1575666857577545890": {
-     "name": "anna's vc",
-     "type": "voice",
+    "1577424050433556631": {
+     "name": "polls",
+     "type": "news",
      "reports": 0
     },
-    "1575712234892689458": {
-     "name": "sara’s vc",
-     "type": "voice",
+    "1577424251592511558": {
+     "name": "logs",
+     "type": "news",
      "reports": 0
     },
-    "1575947121453047969": {
-     "name": "courtney’s vc",
-     "type": "voice",
-     "reports": 0
-    },
-    "1576057418608279693": {
-     "name": "iris's vc",
-     "type": "voice",
-     "reports": 0
-    },
-    "1576088054349693029": {
-     "name": "x",
+    "1577424781471646010": {
+     "name": "Matches",
      "type": "category",
      "reports": 0
     },
-    "1576089915052265642": {
-     "name": "joins",
+    "1577436253886873791": {
+     "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1576217222899044413": {
-     "name": "gab's vc",
-     "type": "voice",
+    "1577667463724662844": {
+     "name": "Lists",
+     "type": "category",
      "reports": 0
     },
-    "1576541443995213904": {
-     "name": "lina's vc",
-     "type": "voice",
+    "1577667818101669928": {
+     "name": "chatpacking",
+     "type": "news",
      "reports": 0
     },
-    "1579130368538443828": {
-     "name": "hi",
+    "1577667891094880406": {
+     "name": "speedwise",
+     "type": "news",
+     "reports": 0
+    },
+    "1579191015254794280": {
+     "name": "txt-3",
+     "type": "text",
+     "reports": 0
+    },
+    "1579211371906867220": {
+     "name": "txt-2",
+     "type": "text",
+     "reports": 0
+    },
+    "1579223266613010585": {
+     "name": "txt",
      "type": "text",
      "reports": 0
     }
    }
   },
-  "1553505173136081030": {
-   "name": "millionaires club",
-   "icon": "https://cdn.discordapp.com/icons/1553505173136081030/1e6a65fd475c376c0a3226cb997a4f71.png?size=1024",
-   "member_count": 53219,
+  "1561110406955794502": {
+   "name": "ChatPacking",
+   "icon": "https://cdn.discordapp.com/icons/1561110406955794502/673a57a6785a113dfb56f54f80ace322.png?size=1024",
+   "member_count": 41639,
    "reports": 0,
    "channels": {
-    "1571991696911241420": {
-     "name": "📢・sauce-of-the-day",
-     "type": "text",
-     "reports": 0
-    },
-    "1577725161308819619": {
-     "name": "___hidden___",
+    "1567207037987987560": {
+     "name": "Important",
      "type": "category",
      "reports": 0
     },
-    "1579139857840607313": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1577725971446898708": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1553994571309121577": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1577725558215680000": {
-     "name": "___hidden___",
+    "1567207117725761646": {
+     "name": "news",
      "type": "news",
      "reports": 0
     },
-    "1565483684423930096": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564421117697982505": {
-     "name": "___hidden___",
+    "1567207541023441048": {
+     "name": "General",
      "type": "category",
      "reports": 0
     },
-    "1577725782564929666": {
-     "name": "___hidden___",
+    "1575081755310948352": {
+     "name": "txt",
      "type": "text",
      "reports": 0
     },
-    "1554002159476015114": {
-     "name": "___hidden___",
+    "1575836539621998733": {
+     "name": "txt2",
      "type": "text",
      "reports": 0
     },
-    "1579182583881662474": {
-     "name": "___hidden___",
+    "1575836559846936647": {
+     "name": "txt3",
      "type": "text",
      "reports": 0
     },
-    "1565484833852100779": {
-     "name": "🤡・shame-of-folks",
-     "type": "text",
-     "reports": 0
-    },
-    "1564423056317743115": {
-     "name": "— 🎫 SUPPORT —",
+    "1575864925950316655": {
+     "name": "2",
      "type": "category",
      "reports": 0
     },
-    "1574035359585669141": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "1565455516728172594": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "1565051020084772884": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1556110186031218858": {
-     "name": "🖌️・ui-design",
-     "type": "forum",
-     "reports": 0
-    },
-    "1565064558307975168": {
-     "name": "lihfolk-vault",
+    "1576179505222131823": {
+     "name": "v2v",
      "type": "news",
      "reports": 0
     },
-    "1578876395055218758": {
-     "name": "___hidden___",
+    "1576186926724153475": {
+     "name": "law",
      "type": "text",
      "reports": 0
     },
-    "1578876758680408241": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1565457965715038330": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1571959872868843591": {
-     "name": "📚・staff-repo",
-     "type": "text",
-     "reports": 0
-    },
-    "1565457485270225086": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1577726056134082583": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564392475605471263": {
-     "name": "🟪・vaults-skills",
-     "type": "forum",
-     "reports": 0
-    },
-    "1553989264692482109": {
-     "name": "| Intro |",
+    "1576194789982994542": {
+     "name": "We Follow Tos",
      "type": "category",
      "reports": 0
     },
-    "1556110357251096657": {
-     "name": "🎞️・animations",
-     "type": "forum",
-     "reports": 0
-    },
-    "1567982052085600516": {
+    "1576198813352202310": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1565457446804258896": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579075267144581240": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564894310334464020": {
-     "name": "___hidden___",
+    "1576199863216111616": {
+     "name": "Voice",
      "type": "category",
      "reports": 0
     },
-    "1569641467608039474": {
-     "name": "📚・reaction-roles",
+    "1576199863819960391": {
+     "name": "interface",
      "type": "text",
      "reports": 0
     },
-    "1578985442093695036": {
-     "name": "___hidden___",
-     "type": "text",
+    "1576199864738385940": {
+     "name": "Join To Create",
+     "type": "voice",
      "reports": 0
     },
-    "1573814516398034974": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579194734063394939": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578377705139736637": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1553999863673389056": {
-     "name": "| Important |",
+    "1576201543517077626": {
+     "name": "List",
      "type": "category",
      "reports": 0
     },
-    "1578548632217591959": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1567981334243049713": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1573065811504140308": {
-     "name": "folk-map-generation",
+    "1576202180468146317": {
+     "name": "tierlist",
      "type": "news",
      "reports": 0
     },
-    "1553993324019327056": {
-     "name": "📢・videos",
-     "type": "text",
+    "1576202192443023451": {
+     "name": "known",
+     "type": "news",
      "reports": 0
     },
-    "1564377200373796954": {
+    "1576205814484574299": {
+     "name": "polls",
+     "type": "news",
+     "reports": 0
+    },
+    "1576244907885076650": {
+     "name": "Customs",
+     "type": "category",
+     "reports": 0
+    },
+    "1576246778871812216": {
+     "name": "logs",
+     "type": "news",
+     "reports": 0
+    },
+    "1578086232989110456": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1556126261816991785": {
+    "1578415892155473961": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1578423018475233403": {
+     "name": "rules",
+     "type": "news",
+     "reports": 0
+    }
+   }
+  },
+  "1562944309416956024": {
+   "name": "/achievex",
+   "icon": "https://cdn.discordapp.com/icons/1562944309416956024/9d6b2a1abea51fdbdaa91ca6bdeaecb3.png?size=1024",
+   "member_count": 144,
+   "reports": 0,
+   "channels": {
+    "1562944309958025246": {
+     "name": "x",
+     "type": "category",
+     "reports": 0
+    },
+    "1562944309958025248": {
+     "name": "gate",
+     "type": "text",
+     "reports": 0
+    },
+    "1562951342912176238": {
+     "name": "rblx",
+     "type": "text",
+     "reports": 0
+    },
+    "1562951370892640266": {
+     "name": "x",
+     "type": "category",
+     "reports": 0
+    },
+    "1562951384003903570": {
+     "name": "call",
+     "type": "text",
+     "reports": 0
+    },
+    "1562952134448779345": {
+     "name": "𝙨𝙩𝙖𝙛𝙛",
+     "type": "category",
+     "reports": 0
+    },
+    "1562952257631297679": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1562952326090858697": {
+     "name": "txt",
+     "type": "text",
+     "reports": 0
+    },
+    "1562952459935158384": {
+     "name": "annc",
+     "type": "text",
+     "reports": 0
+    },
+    "1562952592009597070": {
+     "name": "roles",
+     "type": "text",
+     "reports": 0
+    },
+    "1562953193388908545": {
+     "name": "selfies",
+     "type": "text",
+     "reports": 0
+    },
+    "1562953745531412581": {
+     "name": "wallofshame",
+     "type": "text",
+     "reports": 0
+    },
+    "1562954447707967559": {
+     "name": "pics",
+     "type": "text",
+     "reports": 0
+    },
+    "1562954801053179949": {
+     "name": "vc",
+     "type": "category",
+     "reports": 0
+    },
+    "1562954803632677068": {
+     "name": "join to create",
+     "type": "voice",
+     "reports": 0
+    },
+    "1562955380269645865": {
+     "name": "law",
+     "type": "text",
+     "reports": 0
+    },
+    "1562964163670712371": {
+     "name": "x",
+     "type": "category",
+     "reports": 0
+    },
+    "1562964213285130373": {
+     "name": "boosts",
+     "type": "text",
+     "reports": 0
+    },
+    "1562964252397142036": {
+     "name": "support",
+     "type": "text",
+     "reports": 0
+    },
+    "1562965179770212472": {
+     "name": "cmds",
+     "type": "text",
+     "reports": 0
+    },
+    "1563621621854634175": {
+     "name": "playlists",
+     "type": "text",
+     "reports": 0
+    },
+    "1563692558981402736": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1563692577343930488": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1563975943138058440": {
+     "name": "vc-chat",
+     "type": "text",
+     "reports": 0
+    },
+    "1569086897689600040": {
+     "name": "vid-boost",
+     "type": "text",
+     "reports": 0
+    },
+    "1578905868836147472": {
      "name": "___hidden___",
      "type": "voice",
      "reports": 0
     },
-    "1565778174799905028": {
-     "name": "🔊・Gettin 2 work (1)",
+    "1579223166512009327": {
+     "name": ";('s channel",
+     "type": "voice",
+     "reports": 0
+    }
+   }
+  },
+  "1563281124468330638": {
+   "name": "..",
+   "icon": "https://cdn.discordapp.com/icons/1563281124468330638/e7a127021ea9fbe2ef283790ef678554.png?size=1024",
+   "member_count": 409,
+   "reports": 0,
+   "channels": {
+    "1573501729864024235": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1578447415411876054": {
+     "name": "self-roles",
+     "type": "text",
+     "reports": 0
+    },
+    "1563365181373808694": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1564332494382309376": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1563289377206178033": {
+     "name": "rules",
+     "type": "text",
+     "reports": 0
+    },
+    "1578815264756076738": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1576905542348316742": {
+     "name": "gmble",
+     "type": "text",
+     "reports": 0
+    },
+    "1563315714574782465": {
+     "name": "03",
+     "type": "category",
+     "reports": 0
+    },
+    "1563283275907342497": {
+     "name": "!",
+     "type": "category",
+     "reports": 0
+    },
+    "1563309267308650606": {
+     "name": ".",
+     "type": "category",
+     "reports": 0
+    },
+    "1576905514649133107": {
+     "name": "mdia",
+     "type": "text",
+     "reports": 0
+    },
+    "1579223246388207707": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1579222301554253854": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1563366154876227684": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1564965533957488792": {
+     "name": "___hidden___",
      "type": "voice",
      "reports": 0
     },
-    "1554294231873363968": {
-     "name": "___hidden___",
+    "1578479435177402529": {
+     "name": "𖥦",
      "type": "category",
      "reports": 0
     },
-    "1578029168375894106": {
+    "1572641079306616903": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1553505174008631451": {
+    "1577791053933846711": {
+     "name": "txt",
+     "type": "text",
+     "reports": 0
+    },
+    "1576905485959962776": {
+     "name": "cmds",
+     "type": "text",
+     "reports": 0
+    },
+    "1578470715378892883": {
+     "name": "mail",
+     "type": "news",
+     "reports": 0
+    },
+    "1579222371552993321": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1565455678515183696": {
-     "name": "___hidden___",
+    "1564332188571533533": {
+     "name": "꒱hlp",
+     "type": "category",
+     "reports": 0
+    },
+    "1576909737793167460": {
+     "name": "face-rev",
      "type": "text",
      "reports": 0
     },
-    "1566378279370231890": {
-     "name": "___hidden___",
+    "1564333515422568559": {
+     "name": "ticket",
      "type": "text",
      "reports": 0
     },
-    "1565455733196070994": {
-     "name": "___hidden___",
+    "1571493264476082207": {
+     "name": "activity",
      "type": "text",
      "reports": 0
     },
-    "1566954467495120978": {
-     "name": "🎮・game-submissions",
+    "1563281126578061494": {
+     "name": "wlc",
      "type": "text",
      "reports": 0
     },
-    "1568398951353421915": {
-     "name": "🔊・Gettin 2 work (3)",
+    "1579197215426084877": {
+     "name": "talk",
      "type": "voice",
      "reports": 0
     },
-    "1565432047097483467": {
-     "name": "— 📈 LEVELS —",
-     "type": "category",
-     "reports": 0
-    },
-    "1577726116293246996": {
-     "name": "___hidden___",
+    "1564453488640135278": {
+     "name": "shamewall",
      "type": "text",
      "reports": 0
     },
-    "1565437765481660456": {
-     "name": "lihfolk-vault-v2",
-     "type": "news",
-     "reports": 0
-    },
-    "1553505174008631449": {
-     "name": "— 💬 THE LOBBY —",
-     "type": "category",
-     "reports": 0
-    },
-    "1564421252721020948": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564406620681936936": {
-     "name": "🤖・cmds",
-     "type": "text",
-     "reports": 0
-    },
-    "1577725281811173486": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578775981936746627": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578959182080516298": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1554293658386178118": {
-     "name": "— 🚀 CREATOR HUB —",
-     "type": "category",
-     "reports": 0
-    },
-    "1556109577181724682": {
-     "name": "✨・vfx",
-     "type": "forum",
-     "reports": 0
-    },
-    "1556121493404917790": {
-     "name": "📢・announcements",
-     "type": "news",
-     "reports": 0
-    },
-    "1553993267316785192": {
-     "name": "📜・rules",
-     "type": "text",
-     "reports": 0
-    },
-    "1576629938574856292": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1556356446512488530": {
-     "name": "✨・lfdev",
-     "type": "forum",
-     "reports": 0
-    },
-    "1565778172992032778": {
-     "name": "— 🗣 Voice Channels —",
-     "type": "category",
-     "reports": 0
-    },
-    "1555466164212072540": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578800908459057405": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578374101423226960": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574957052080427048": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1568398985884991629": {
-     "name": "🔊・Gettin 2 work (4)",
+    "1577425495996367010": {
+     "name": "j2c",
      "type": "voice",
      "reports": 0
     },
-    "1579128767337726093": {
+    "1578893175764811948": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1579108042463514644": {
+    "1563315336747683890": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1578946046262771803": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564466583458418719": {
-     "name": "🔊・Waiting for Help",
-     "type": "voice",
-     "reports": 0
-    },
-    "1564927123800457256": {
-     "name": "🎉・giveaways",
-     "type": "text",
-     "reports": 0
-    },
-    "1575189339154161786": {
-     "name": "folk-treadmills",
-     "type": "news",
-     "reports": 0
-    },
-    "1565211188831322223": {
-     "name": "-  FOLK REPO🌐 -",
+    "1563285747740573857": {
+     "name": "02",
      "type": "category",
      "reports": 0
     },
-    "1556387673525194882": {
-     "name": "🎮・try-my-game",
-     "type": "forum",
-     "reports": 0
-    },
-    "1573052617402093702": {
+    "1578747593503154197": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1566182381390536865": {
+    "1563319165157380136": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1567981964131045536": {
+    "1579222277265039420": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1564420905264873584": {
-     "name": "___hidden___",
+    "1563281126578061492": {
+     "name": "04",
      "type": "category",
      "reports": 0
     },
-    "1565002437687775313": {
-     "name": "❓・questions",
-     "type": "text",
-     "reports": 0
-    },
-    "1564423135753670666": {
-     "name": "🎫・open-a-ticket",
-     "type": "text",
-     "reports": 0
-    },
-    "1565432159131410522": {
+    "1563365373582114856": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1565636456708579388": {
-     "name": "___hidden___",
+    "1577425489923154042": {
+     "name": "intrfc",
      "type": "text",
      "reports": 0
     },
-    "1564894169909170266": {
-     "name": "🏓・Game Review Stage",
-     "type": "stage_voice",
-     "reports": 0
-    },
-    "1553998577892593755": {
-     "name": "👋・welcome",
+    "1563309118100603020": {
+     "name": "do-not-type",
      "type": "text",
      "reports": 0
     },
-    "1567981250378072184": {
-     "name": "| Staff Applications |",
+    "1578474843140133134": {
+     "name": "us",
+     "type": "news",
+     "reports": 0
+    },
+    "1563328191689392238": {
+     "name": "gw",
+     "type": "text",
+     "reports": 0
+    },
+    "1578898818827812916": {
+     "name": "stalin",
+     "type": "text",
+     "reports": 0
+    },
+    "1577425487251382364": {
+     "name": "ଘvc",
      "type": "category",
      "reports": 0
     },
-    "1567982142028513320": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564885618230693939": {
-     "name": "📷・media",
-     "type": "text",
-     "reports": 0
-    },
-    "1553519204781789214": {
-     "name": "🤖・pick-your-ai-role",
-     "type": "text",
-     "reports": 0
-    },
-    "1578730755331330058": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1576798950646878239": {
-     "name": "folk-pullup-bars",
-     "type": "news",
-     "reports": 0
-    },
-    "1556109879243051098": {
-     "name": "🧊・3d-models",
-     "type": "forum",
-     "reports": 0
-    },
-    "1570176865962958899": {
-     "name": "folk-stud-voxel-models",
-     "type": "news",
-     "reports": 0
-    },
-    "1566567951824322650": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1556772053116256396": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579109910891855982": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1577950012112117920": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564894407109513326": {
-     "name": "— 🎤 GAME REVIEWS —",
-     "type": "category",
-     "reports": 0
-    },
-    "1572006732425859192": {
-     "name": "📒・qna",
-     "type": "text",
-     "reports": 0
-    },
-    "1566258891916967996": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578699360898785411": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1555668021400313999": {
-     "name": "🔊・Gettin 2 work (2)",
-     "type": "voice",
-     "reports": 0
-    },
-    "1567756132691353641": {
-     "name": "📃・staff-applications",
-     "type": "text",
-     "reports": 0
-    },
-    "1579085445717954615": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1564751747723960390": {
-     "name": "💭・general",
-     "type": "text",
-     "reports": 0
-    },
-    "1578263704976359554": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578975153520513244": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1563373919149367397": {
-     "name": "mrbeast",
-     "type": "text",
-     "reports": 0
-    },
-    "1568386839260172290": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1567828067508817961": {
-     "name": "folk-stud-gui",
-     "type": "news",
-     "reports": 0
-    },
-    "1578187030192459918": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579196678148202676": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579203499625943160": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579211335319691296": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579211719039787100": {
+    "1577513604964417587": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
@@ -1754,9 +1754,19 @@
      "type": "voice",
      "reports": 0
     },
+    "1579221005296082994": {
+     "name": "glock’s bunni's room",
+     "type": "voice",
+     "reports": 0
+    },
     "1569405643561902160": {
      "name": "・selfies-male",
      "type": "text",
+     "reports": 0
+    },
+    "1579222626906148904": {
+     "name": "SharpJustice's room",
+     "type": "voice",
      "reports": 0
     },
     "1569405608657162362": {
@@ -1777,6 +1787,11 @@
     "1569405640638599178": {
      "name": "正 JX$TICE 正",
      "type": "voice",
+     "reports": 0
+    },
+    "1579205954132779108": {
+     "name": "・txt",
+     "type": "text",
      "reports": 0
     },
     "1570544044566646966": {
@@ -1874,9 +1889,19 @@
      "type": "category",
      "reports": 0
     },
+    "1579203600603811860": {
+     "name": "ihy25's channel",
+     "type": "voice",
+     "reports": 0
+    },
     "1569405607578968224": {
      "name": "<$",
      "type": "category",
+     "reports": 0
+    },
+    "1579212028520956035": {
+     "name": "London's room",
+     "type": "voice",
      "reports": 0
     },
     "1569405605553246301": {
@@ -1907,6 +1932,11 @@
     "1569405610812899489": {
      "name": "✟",
      "type": "category",
+     "reports": 0
+    },
+    "1579222680031338516": {
+     "name": "StunnaJustice's room",
+     "type": "voice",
      "reports": 0
     },
     "1569405657659089107": {
@@ -1949,34 +1979,500 @@
      "type": "voice",
      "reports": 0
     },
-    "1579203600603811860": {
-     "name": "ihy25's channel",
+    "1579225967543451739": {
+     "name": "Berkay's room",
+     "type": "voice",
+     "reports": 0
+    }
+   }
+  },
+  "1565841598405939303": {
+   "name": "/ways 1k",
+   "icon": "https://cdn.discordapp.com/icons/1565841598405939303/a_38aef7a07f10852b7e63767a2e0f745c.gif?size=1024",
+   "member_count": 1274,
+   "reports": 0,
+   "channels": {
+    "1577740715134558288": {
+     "name": "ㆍwasted fg",
      "type": "voice",
      "reports": 0
     },
-    "1579205954132779108": {
-     "name": "・txt",
+    "1579219939141619909": {
+     "name": "romancebf's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057583100010617": {
+     "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1579210701430464563": {
-     "name": "vampyere's channel",
+    "1575950900495651030": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1575979727909556524": {
+     "name": "ㆍmariokart fg",
      "type": "voice",
      "reports": 0
     },
-    "1579212028520956035": {
-     "name": "London's room",
+    "1568699685080924292": {
+     "name": "___hidden___",
      "type": "voice",
      "reports": 0
     },
-    "1579220258416492636": {
-     "name": "StunnaJustice's room",
+    "1567057590184059001": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057596903456851": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057548438413373": {
+     "name": "partners",
+     "type": "category",
+     "reports": 0
+    },
+    "1577124714378297434": {
+     "name": "ㆍgift",
+     "type": "news",
+     "reports": 0
+    },
+    "1573789049045393419": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057589118828584": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1579217120536043551": {
+     "name": "hears1n's channel",
      "type": "voice",
      "reports": 0
     },
-    "1579221005296082994": {
-     "name": "glock’s bunni's room",
+    "1579037430789705738": {
+     "name": "c.131's channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1567057602943123548": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057598065414175": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567064653480202332": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1579110771508641882": {
+     "name": "_xyas's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057586635935846": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057562082353152": {
+     "name": "ㆍverify",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057549683982392": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1567057595431125052": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567064205906022491": {
+     "name": "ㆍinfo",
+     "type": "news",
+     "reports": 0
+    },
+    "1574793194963730462": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1573764043767025765": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057579673264209": {
+     "name": "them",
+     "type": "text",
+     "reports": 0
+    },
+    "1567058669290524813": {
+     "name": "ㆍproof",
+     "type": "news",
+     "reports": 0
+    },
+    "1567064660149010432": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567058937906204772": {
+     "name": "ㆍpsa",
+     "type": "news",
+     "reports": 0
+    },
+    "1567057580696543262": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1576753946939232287": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057536912330772": {
+     "name": "fgs",
+     "type": "category",
+     "reports": 0
+    },
+    "1567057578553512067": {
+     "name": "ad",
+     "type": "text",
+     "reports": 0
+    },
+    "1573021144091590832": {
+     "name": "remote",
+     "type": "text",
+     "reports": 0
+    },
+    "1571261179517730826": {
+     "name": "ㆍponyfg",
+     "type": "voice",
+     "reports": 0
+    },
+    "1574227997915877510": {
+     "name": "ㆍcmd",
+     "type": "text",
+     "reports": 0
+    },
+    "1579187535618252953": {
+     "name": "ㆍmsg",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057533565407252": {
+     "name": "selfies",
+     "type": "category",
+     "reports": 0
+    },
+    "1567057591987740682": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057577156808847": {
+     "name": "ㆍ g-way",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057581611024396": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057532592066630": {
+     "name": "main",
+     "type": "category",
+     "reports": 0
+    },
+    "1573021142002962503": {
+     "name": "Voice Channels",
+     "type": "category",
+     "reports": 0
+    },
+    "1573021145509134408": {
+     "name": "Join to Create",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057600242122853": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1579210759391547482": {
+     "name": "vs2x1_'s channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057555576856626": {
+     "name": "ㆍbank",
+     "type": "text",
+     "reports": 0
+    },
+    "1575950757142724719": {
+     "name": "fgs",
+     "type": "news",
+     "reports": 0
+    },
+    "1567057563231588464": {
+     "name": "ㆍcuties",
+     "type": "text",
+     "reports": 0
+    },
+    "1579214905314246817": {
+     "name": "sweetheartgf's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057553072988181": {
+     "name": "ㆍlaw",
+     "type": "text",
+     "reports": 0
+    },
+    "1575642101792645202": {
+     "name": "ㆍpanda fg",
+     "type": "voice",
+     "reports": 0
+    },
+    "1577435530961100820": {
+     "name": "ㆍsweethearts fg",
+     "type": "voice",
+     "reports": 0
+    },
+    "1567057552045514834": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1576499968569516142": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1567057531484905473": {
+     "name": "gift",
+     "type": "category",
+     "reports": 0
+    },
+    "1573421713071538217": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1574752378497015998": {
+     "name": "important",
+     "type": "category",
+     "reports": 0
+    },
+    "1567057594223300618": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    }
+   }
+  },
+  "1566579500710371340": {
+   "name": "study group",
+   "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
+   "member_count": 1094,
+   "reports": 0,
+   "channels": {
+    "1579210428192526490": {
+     "name": "ØG Adventure77(limited)'s channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1577784791624061040": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1566579501494837260": {
+     "name": "psa",
+     "type": "category",
+     "reports": 0
+    },
+    "1571950260501221377": {
+     "name": "xx",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579211665801613443": {
+     "name": "1",
+     "type": "category",
+     "reports": 0
+    },
+    "1578562984190410792": {
+     "name": "・cmds",
+     "type": "text",
+     "reports": 0
+    },
+    "1566579501662474294": {
+     "name": "-",
+     "type": "category",
+     "reports": 0
+    },
+    "1579221753929007220": {
+     "name": "ﾶ's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1573284668340576296": {
+     "name": "owner vc",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579214679962554408": {
+     "name": "hi",
+     "type": "text",
+     "reports": 0
+    },
+    "1578522304269516933": {
+     "name": "・gift",
+     "type": "text",
+     "reports": 0
+    },
+    "1566579501662474293": {
+     "name": "・pof",
+     "type": "text",
+     "reports": 0
+    },
+    "1579223021116456970": {
+     "name": "djfkshfjfkdfh's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1573349126555439174": {
+     "name": "Join to Create",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579211609094492282": {
+     "name": "・msg",
+     "type": "text",
+     "reports": 0
+    },
+    "1578936935752138765": {
+     "name": "・news",
+     "type": "text",
+     "reports": 0
+    },
+    "1579214751622242314": {
+     "name": "jitzu's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579224820544045159": {
+     "name": "shirrs's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1577711598821449920": {
+     "name": "・polls",
+     "type": "text",
+     "reports": 0
+    },
+    "1566579501494837258": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1579208123363758201": {
+     "name": "zach's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1566579501859873030": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1573768905942638643": {
+     "name": "___hidden___",
+     "type": "category",
+     "reports": 0
+    },
+    "1579225779718459536": {
+     "name": "Cha's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1566579501494837266": {
+     "name": "・gift",
+     "type": "category",
+     "reports": 0
+    },
+    "1579211438562484496": {
+     "name": "siblings's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1566579501494837261": {
+     "name": "・rules",
+     "type": "text",
+     "reports": 0
+    },
+    "1577784719154749591": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1578498892318773513": {
+     "name": "・gift²",
+     "type": "text",
+     "reports": 0
+    },
+    "1578825234155573391": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1573349124089192681": {
+     "name": "Voicemaster",
+     "type": "category",
+     "reports": 0
+    },
+    "1579165674457010210": {
+     "name": "c/006's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1573349125649469500": {
+     "name": "interface",
+     "type": "text",
+     "reports": 0
+    },
+    "1579043299975495712": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1578888938741825668": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1579049185779388508": {
+     "name": "___hidden___",
+     "type": "text",
      "reports": 0
     }
    }
@@ -1984,7 +2480,7 @@
   "1567792710851498057": {
    "name": "avengers drop",
    "icon": "https://cdn.discordapp.com/icons/1567792710851498057/1b22268b6b91059ae39411fda5f83bdc.png?size=1024",
-   "member_count": 189,
+   "member_count": 188,
    "reports": 27,
    "channels": {
     "1573989089009471549": {
@@ -2319,640 +2815,45 @@
     }
    }
   },
-  "1568458639629357056": {
-   "name": "@ComVault ❄️",
-   "icon": "https://cdn.discordapp.com/icons/1568458639629357056/20041897daa106fe99bf5ab2602b002d.png?size=1024",
-   "member_count": 193,
+  "1576288565447491715": {
+   "name": "chatpack",
+   "icon": "https://cdn.discordapp.com/icons/1576288565447491715/1851037afd973d52f28a5629d24152c8.png?size=1024",
+   "member_count": 94,
    "reports": 0,
    "channels": {
-    "1568505665067159642": {
-     "name": "rules",
+    "1576288565896286238": {
+     "name": "595",
+     "type": "category",
+     "reports": 0
+    },
+    "1576294032131366933": {
+     "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1568507749996953751": {
-     "name": "backdoored",
+    "1576346695476842768": {
+     "name": "vanish-and-jah",
      "type": "news",
      "reports": 0
     },
-    "1574952367055441930": {
-     "name": "recs",
-     "type": "news",
-     "reports": 0
-    },
-    "1568512715935187016": {
-     "name": "Sero",
-     "type": "category",
-     "reports": 0
-    },
-    "1568509478368837704": {
-     "name": "overall",
-     "type": "news",
-     "reports": 0
-    },
-    "1568508003286646914": {
-     "name": "face",
-     "type": "news",
-     "reports": 0
-    },
-    "1574465347329855678": {
-     "name": "recent-leaks",
-     "type": "news",
-     "reports": 0
-    },
-    "1568699823773843466": {
-     "name": "jane",
-     "type": "news",
-     "reports": 0
-    },
-    "1568509505493278740": {
-     "name": "packing-loses",
-     "type": "news",
-     "reports": 0
-    },
-    "1574952270208962673": {
-     "name": "595 Vs 4819",
-     "type": "category",
-     "reports": 0
-    },
-    "1568514584791486564": {
-     "name": "day",
-     "type": "news",
-     "reports": 0
-    },
-    "1568511536211959889": {
-     "name": "Irrelevant Creatures",
-     "type": "category",
-     "reports": 0
-    },
-    "1568511829783740448": {
-     "name": "vhz",
-     "type": "news",
-     "reports": 0
-    },
-    "1568509306603839558": {
-     "name": "all",
-     "type": "news",
-     "reports": 0
-    },
-    "1568507709848813691": {
-     "name": "dropping-beef",
-     "type": "news",
-     "reports": 0
-    },
-    "1571388171747590224": {
+    "1577804552445493279": {
      "name": "psa",
      "type": "news",
      "reports": 0
     },
-    "1568506739777609738": {
-     "name": "v2v",
-     "type": "news",
-     "reports": 0
-    },
-    "1568511803506303102": {
-     "name": "sahil",
-     "type": "news",
-     "reports": 0
-    },
-    "1568509260814614578": {
-     "name": "Fanyu [Kaiden]",
+    "1578079728261271633": {
+     "name": "inf",
      "type": "category",
      "reports": 0
     },
-    "1568540509029404763": {
-     "name": "face",
+    "1578079868099231795": {
+     "name": "cameron",
      "type": "news",
      "reports": 0
     },
-    "1575307065226821642": {
-     "name": "Rizzler X Maxx",
-     "type": "category",
-     "reports": 0
-    },
-    "1568530031381192784": {
-     "name": "pure",
+    "1578079919659819158": {
+     "name": "vail-aka-ethan",
      "type": "news",
-     "reports": 0
-    },
-    "1568507781240332298": {
-     "name": "kumah-copying-cam",
-     "type": "news",
-     "reports": 0
-    },
-    "1568458640652771339": {
-     "name": "Server Information",
-     "type": "category",
-     "reports": 0
-    },
-    "1574467518481825953": {
-     "name": "xelius-admits-to-being-bullied",
-     "type": "news",
-     "reports": 0
-    },
-    "1577376788743458919": {
-     "name": "general",
-     "type": "news",
-     "reports": 0
-    },
-    "1568513222099730502": {
-     "name": "face",
-     "type": "news",
-     "reports": 0
-    },
-    "1568505985423773737": {
-     "name": "debunks",
-     "type": "news",
-     "reports": 0
-    },
-    "1575307191093690500": {
-     "name": "general",
-     "type": "news",
-     "reports": 0
-    },
-    "1578231830723956787": {
-     "name": "exports",
-     "type": "news",
-     "reports": 0
-    },
-    "1570191957832114176": {
-     "name": "truth",
-     "type": "news",
-     "reports": 0
-    },
-    "1568506963929595904": {
-     "name": "Kumah [Boo]",
-     "type": "category",
-     "reports": 0
-    },
-    "1568507679922589796": {
-     "name": "1-sided-misa-obsession",
-     "type": "news",
-     "reports": 0
-    },
-    "1568512830427242596": {
-     "name": "all",
-     "type": "news",
-     "reports": 0
-    },
-    "1568507374082199582": {
-     "name": "soft",
-     "type": "news",
-     "reports": 0
-    },
-    "1572187530609299546": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1568513041841135726": {
-     "name": "Restrain",
-     "type": "category",
-     "reports": 0
-    },
-    "1577376641460478124": {
-     "name": "Skully",
-     "type": "category",
-     "reports": 0
-    },
-    "1568506799978455092": {
-     "name": "wins",
-     "type": "news",
-     "reports": 0
-    },
-    "1568509528821997628": {
-     "name": "loses-vs-cam",
-     "type": "news",
-     "reports": 0
-    },
-    "1571239995426218055": {
-     "name": "vida",
-     "type": "news",
-     "reports": 0
-    },
-    "1574467141548376275": {
-     "name": "xeliuses-voice",
-     "type": "news",
-     "reports": 0
-    },
-    "1568507291681030256": {
-     "name": "recent",
-     "type": "news",
-     "reports": 0
-    },
-    "1568509445326250125": {
-     "name": "Xelius {Cams #1 Son}",
-     "type": "category",
-     "reports": 0
-    },
-    "1574466880561741865": {
-     "name": "xeliuses-hand",
-     "type": "news",
-     "reports": 0
-    },
-    "1568507245938089994": {
-     "name": "pinned",
-     "type": "news",
-     "reports": 0
-    },
-    "1568532990919835720": {
-     "name": "vault",
-     "type": "news",
-     "reports": 0
-    },
-    "1568513148263211019": {
-     "name": "overall",
-     "type": "news",
-     "reports": 0
-    }
-   }
-  },
-  "1572734148093939752": {
-   "name": "hi",
-   "icon": null,
-   "member_count": 840,
-   "reports": 0,
-   "channels": {
-    "1572734148852977676": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1572735422969421955": {
-     "name": "click-me",
-     "type": "text",
-     "reports": 0
-    }
-   }
-  },
-  "1572830699705344122": {
-   "name": "@msgs🎄🎁",
-   "icon": "https://cdn.discordapp.com/icons/1572830699705344122/e7186714ef3a19c5bef826ee54880f27.png?size=1024",
-   "member_count": 292,
-   "reports": 0,
-   "channels": {
-    "1578888107879702639": {
-     "name": "cmds",
-     "type": "text",
-     "reports": 0
-    },
-    "1572830921919303861": {
-     "name": "law",
-     "type": "text",
-     "reports": 0
-    },
-    "1573494748197560461": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574197829809995867": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1573570034369036478": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1573331887672262817": {
-     "name": "rich",
-     "type": "news",
-     "reports": 0
-    },
-    "1572830972859252736": {
-     "name": "psa",
-     "type": "news",
-     "reports": 0
-    },
-    "1573494762403664023": {
-     "name": "interface",
-     "type": "text",
-     "reports": 0
-    },
-    "1572831190048833586": {
-     "name": "rep /msgs for pic",
-     "type": "category",
-     "reports": 0
-    },
-    "1574198698307493909": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1573508214874439821": {
-     "name": "🏰",
-     "type": "voice",
-     "reports": 0
-    },
-    "1574197800294420663": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1573331811256373269": {
-     "name": "gw",
-     "type": "news",
-     "reports": 0
-    },
-    "1576717682600976605": {
-     "name": "🎄",
-     "type": "voice",
-     "reports": 0
-    },
-    "1573331270153412649": {
-     "name": "poll",
-     "type": "news",
-     "reports": 0
-    },
-    "1574197870452547594": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578888041706164305": {
-     "name": "chat",
-     "type": "text",
-     "reports": 0
-    },
-    "1572830988122198078": {
-     "name": "skull",
-     "type": "news",
-     "reports": 0
-    },
-    "1573494763301240992": {
-     "name": "j2c",
-     "type": "voice",
-     "reports": 0
-    },
-    "1573501756963422258": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "1573508059127353495": {
-     "name": "fgs",
-     "type": "category",
-     "reports": 0
-    },
-    "1574296305403039865": {
-     "name": "___hidden___",
-     "type": "voice",
-     "reports": 0
-    },
-    "1573494761577259068": {
-     "name": "voice",
-     "type": "category",
-     "reports": 0
-    },
-    "1573494749883539526": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1572831969564164196": {
-     "name": "verify",
-     "type": "news",
-     "reports": 0
-    },
-    "1573331789466968185": {
-     "name": "🎁",
-     "type": "category",
-     "reports": 0
-    },
-    "1572831930511261737": {
-     "name": "selfies",
-     "type": "category",
-     "reports": 0
-    },
-    "1573570005956821062": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "1573331828893556757": {
-     "name": "proof",
-     "type": "text",
-     "reports": 0
-    },
-    "1573331030063054889": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1572830959789805629": {
-     "name": "📌",
-     "type": "category",
-     "reports": 0
-    },
-    "1572832009905250344": {
-     "name": "catgirls",
-     "type": "text",
-     "reports": 0
-    },
-    "1572832067371278347": {
-     "name": "catboys",
-     "type": "text",
-     "reports": 0
-    }
-   }
-  },
-  "1574134639461933136": {
-   "name": "@Beef ☃️",
-   "icon": "https://cdn.discordapp.com/icons/1574134639461933136/a8ffb835df5b14be5459e77a7d200725.png?size=1024",
-   "member_count": 146,
-   "reports": 0,
-   "channels": {
-    "1574137420478160987": {
-     "name": "Important",
-     "type": "category",
-     "reports": 0
-    },
-    "1574137441265385483": {
-     "name": "rules",
-     "type": "text",
-     "reports": 0
-    },
-    "1574137495149617392": {
-     "name": "TierList",
-     "type": "category",
-     "reports": 0
-    },
-    "1574137517496598690": {
-     "name": "tier",
-     "type": "news",
-     "reports": 0
-    },
-    "1574137538732630027": {
-     "name": "known",
-     "type": "news",
-     "reports": 0
-    },
-    "1574180790156263454": {
-     "name": "Voice Call",
-     "type": "category",
-     "reports": 0
-    },
-    "1574180790772703274": {
-     "name": "Join to Create",
-     "type": "voice",
-     "reports": 0
-    },
-    "1574180791548911619": {
-     "name": "interface",
-     "type": "text",
-     "reports": 0
-    },
-    "1574204581087543489": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1577432141489512519": {
-     "name": "psa",
-     "type": "news",
-     "reports": 0
-    }
-   }
-  },
-  "1574714027605622825": {
-   "name": "@ wbu --> join /bsf1",
-   "icon": "https://cdn.discordapp.com/icons/1574714027605622825/f584d21d9dea79e8b1c552b1524cc286.png?size=1024",
-   "member_count": 569,
-   "reports": 0,
-   "channels": {
-    "1574714028079456266": {
-     "name": "@ talk with us",
-     "type": "category",
-     "reports": 0
-    },
-    "1574726353553596429": {
-     "name": "@",
-     "type": "category",
-     "reports": 0
-    },
-    "1574726355655069758": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574726357890367622": {
-     "name": "___hidden___",
-     "type": "voice",
-     "reports": 0
-    },
-    "1574726856245121074": {
-     "name": "@",
-     "type": "category",
-     "reports": 0
-    },
-    "1574726866571624479": {
-     "name": "@",
-     "type": "category",
-     "reports": 0
-    },
-    "1574726927929835583": {
-     "name": "___hidden___",
-     "type": "category",
-     "reports": 0
-    },
-    "1574728986989305966": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574732050899148800": {
-     "name": "___hidden___",
-     "type": "news",
-     "reports": 0
-    },
-    "1574732083576971344": {
-     "name": "・book",
-     "type": "text",
-     "reports": 0
-    },
-    "1574732139629518889": {
-     "name": "@",
-     "type": "category",
-     "reports": 0
-    },
-    "1574732177843814400": {
-     "name": "___hidden___",
-     "type": "news",
-     "reports": 0
-    },
-    "1574732266410876958": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574732445981610065": {
-     "name": "___hidden___",
-     "type": "news",
-     "reports": 0
-    },
-    "1574732564109983794": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574732585404203080": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1574769689647648829": {
-     "name": "___hidden___",
-     "type": "news",
-     "reports": 0
-    },
-    "1575846266095665286": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1576200143743615096": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1576289004859564193": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1578486813809574031": {
-     "name": "・msg",
-     "type": "text",
-     "reports": 0
-    }
-   }
-  },
-  "1575508403164422255": {
-   "name": "celai",
-   "icon": null,
-   "member_count": 23,
-   "reports": 0,
-   "channels": {
-    "1575508403667865640": {
-     "name": "Text Channels",
-     "type": "category",
-     "reports": 0
-    },
-    "1575508403667865641": {
-     "name": "Voice Channels",
-     "type": "category",
-     "reports": 0
-    },
-    "1575508403667865643": {
-     "name": "General",
-     "type": "voice",
-     "reports": 0
-    },
-    "1578057685612363917": {
-     "name": "general",
-     "type": "text",
      "reports": 0
     }
    }

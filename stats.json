@@ -1,24 +1,539 @@
 {
- "servers": {},
- "reports": [],
- "messages_analyzed": 69819,
- "violations_found": 2546,
- "reports_queued": 2546,
- "reports_filed": 2185,
+ "servers": {
+  "1265805611908730931": {
+   "name": "✯  𝙍𝘿𝙉𝘼",
+   "icon": "assets\\server\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1391707789830918154": {
+   "name": "Hood Customs",
+   "icon": "assets\\hood_customs\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1551200149248671824": {
+   "name": "Chatpacks #2026",
+   "icon": "assets\\chatpacks_2026\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1561110406955794502": {
+   "name": "ChatPacking",
+   "icon": "assets\\chatpacking\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1562944309416956024": {
+   "name": "/achievex",
+   "icon": "assets\\achievex\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1563281124468330638": {
+   "name": "..",
+   "icon": "assets\\server\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1563563840619286610": {
+   "name": "/strongest",
+   "icon": "assets\\strongest\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1565841598405939303": {
+   "name": "/ways 1k",
+   "icon": "assets\\ways_1k\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1566579500710371340": {
+   "name": "study group",
+   "icon": "assets\\study_group\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1567792710851498057": {
+   "name": "avengers drop",
+   "icon": "assets\\avengers_drop\\pfp.png",
+   "reports": 20,
+   "statuses": {
+    "pending": 20,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {
+    "1570102214930993162": {
+     "name": "ami",
+     "reports": 6,
+     "statuses": {
+      "pending": 6,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 2,
+      "sub_other_threats": 4
+     },
+     "last_report": "2026-12-06 19:10:35"
+    },
+    "1574490020478320852": {
+     "name": "embarrassing",
+     "reports": 2,
+     "statuses": {
+      "pending": 2,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 2
+     },
+     "last_report": "2026-12-06 19:10:43"
+    },
+    "1574489913825698014": {
+     "name": "messages",
+     "reports": 4,
+     "statuses": {
+      "pending": 4,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 3,
+      "sub_other_threats": 1
+     },
+     "last_report": "2026-12-06 19:11:05"
+    },
+    "1573450799890174014": {
+     "name": "kwn",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-06 19:11:07"
+    },
+    "1573989089009471549": {
+     "name": "messages",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "threatening_behavior": 1
+     },
+     "last_report": "2026-12-06 19:11:12"
+    },
+    "1570791313845002283": {
+     "name": "disgusting",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 1
+     },
+     "last_report": "2026-12-06 19:11:18"
+    },
+    "1567798827925241856": {
+     "name": "jane-getting-cucked",
+     "reports": 2,
+     "statuses": {
+      "pending": 2,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 2
+     },
+     "last_report": "2026-12-06 19:11:27"
+    },
+    "1567800119896580126": {
+     "name": "shit-talking-her-fg",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_ncp": 1
+     },
+     "last_report": "2026-12-06 19:11:30"
+    },
+    "1568420603529273464": {
+     "name": "delusion-desperation",
+     "reports": 2,
+     "statuses": {
+      "pending": 2,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_racist_or_discriminatory_language_or_imagery": 2
+     },
+     "last_report": "2026-12-06 19:11:36"
+    }
+   }
+  },
+  "1576288565447491715": {
+   "name": "chatpack",
+   "icon": "assets\\chatpack\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1578581853332570173": {
+   "name": "reports",
+   "icon": "assets\\reports\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  }
+ },
+ "reports": [
+  {
+   "id": "1579183214906319051",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570102214930993162",
+   "channel": "ami",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:10:18",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183242198913066",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570102214930993162",
+   "channel": "ami",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:10:25",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183253275803780",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570102214930993162",
+   "channel": "ami",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:10:27",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183264143376407",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570102214930993162",
+   "channel": "ami",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:10:30",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183275652423894",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570102214930993162",
+   "channel": "ami",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:10:33",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183287643938877",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570102214930993162",
+   "channel": "ami",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:10:35",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183298695929996",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1574490020478320852",
+   "channel": "embarrassing",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.86,
+   "filed_at": "2026-12-06 19:10:38",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183321206882464",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1574490020478320852",
+   "channel": "embarrassing",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:10:43",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183333366309017",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1574489913825698014",
+   "channel": "messages",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:10:46",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183387577549021",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1574489913825698014",
+   "channel": "messages",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.86,
+   "filed_at": "2026-12-06 19:10:59",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183398709362760",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1574489913825698014",
+   "channel": "messages",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-06 19:11:02",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183409727545456",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1574489913825698014",
+   "channel": "messages",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:05",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183420180004904",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1573450799890174014",
+   "channel": "kwn",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:07",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183442812211373",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1573989089009471549",
+   "channel": "messages",
+   "reason": "threatening_behavior",
+   "confidence": 0.9,
+   "filed_at": "2026-12-06 19:11:12",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183466988179709",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1570791313845002283",
+   "channel": "disgusting",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:18",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183478874972357",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1567798827925241856",
+   "channel": "jane-getting-cucked",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:21",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183504644644997",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1567798827925241856",
+   "channel": "jane-getting-cucked",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:27",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183516284100708",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1567800119896580126",
+   "channel": "shit-talking-her-fg",
+   "reason": "sub_ncp",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:30",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183528598437939",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1568420603529273464",
+   "channel": "delusion-desperation",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:33",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579183541890187305",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1568420603529273464",
+   "channel": "delusion-desperation",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-06 19:11:36",
+   "status": "pending",
+   "responded_at": null
+  }
+ ],
+ "messages_analyzed": 70319,
+ "violations_found": 2573,
+ "reports_queued": 2573,
+ "reports_filed": 2212,
  "reports_failed": 8,
- "last_report_time": "2026-12-06 03:40:26",
+ "last_report_time": "2026-12-06 19:11:36",
  "outcome_actioned": 183,
  "outcome_closed": 438,
  "outcome_received": 502,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-06 19:10:00",
+ "saved_at": "2026-12-06 19:11:38",
  "summary": {
-  "filed": 2185,
+  "filed": 2212,
   "accepted": 183,
   "denied": 438,
   "failed": 8,
-  "pending": 1556,
-  "accept_rate": 8.38,
-  "markdown": "## Reporter\n2,185 filed\n183 accepted · 438 denied · 8 failed\n-# 8% accepted"
+  "pending": 1583,
+  "accept_rate": 8.27,
+  "markdown": "## Reporter\n2,212 filed\n183 accepted · 438 denied · 8 failed\n-# 8% accepted"
  }
 }

@@ -89,10 +89,10 @@
    "display_name": "this the life i chose",
    "avatar_url": "https://cdn.discordapp.com/avatars/674786312888516608/633b1000413af4ad5b1a518083c42f47.png?size=1024",
    "pfp": "assets\\people\\nagatasuki\\pfp.png",
-   "reports": 39,
+   "reports": 47,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:10:38",
-   "last_report": "2026-12-06 22:56:35",
+   "last_report": "2026-12-06 22:58:16",
    "messages": [
     {
      "report_id": "1579183298695929996",
@@ -559,6 +559,102 @@
      "message_id": "1576862880136044575",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576862880136044575",
      "filed_at": "2026-12-06 22:56:35",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240240210510014",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "dox",
+     "message_id": "1576862534554878013",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576862534554878013",
+     "filed_at": "2026-12-06 22:56:54",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240255721185484",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "retard",
+     "message_id": "1576862035659063296",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576862035659063296",
+     "filed_at": "2026-12-06 22:56:58",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240350122246218",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "god nigga you speak too much",
+     "message_id": "1576861684403019857",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576861684403019857",
+     "filed_at": "2026-12-06 22:57:21",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240367704772731",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "stab ur ugly",
+     "message_id": "1576860273879285872",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576860273879285872",
+     "filed_at": "2026-12-06 22:57:25",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240467550175373",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "LOL!",
+     "message_id": "1576860211216392333",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576860211216392333",
+     "filed_at": "2026-12-06 22:57:48",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240490291953816",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "my shitty 2025 alias is more worthy than you",
+     "message_id": "1576859760014131353",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576859760014131353",
+     "filed_at": "2026-12-06 22:57:54",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240570369613917",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "go do ur pilates faggot <@1576713933572808886>",
+     "message_id": "1576859199777013853",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576859199777013853",
+     "filed_at": "2026-12-06 22:58:13",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579240584910999652",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "<@1576713933572808886> eren, rape her",
+     "message_id": "1576858171564228619",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1576858171564228619",
+     "filed_at": "2026-12-06 22:58:16",
      "status": "filed",
      "responded_at": null
     }
@@ -13826,5 +13922,5 @@
   }
  },
  "count": 37,
- "updated_at": "2026-12-06 22:56:40"
+ "updated_at": "2026-12-06 22:58:29"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 22:58:37",
+ "updated_at": "2026-12-06 23:00:29",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -564,7 +564,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41333,
-   "reports": 36,
+   "reports": 42,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -714,7 +714,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 36
+     "reports": 42
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1039,6 +1039,11 @@
     "1579240438341308477": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579240704054526052": {
+     "name": "uwapupi's channel",
+     "type": "voice",
      "reports": 0
     }
    }
@@ -1677,11 +1682,6 @@
      "reports": 0
     },
     "1577513604964417587": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579239400544669756": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
@@ -2420,11 +2420,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579043299975495712": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1579233035851796603": {
      "name": "Ado's channel",
      "type": "voice",
@@ -2453,6 +2448,16 @@
     "1579240618058719264": {
      "name": ";'s channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1579240855343202416": {
+     "name": "georgina's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579241020317503653": {
+     "name": "___hidden___",
+     "type": "text",
      "reports": 0
     }
    }

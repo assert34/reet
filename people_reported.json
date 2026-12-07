@@ -14585,10 +14585,10 @@
    "display_name": "Bosh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": "assets\\people\\b0sh\\pfp.png",
-   "reports": 13,
+   "reports": 14,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:47",
-   "last_report": "2026-12-07 06:36:47",
+   "last_report": "2026-12-07 06:57:30",
    "messages": [
     {
      "report_id": "1579273177111208007",
@@ -14745,6 +14745,18 @@
      "filed_at": "2026-12-07 06:36:47",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579391387550621717",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "hate niggas named acid",
+     "message_id": "1579388063896051784",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579388063896051784",
+     "filed_at": "2026-12-07 06:57:30",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -14753,10 +14765,10 @@
    "display_name": "xx",
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/70514f92f32bc9260b7f80d9610f474a.png?size=1024",
    "pfp": "assets\\people\\asfjahfhj\\pfp.png",
-   "reports": 18,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:52",
-   "last_report": "2026-12-07 06:31:21",
+   "last_report": "2026-12-07 06:57:32",
    "messages": [
     {
      "report_id": "1579273198568996965",
@@ -14973,6 +14985,30 @@
      "filed_at": "2026-12-07 06:31:21",
      "status": "acknowledged",
      "responded_at": "2026-12-07 06:33:30"
+    },
+    {
+     "report_id": "1579391377010196561",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@419082723504947200> hate niggas named douglas",
+     "message_id": "1579388009391067347",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579388009391067347",
+     "filed_at": "2026-12-07 06:57:28",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579391393330368574",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "so ur name is douglas nigga.",
+     "message_id": "1579388172872192053",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579388172872192053",
+     "filed_at": "2026-12-07 06:57:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -25574,5 +25610,5 @@
   }
  },
  "count": 230,
- "updated_at": "2026-12-07 06:55:55"
+ "updated_at": "2026-12-07 06:57:32"
 }

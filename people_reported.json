@@ -32622,7 +32622,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1305653065176715327/b48f80ca466a47e8da881b10f5fccbe4.png?size=1024",
    "pfp": null,
    "reports": 3,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 12:26:53",
    "last_report": "2026-12-07 13:36:06",
    "messages": [
@@ -32659,8 +32659,8 @@
      "message_id": "1579491677414883328",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579491677414883328",
      "filed_at": "2026-12-07 13:36:06",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:36:41"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:38:45"
     }
    ]
   },
@@ -33593,10 +33593,10 @@
    "display_name": "ibs",
    "avatar_url": "https://cdn.discordapp.com/avatars/1564174889303154692/0b6d7a2b088e356e726e4bd456fb9c85.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:24:34",
-   "last_report": "2026-12-07 13:30:38",
+   "last_report": "2026-12-07 13:38:06",
    "messages": [
     {
      "report_id": "1579488795856740483",
@@ -33633,6 +33633,18 @@
      "filed_at": "2026-12-07 13:30:38",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:32:34"
+    },
+    {
+     "report_id": "1579492199153016916",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "im crying i doubt any nigga would talk to you",
+     "message_id": "1579492194841133130",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579492194841133130",
+     "filed_at": "2026-12-07 13:38:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:38:45"
     }
    ]
   },
@@ -33857,10 +33869,10 @@
    "display_name": "x",
    "avatar_url": "https://cdn.discordapp.com/avatars/1321045374982426624/07b8a1f963d55b36b6bee06e5f46f45a.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:31:36",
-   "last_report": "2026-12-07 13:35:02",
+   "last_report": "2026-12-07 13:38:53",
    "messages": [
     {
      "report_id": "1579490565203034185",
@@ -33945,6 +33957,18 @@
      "filed_at": "2026-12-07 13:35:02",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:36:43"
+    },
+    {
+     "report_id": "1579492395475804182",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "shitty",
+     "message_id": "1579492387884105810",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579492387884105810",
+     "filed_at": "2026-12-07 13:38:53",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -33998,5 +34022,5 @@
   }
  },
  "count": 359,
- "updated_at": "2026-12-07 13:37:24"
+ "updated_at": "2026-12-07 13:39:02"
 }

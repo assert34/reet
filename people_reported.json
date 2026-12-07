@@ -27042,7 +27042,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1363960615760039999/732bf0bfee6ac444621ad9511d2099cc.png?size=1024",
    "pfp": null,
    "reports": 4,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 06:05:45",
    "last_report": "2026-12-07 13:34:53",
    "messages": [
@@ -27091,8 +27091,8 @@
      "message_id": "1579491303694139516",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579491303694139516",
      "filed_at": "2026-12-07 13:34:53",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:36:42"
     }
    ]
   },
@@ -32621,10 +32621,10 @@
    "display_name": "Federal Reserve Bank",
    "avatar_url": "https://cdn.discordapp.com/avatars/1305653065176715327/b48f80ca466a47e8da881b10f5fccbe4.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:26:53",
-   "last_report": "2026-12-07 13:09:58",
+   "last_report": "2026-12-07 13:36:06",
    "messages": [
     {
      "report_id": "1579474274283167745",
@@ -32649,6 +32649,18 @@
      "filed_at": "2026-12-07 13:09:58",
      "status": "rejected",
      "responded_at": "2026-12-07 13:13:24"
+    },
+    {
+     "report_id": "1579491695169380484",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579491677414883328",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579491677414883328",
+     "filed_at": "2026-12-07 13:36:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:36:41"
     }
    ]
   },
@@ -33199,8 +33211,8 @@
      "message_id": "1579491220223295509",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579491220223295509",
      "filed_at": "2026-12-07 13:34:13",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:34:37"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:36:43"
     }
    ]
   },
@@ -33919,8 +33931,8 @@
      "message_id": "1579491044821831844",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579491044821831844",
      "filed_at": "2026-12-07 13:33:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:34:38"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:36:44"
     },
     {
      "report_id": "1579491427526770780",
@@ -33931,8 +33943,8 @@
      "message_id": "1579491409407381645",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579491409407381645",
      "filed_at": "2026-12-07 13:35:02",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:36:43"
     }
    ]
   },
@@ -33942,7 +33954,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1457172151537766642/7d830f33cab3236817a8b6b1f212beee.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 13:33:33",
    "last_report": "2026-12-07 13:33:33",
    "messages": [
@@ -33955,8 +33967,8 @@
      "message_id": "1579491050702114824",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579491050702114824",
      "filed_at": "2026-12-07 13:33:33",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:34:36"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:36:42"
     }
    ]
   },
@@ -33966,7 +33978,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1330440397335560237/a3a8038b147bc1e0a5241a4fa718b668.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 13:34:47",
    "last_report": "2026-12-07 13:34:47",
    "messages": [
@@ -33979,12 +33991,12 @@
      "message_id": "1579491278125531210",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579491278125531210",
      "filed_at": "2026-12-07 13:34:47",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:36:44"
     }
    ]
   }
  },
  "count": 359,
- "updated_at": "2026-12-07 13:35:48"
+ "updated_at": "2026-12-07 13:37:24"
 }

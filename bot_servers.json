@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 11:04:44",
+ "updated_at": "2026-12-07 11:06:20",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -981,11 +981,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579414615417430077": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1579452787270492250": {
      "name": "___hidden___",
      "type": "text",
@@ -996,7 +991,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41385,
+   "member_count": 41384,
    "reports": 595,
    "channels": {
     "1391711444860407929": {
@@ -2341,6 +2336,11 @@
      "name": "zzz",
      "type": "voice",
      "reports": 0
+    },
+    "1579453690262192239": {
+     "name": "Berkay's room",
+     "type": "voice",
+     "reports": 0
     }
    }
   },
@@ -2641,7 +2641,7 @@
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
    "member_count": 1105,
-   "reports": 161,
+   "reports": 162,
    "channels": {
     "1566579501494837258": {
      "name": "___hidden___",
@@ -2776,7 +2776,7 @@
     "1579452511914565687": {
      "name": "・msg",
      "type": "text",
-     "reports": 4
+     "reports": 5
     }
    }
   },

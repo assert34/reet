@@ -14621,10 +14621,10 @@
    "display_name": "xx",
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/70514f92f32bc9260b7f80d9610f474a.png?size=1024",
    "pfp": "assets\\people\\asfjahfhj\\pfp.png",
-   "reports": 6,
-   "status": "acknowledged",
+   "reports": 7,
+   "status": "filed",
    "first_report": "2026-12-07 01:07:52",
-   "last_report": "2026-12-07 02:44:39",
+   "last_report": "2026-12-07 02:47:25",
    "messages": [
     {
      "report_id": "1579273198568996965",
@@ -14695,8 +14695,20 @@
      "message_id": "1579327746939555863",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579327746939555863",
      "filed_at": "2026-12-07 02:44:39",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:45:12"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:47:23"
+    },
+    {
+     "report_id": "1579328448755667076",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga hates my regions <@419082723504947200>",
+     "message_id": "1579328441965223937",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579328441965223937",
+     "filed_at": "2026-12-07 02:47:25",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -18251,8 +18263,56 @@
      "responded_at": "2026-12-07 02:43:01"
     }
    ]
+  },
+  "1537043200563351593": {
+   "username": "lesesex",
+   "display_name": "ju",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1537043200563351593/3dfb4bd88e5ec27e655b1731a8a941ec.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:46:11",
+   "last_report": "2026-12-07 02:46:11",
+   "messages": [
+    {
+     "report_id": "1579328137668599839",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "sub_other_threats",
+     "content": "WORTHLESS PUNK",
+     "message_id": "1579328077375471689",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579268931657539749/1579328077375471689",
+     "filed_at": "2026-12-07 02:46:11",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:47:25"
+    }
+   ]
+  },
+  "1184324295472713779": {
+   "username": "davickkkkkk",
+   "display_name": "tohena",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1184324295472713779/c81433157c7ce33d3a9448d16c542619.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:47:30",
+   "last_report": "2026-12-07 02:47:30",
+   "messages": [
+    {
+     "report_id": "1579328469635047529",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga racks is asss",
+     "message_id": "1579328463087734935",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579328463087734935",
+     "filed_at": "2026-12-07 02:47:30",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 119,
- "updated_at": "2026-12-07 02:46:05"
+ "count": 121,
+ "updated_at": "2026-12-07 02:47:41"
 }

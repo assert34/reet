@@ -52,25 +52,25 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "assets/hood_customs/pfp.png",
-   "reports": 608,
+   "reports": 610,
    "statuses": {
     "pending": 1,
     "actioned": 3,
-    "closed": 509,
-    "received": 567
+    "closed": 510,
+    "received": 569
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
-     "reports": 608,
+     "reports": 610,
      "statuses": {
       "pending": 1,
       "actioned": 3,
-      "closed": 509,
-      "received": 567
+      "closed": 510,
+      "received": 569
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 345,
+      "sub_racist_or_discriminatory_language_or_imagery": 347,
       "sub_other_threats": 151,
       "threatening_behavior": 40,
       "sub_csam": 38,
@@ -81,7 +81,7 @@
       "sub_icaam": 15,
       "sub_other_child_safety": 1
      },
-     "last_report": "2026-12-07 12:55:02"
+     "last_report": "2026-12-07 12:56:44"
     }
    }
   },
@@ -173,20 +173,20 @@
    "icon": "assets/server/pfp.png",
    "reports": 79,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 1,
-    "closed": 59,
-    "received": 62
+    "closed": 60,
+    "received": 63
    },
    "channels": {
     "1577791053933846711": {
      "name": "txt",
      "reports": 79,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 1,
-      "closed": 59,
-      "received": 62
+      "closed": 60,
+      "received": 63
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 54,
@@ -320,12 +320,12 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "assets/study_group/pfp.png",
-   "reports": 232,
+   "reports": 233,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 0,
     "closed": 193,
-    "received": 226
+    "received": 228
    },
    "channels": {
     "1579252250084376707": {
@@ -455,22 +455,22 @@
     },
     "1579452511914565687": {
      "name": "・msg",
-     "reports": 75,
+     "reports": 76,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 59,
-      "received": 73
+      "received": 75
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 35,
+      "sub_racist_or_discriminatory_language_or_imagery": 36,
       "sub_other_threats": 36,
       "threatening_behavior": 1,
       "sub_self_harm_encouragement": 1,
       "sub_icaam": 1,
       "sub_csam": 1
      },
-     "last_report": "2026-12-07 12:55:12"
+     "last_report": "2026-12-07 12:56:20"
     }
    }
   },
@@ -1016,42 +1016,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579324003422568501",
-   "server_id": "1391707789830918154",
-   "server": "Hood Customs",
-   "channel_id": "1572699396192210995",
-   "channel": "text",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-07 02:29:45",
-   "status": "received",
-   "responded_at": "2026-12-07 02:31:55"
-  },
-  {
-   "id": "1579324078597083242",
-   "server_id": "1391707789830918154",
-   "server": "Hood Customs",
-   "channel_id": "1572699396192210995",
-   "channel": "text",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-07 02:30:03",
-   "status": "received",
-   "responded_at": "2026-12-07 02:31:55"
-  },
-  {
-   "id": "1579324324052074567",
-   "server_id": "1391707789830918154",
-   "server": "Hood Customs",
-   "channel_id": "1572699396192210995",
-   "channel": "text",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-07 02:31:02",
-   "status": "closed",
-   "responded_at": "2026-12-07 02:34:07"
-  },
   {
    "id": "1579324477630713989",
    "server_id": "1391707789830918154",
@@ -12989,8 +12953,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 12:55:00",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 12:56:29"
   },
   {
    "id": "1579481361746763816",
@@ -13001,8 +12965,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 12:55:02",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 12:56:31"
   },
   {
    "id": "1579481403358314520",
@@ -13013,28 +12977,64 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 12:55:12",
+   "status": "received",
+   "responded_at": "2026-12-07 12:56:29"
+  },
+  {
+   "id": "1579481606719012945",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 12:56:00",
+   "status": "received",
+   "responded_at": "2026-12-07 12:56:31"
+  },
+  {
+   "id": "1579481690068222023",
+   "server_id": "1566579500710371340",
+   "server": "study group",
+   "channel_id": "1579452511914565687",
+   "channel": "・msg",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 12:56:20",
+   "status": "received",
+   "responded_at": "2026-12-07 12:56:29"
+  },
+  {
+   "id": "1579481789809041518",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 12:56:44",
    "status": "pending",
    "responded_at": null
   }
  ],
- "messages_analyzed": 198804,
- "violations_found": 7859,
- "reports_queued": 7859,
- "reports_filed": 5229,
+ "messages_analyzed": 198956,
+ "violations_found": 7862,
+ "reports_queued": 7862,
+ "reports_filed": 5232,
  "reports_failed": 73,
- "last_report_time": "2026-12-07 12:55:12",
+ "last_report_time": "2026-12-07 12:56:44",
  "outcome_actioned": 313,
- "outcome_closed": 2516,
- "outcome_received": 3341,
+ "outcome_closed": 2520,
+ "outcome_received": 3348,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 12:55:29",
+ "saved_at": "2026-12-07 12:57:06",
  "summary": {
-  "filed": 5229,
+  "filed": 5232,
   "accepted": 313,
-  "denied": 2516,
+  "denied": 2520,
   "failed": 73,
-  "pending": 2327,
-  "accept_rate": 5.99,
-  "markdown": "## Reporter\n5,229 filed\n313 accepted · 2,516 denied · 73 failed\n-# 6% accepted"
+  "pending": 2326,
+  "accept_rate": 5.98,
+  "markdown": "## Reporter\n5,232 filed\n313 accepted · 2,520 denied · 73 failed\n-# 6% accepted"
  }
 }

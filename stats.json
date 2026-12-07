@@ -175,7 +175,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 1,
-    "closed": 57,
+    "closed": 58,
     "received": 61
    },
    "channels": {
@@ -185,7 +185,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 1,
-      "closed": 57,
+      "closed": 58,
       "received": 61
      },
      "reasons": {
@@ -13011,28 +13011,28 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 12:26:53",
-   "status": "received",
-   "responded_at": "2026-12-07 12:27:53"
+   "status": "closed",
+   "responded_at": "2026-12-07 12:29:54"
   }
  ],
- "messages_analyzed": 196157,
- "violations_found": 7830,
- "reports_queued": 7830,
+ "messages_analyzed": 196274,
+ "violations_found": 7831,
+ "reports_queued": 7831,
  "reports_filed": 5192,
  "reports_failed": 68,
  "last_report_time": "2026-12-07 12:26:53",
  "outcome_actioned": 313,
- "outcome_closed": 2490,
+ "outcome_closed": 2492,
  "outcome_received": 3309,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 12:29:44",
+ "saved_at": "2026-12-07 12:31:20",
  "summary": {
   "filed": 5192,
   "accepted": 313,
-  "denied": 2490,
+  "denied": 2492,
   "failed": 68,
-  "pending": 2321,
+  "pending": 2319,
   "accept_rate": 6.03,
-  "markdown": "## Reporter\n5,192 filed\n313 accepted · 2,490 denied · 68 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,192 filed\n313 accepted · 2,492 denied · 68 failed\n-# 6% accepted"
  }
 }

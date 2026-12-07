@@ -13229,10 +13229,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 79,
+   "reports": 81,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 09:46:11",
+   "last_report": "2026-12-07 09:53:48",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14181,6 +14181,30 @@
      "filed_at": "2026-12-07 09:46:11",
      "status": "acknowledged",
      "responded_at": "2026-12-07 09:48:27"
+    },
+    {
+     "report_id": "1579435499909677069",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga said ley",
+     "message_id": "1579435451008163882",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579435451008163882",
+     "filed_at": "2026-12-07 09:52:48",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579435750200451184",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga what",
+     "message_id": "1579435740222464056",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579435740222464056",
+     "filed_at": "2026-12-07 09:53:48",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30098,5 +30122,5 @@
   }
  },
  "count": 293,
- "updated_at": "2026-12-07 09:52:25"
+ "updated_at": "2026-12-07 09:54:01"
 }

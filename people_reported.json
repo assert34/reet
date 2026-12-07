@@ -14585,10 +14585,10 @@
    "display_name": "Bosh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": "assets\\people\\b0sh\\pfp.png",
-   "reports": 9,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:47",
-   "last_report": "2026-12-07 06:21:55",
+   "last_report": "2026-12-07 06:24:23",
    "messages": [
     {
      "report_id": "1579273177111208007",
@@ -14683,8 +14683,8 @@
      "message_id": "1579382248963051585",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579382248963051585",
      "filed_at": "2026-12-07 06:21:27",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:21:35"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:24:34"
     },
     {
      "report_id": "1579382427850113094",
@@ -14695,6 +14695,30 @@
      "message_id": "1579382423710605353",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579382423710605353",
      "filed_at": "2026-12-07 06:21:55",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:24:35"
+    },
+    {
+     "report_id": "1579382982190567486",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga don’t ever adlibb ur own beat",
+     "message_id": "1579382973168488530",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579382973168488530",
+     "filed_at": "2026-12-07 06:24:06",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579383051610357884",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga screaming in my ear with a alien voice",
+     "message_id": "1579383047847940189",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579383047847940189",
+     "filed_at": "2026-12-07 06:24:23",
      "status": "filed",
      "responded_at": null
     }
@@ -18941,10 +18965,10 @@
    "display_name": ".",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": "assets/people/nn8271/pfp.png",
-   "reports": 5,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:12:07",
-   "last_report": "2026-12-07 06:21:41",
+   "last_report": "2026-12-07 06:24:59",
    "messages": [
     {
      "report_id": "1579319563726880829",
@@ -18991,8 +19015,8 @@
      "message_id": "1579382001310507010",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579382001310507010",
      "filed_at": "2026-12-07 06:20:14",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:21:43"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:23:54"
     },
     {
      "report_id": "1579382373630484642",
@@ -19003,6 +19027,30 @@
      "message_id": "1579382272312877059",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579382272312877059",
      "filed_at": "2026-12-07 06:21:41",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:23:54"
+    },
+    {
+     "report_id": "1579383005645115432",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Js these 2 whores",
+     "message_id": "1579383001706659871",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579383001706659871",
+     "filed_at": "2026-12-07 06:24:12",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579383202055725059",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Whore asking me how is she a whore",
+     "message_id": "1579383198402482307",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579383198402482307",
+     "filed_at": "2026-12-07 06:24:59",
      "status": "filed",
      "responded_at": null
     }
@@ -23225,10 +23273,10 @@
    "display_name": "⸝⸝× ·̫ ×⸝⸝",
    "avatar_url": "https://cdn.discordapp.com/avatars/1110984042284859442/96628a7dc1334a68d307c7e709d96ba1.png?size=1024",
    "pfp": null,
-   "reports": 5,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:56:18",
-   "last_report": "2026-12-07 06:20:18",
+   "last_report": "2026-12-07 06:24:32",
    "messages": [
     {
      "report_id": "1579360883862413312",
@@ -23287,8 +23335,32 @@
      "message_id": "1579382018406350849",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579382018406350849",
      "filed_at": "2026-12-07 06:20:18",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:21:42"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:23:54"
+    },
+    {
+     "report_id": "1579382976800882791",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Shut up cuck",
+     "message_id": "1579382972530954384",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579382972530954384",
+     "filed_at": "2026-12-07 06:24:05",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579383089635922043",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "How are we whores",
+     "message_id": "1579383085261258835",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579383085261258835",
+     "filed_at": "2026-12-07 06:24:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -24271,8 +24343,8 @@
      "message_id": "1579382601003565157",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579382601003565157",
      "filed_at": "2026-12-07 06:22:37",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:24:35"
     },
     {
      "report_id": "1579382656540352604",
@@ -24283,8 +24355,8 @@
      "message_id": "1579382651922415669",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579382651922415669",
      "filed_at": "2026-12-07 06:22:49",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:24:34"
     }
    ]
   },
@@ -24641,10 +24713,10 @@
    "display_name": "x_v",
    "avatar_url": "https://cdn.discordapp.com/avatars/1573208212973428777/57865edf5175c95f6e67d841acbb67c2.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:07:43",
-   "last_report": "2026-12-07 06:15:30",
+   "last_report": "2026-12-07 06:24:20",
    "messages": [
     {
      "report_id": "1579378856475754577",
@@ -24681,6 +24753,18 @@
      "filed_at": "2026-12-07 06:15:30",
      "status": "acknowledged",
      "responded_at": "2026-12-07 06:17:21"
+    },
+    {
+     "report_id": "1579383038389919806",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "I cuck you on a daily basis i’m so sorry pup",
+     "message_id": "1579383034443079721",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579383034443079721",
+     "filed_at": "2026-12-07 06:24:20",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -24715,8 +24799,8 @@
      "message_id": "1579382280315740223",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579382280315740223",
      "filed_at": "2026-12-07 06:21:43",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:23:49"
     }
    ]
   },
@@ -24854,5 +24938,5 @@
   }
  },
  "count": 220,
- "updated_at": "2026-12-07 06:23:45"
+ "updated_at": "2026-12-07 06:25:22"
 }

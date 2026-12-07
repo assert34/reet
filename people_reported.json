@@ -18439,8 +18439,8 @@
      "message_id": "1579464691556687904",
      "jump_url": "https://discord.com/channels/1551200149248671824/1579389755328692284/1579464691556687904",
      "filed_at": "2026-12-07 11:48:50",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:51:00"
     }
    ]
   },
@@ -30677,10 +30677,10 @@
    "display_name": "Fkn Up A Check",
    "avatar_url": "https://cdn.discordapp.com/avatars/1551033499903852657/bb6c13388dba5b7ce2115a87f8a724ae.png?size=1024",
    "pfp": null,
-   "reports": 18,
+   "reports": 19,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:45:30",
-   "last_report": "2026-12-07 11:49:18",
+   "last_report": "2026-12-07 11:50:29",
    "messages": [
     {
      "report_id": "1579448765906165831",
@@ -30895,6 +30895,18 @@
      "message_id": "1579464769054838786",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579464769054838786",
      "filed_at": "2026-12-07 11:49:18",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:51:00"
+    },
+    {
+     "report_id": "1579465116674695260",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "dont uqesition mark me retard",
+     "message_id": "1579465112316674089",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579465112316674089",
+     "filed_at": "2026-12-07 11:50:29",
      "status": "filed",
      "responded_at": null
     }
@@ -31649,10 +31661,10 @@
    "display_name": "deleted_user_fd8b9c069b94",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 11:48:39",
-   "last_report": "2026-12-07 11:49:30",
+   "last_report": "2026-12-07 11:50:31",
    "messages": [
     {
      "report_id": "1579464653690503230",
@@ -31663,8 +31675,8 @@
      "message_id": "1579464647923212431",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579464647923212431",
      "filed_at": "2026-12-07 11:48:39",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 11:48:57"
+     "status": "rejected",
+     "responded_at": "2026-12-07 11:51:01"
     },
     {
      "report_id": "1579464869990895676",
@@ -31675,12 +31687,24 @@
      "message_id": "1579464865506922587",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579464865506922587",
      "filed_at": "2026-12-07 11:49:30",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:51:02"
+    },
+    {
+     "report_id": "1579465123125526649",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i’m p sure nigga does twitter to",
+     "message_id": "1579465116569833643",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579465116569833643",
+     "filed_at": "2026-12-07 11:50:31",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:51:01"
     }
    ]
   }
  },
  "count": 318,
- "updated_at": "2026-12-07 11:49:41"
+ "updated_at": "2026-12-07 11:51:17"
 }

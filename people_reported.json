@@ -17777,10 +17777,10 @@
    "display_name": "huge",
    "avatar_url": "https://cdn.discordapp.com/avatars/419082723504947200/baa8187f57979991d38812e415d41191.png?size=1024",
    "pfp": "assets/people/kurayei/pfp.png",
-   "reports": 12,
+   "reports": 13,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:03:37",
-   "last_report": "2026-12-07 04:46:11",
+   "last_report": "2026-12-07 04:50:28",
    "messages": [
     {
      "report_id": "1579317425197944892",
@@ -17925,6 +17925,18 @@
      "filed_at": "2026-12-07 04:46:11",
      "status": "rejected",
      "responded_at": "2026-12-07 04:48:44"
+    },
+    {
+     "report_id": "1579359418385178788",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "im making a rogue demon montage of this nigga",
+     "message_id": "1579359413448220746",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359413448220746",
+     "filed_at": "2026-12-07 04:50:28",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -20213,10 +20225,10 @@
    "display_name": "day",
    "avatar_url": "https://cdn.discordapp.com/avatars/1531742339197046802/649bfe648d25e157113440ca47ebb825.png?size=1024",
    "pfp": null,
-   "reports": 9,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:32:40",
-   "last_report": "2026-12-07 04:37:47",
+   "last_report": "2026-12-07 04:50:36",
    "messages": [
     {
      "report_id": "1579339837029482640",
@@ -20323,6 +20335,18 @@
      "message_id": "1579356221792854087",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579356221792854087",
      "filed_at": "2026-12-07 04:37:47",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579359448550613043",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "5-2 my favor ur fucking ass nigga",
+     "message_id": "1579359443869503552",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359443869503552",
+     "filed_at": "2026-12-07 04:50:36",
      "status": "filed",
      "responded_at": null
     }
@@ -22274,5 +22298,5 @@
   }
  },
  "count": 186,
- "updated_at": "2026-12-07 04:49:03"
+ "updated_at": "2026-12-07 04:50:39"
 }

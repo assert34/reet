@@ -52,26 +52,26 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "assets/hood_customs/pfp.png",
-   "reports": 533,
+   "reports": 535,
    "statuses": {
     "pending": 0,
     "actioned": 3,
-    "closed": 438,
-    "received": 497
+    "closed": 440,
+    "received": 499
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
-     "reports": 533,
+     "reports": 535,
      "statuses": {
       "pending": 0,
       "actioned": 3,
-      "closed": 438,
-      "received": 497
+      "closed": 440,
+      "received": 499
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 306,
-      "sub_other_threats": 131,
+      "sub_racist_or_discriminatory_language_or_imagery": 307,
+      "sub_other_threats": 132,
       "threatening_behavior": 39,
       "sub_csam": 28,
       "sub_illicit_goods": 8,
@@ -81,7 +81,7 @@
       "sub_icaam": 13,
       "sub_other_child_safety": 1
      },
-     "last_report": "2026-12-07 08:04:43"
+     "last_report": "2026-12-07 08:07:37"
     }
    }
   },
@@ -900,30 +900,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579239875406725280",
-   "server_id": "1391707789830918154",
-   "server": "Hood Customs",
-   "channel_id": "1572699396192210995",
-   "channel": "text",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.86,
-   "filed_at": "2026-12-06 22:55:27",
-   "status": "closed",
-   "responded_at": "2026-12-06 22:58:35"
-  },
-  {
-   "id": "1579239953219592343",
-   "server_id": "1391707789830918154",
-   "server": "Hood Customs",
-   "channel_id": "1572699396192210995",
-   "channel": "text",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 22:55:46",
-   "status": "closed",
-   "responded_at": "2026-12-06 22:58:35"
-  },
   {
    "id": "1579239967245471807",
    "server_id": "1391707789830918154",
@@ -12885,8 +12861,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:04:40",
-   "status": "received",
-   "responded_at": "2026-12-07 08:05:41"
+   "status": "closed",
+   "responded_at": "2026-12-07 08:07:45"
   },
   {
    "id": "1579408302050254900",
@@ -12897,28 +12873,52 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:04:43",
+   "status": "closed",
+   "responded_at": "2026-12-07 08:07:44"
+  },
+  {
+   "id": "1579408784554459207",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 08:06:39",
    "status": "received",
-   "responded_at": "2026-12-07 08:05:40"
+   "responded_at": "2026-12-07 08:07:44"
+  },
+  {
+   "id": "1579409029770387466",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 08:07:37",
+   "status": "received",
+   "responded_at": "2026-12-07 08:07:43"
   }
  ],
- "messages_analyzed": 179993,
- "violations_found": 7566,
- "reports_queued": 7566,
- "reports_filed": 4863,
+ "messages_analyzed": 180130,
+ "violations_found": 7568,
+ "reports_queued": 7568,
+ "reports_filed": 4866,
  "reports_failed": 48,
- "last_report_time": "2026-12-07 08:04:43",
+ "last_report_time": "2026-12-07 08:07:37",
  "outcome_actioned": 309,
- "outcome_closed": 2229,
- "outcome_received": 2987,
+ "outcome_closed": 2232,
+ "outcome_received": 2990,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 08:06:26",
+ "saved_at": "2026-12-07 08:08:02",
  "summary": {
-  "filed": 4863,
+  "filed": 4866,
   "accepted": 309,
-  "denied": 2229,
+  "denied": 2232,
   "failed": 48,
   "pending": 2277,
   "accept_rate": 6.35,
-  "markdown": "## Reporter\n4,863 filed\n309 accepted · 2,229 denied · 48 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n4,866 filed\n309 accepted · 2,232 denied · 48 failed\n-# 6% accepted"
  }
 }

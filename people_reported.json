@@ -16902,7 +16902,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1544205397194313809/d32b422ea92d01d868e7af1bfbb7e646.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:04:10",
    "last_report": "2026-12-07 02:04:10",
    "messages": [
@@ -16915,8 +16915,8 @@
      "message_id": "1579317559994482739",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579317559994482739",
      "filed_at": "2026-12-07 02:04:10",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:04:45"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:16:25"
     }
    ]
   },
@@ -17455,8 +17455,8 @@
      "message_id": "1579320156918910997",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579320156918910997",
      "filed_at": "2026-12-07 02:14:40",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:16:27"
     }
    ]
   },
@@ -17525,10 +17525,10 @@
    "display_name": "yoki",
    "avatar_url": "https://cdn.discordapp.com/avatars/1253074719574327379/bb3bb4bb20a91f85f6b0ce57da3be9a0.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "filed",
+   "reports": 3,
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:15:33",
-   "last_report": "2026-12-07 02:15:35",
+   "last_report": "2026-12-07 02:15:51",
    "messages": [
     {
      "report_id": "1579320428025872515",
@@ -17539,8 +17539,8 @@
      "message_id": "1579320376637395076",
      "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579320376637395076",
      "filed_at": "2026-12-07 02:15:33",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:16:26"
     },
     {
      "report_id": "1579320439921049611",
@@ -17551,12 +17551,24 @@
      "message_id": "1579320417267613827",
      "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579320417267613827",
      "filed_at": "2026-12-07 02:15:35",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:16:26"
+    },
+    {
+     "report_id": "1579320505867960462",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_threats",
+     "content": "can u run tho? fat ass",
+     "message_id": "1579320494526824660",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579320494526824660",
+     "filed_at": "2026-12-07 02:15:51",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:16:26"
     }
    ]
   }
  },
  "count": 102,
- "updated_at": "2026-12-07 02:15:40"
+ "updated_at": "2026-12-07 02:17:16"
 }

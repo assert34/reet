@@ -25673,10 +25673,10 @@
    "display_name": "vxqurc",
    "avatar_url": "https://cdn.discordapp.com/avatars/1459756603103379477/d272dca7d7aa82c0ac46ae4c3d908819.png?size=1024",
    "pfp": null,
-   "reports": 5,
-   "status": "rejected",
+   "reports": 6,
+   "status": "filed",
    "first_report": "2026-12-07 05:02:29",
-   "last_report": "2026-12-07 13:10:01",
+   "last_report": "2026-12-07 13:40:56",
    "messages": [
     {
      "report_id": "1579362442146746398",
@@ -25737,6 +25737,18 @@
      "filed_at": "2026-12-07 13:10:01",
      "status": "rejected",
      "responded_at": "2026-12-07 13:13:23"
+    },
+    {
+     "report_id": "1579492911953870898",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga js go on dark web search for virus",
+     "message_id": "1579492907109580850",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579492907109580850",
+     "filed_at": "2026-12-07 13:40:56",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -33845,10 +33857,10 @@
    "display_name": "f",
    "avatar_url": "https://cdn.discordapp.com/avatars/427137957976342529/98f6d943418bfe101b4fd241ecd4cd28.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 13:31:04",
-   "last_report": "2026-12-07 13:31:04",
+   "last_report": "2026-12-07 13:41:38",
    "messages": [
     {
      "report_id": "1579490429156728913",
@@ -33861,6 +33873,18 @@
      "filed_at": "2026-12-07 13:31:04",
      "status": "rejected",
      "responded_at": "2026-12-07 13:34:40"
+    },
+    {
+     "report_id": "1579493089289048066",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "still costs more than ur shitty account",
+     "message_id": "1579493083765145661",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493083765145661",
+     "filed_at": "2026-12-07 13:41:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -33967,8 +33991,8 @@
      "message_id": "1579492387884105810",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579492387884105810",
      "filed_at": "2026-12-07 13:38:53",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:40:48"
     },
     {
      "report_id": "1579492522621665381",
@@ -33979,8 +34003,8 @@
      "message_id": "1579492516170956912",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579492516170956912",
      "filed_at": "2026-12-07 13:39:23",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:40:48"
     }
    ]
   },
@@ -34013,10 +34037,10 @@
    "display_name": "SLOTH THE COMBOSS",
    "avatar_url": "https://cdn.discordapp.com/avatars/1330440397335560237/a3a8038b147bc1e0a5241a4fa718b668.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:34:47",
-   "last_report": "2026-12-07 13:34:47",
+   "last_report": "2026-12-07 13:41:37",
    "messages": [
     {
      "report_id": "1579491362540097701",
@@ -34029,10 +34053,34 @@
      "filed_at": "2026-12-07 13:34:47",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:36:44"
+    },
+    {
+     "report_id": "1579493033211068476",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_cybercrime",
+     "content": "i get them off stealer logs",
+     "message_id": "1579493027905404990",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493027905404990",
+     "filed_at": "2026-12-07 13:41:25",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579493082859045018",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_cybercrime",
+     "content": "i sold @evil his stealer logs aswell your on my accounts i got for someone",
+     "message_id": "1579493075863208049",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493075863208049",
+     "filed_at": "2026-12-07 13:41:37",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
  "count": 359,
- "updated_at": "2026-12-07 13:40:38"
+ "updated_at": "2026-12-07 13:42:14"
 }

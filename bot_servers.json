@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:17:17",
+ "updated_at": "2026-12-07 02:19:09",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -568,8 +568,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41363,
-   "reports": 130,
+   "member_count": 41364,
+   "reports": 132,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -724,7 +724,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 130
+     "reports": 132
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1048,6 +1048,11 @@
     },
     "1579289659228422234": {
      "name": "larps",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579290814264381644": {
+     "name": "aideral's channel",
      "type": "voice",
      "reports": 0
     }
@@ -1509,7 +1514,7 @@
    "name": "..",
    "icon": "https://cdn.discordapp.com/icons/1563281124468330638/e7a127021ea9fbe2ef283790ef678554.png?size=1024",
    "member_count": 415,
-   "reports": 13,
+   "reports": 14,
    "channels": {
     "1573501729864024235": {
      "name": "___hidden___",
@@ -1551,11 +1556,6 @@
      "type": "category",
      "reports": 0
     },
-    "1579285307793080434": {
-     "name": "lavirint's room",
-     "type": "voice",
-     "reports": 0
-    },
     "1563309267308650606": {
      "name": ".",
      "type": "category",
@@ -1589,7 +1589,7 @@
     "1577791053933846711": {
      "name": "txt",
      "type": "text",
-     "reports": 13
+     "reports": 14
     },
     "1576905485959962776": {
      "name": "cmds",
@@ -2395,11 +2395,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579252250084376707": {
-     "name": "・msg",
-     "type": "text",
-     "reports": 4
-    },
     "1579281753913434152": {
      "name": "Joseph Wilson 3372's channel",
      "type": "voice",
@@ -2416,7 +2411,7 @@
      "reports": 0
     },
     "1579276307676799156": {
-     "name": "lae's channel",
+     "name": "celina's channel",
      "type": "voice",
      "reports": 0
     },
@@ -2433,6 +2428,11 @@
     "1579287755312332870": {
      "name": ",'s channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1579290737282125914": {
+     "name": "・msg",
+     "type": "text",
      "reports": 0
     }
    }

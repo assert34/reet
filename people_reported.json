@@ -31049,10 +31049,10 @@
    "display_name": "waeww",
    "avatar_url": "https://cdn.discordapp.com/avatars/1472939303163396307/2955c5b53ba73a4666fe68b2922e8f45.png?size=1024",
    "pfp": null,
-   "reports": 17,
+   "reports": 19,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:48:39",
-   "last_report": "2026-12-07 12:14:12",
+   "last_report": "2026-12-07 12:19:45",
    "messages": [
     {
      "report_id": "1579449558226964623",
@@ -31257,6 +31257,30 @@
      "filed_at": "2026-12-07 12:14:12",
      "status": "acknowledged",
      "responded_at": "2026-12-07 12:15:35"
+    },
+    {
+     "report_id": "1579472220407988406",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "retarded",
+     "message_id": "1579472216058499093",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472216058499093",
+     "filed_at": "2026-12-07 12:18:43",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:19:38"
+    },
+    {
+     "report_id": "1579472483273277451",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579472479267725375",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472479267725375",
+     "filed_at": "2026-12-07 12:19:45",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -31445,10 +31469,10 @@
    "display_name": "a world too busy burning",
    "avatar_url": "https://cdn.discordapp.com/avatars/1523800422962167888/7b2bc055c275dc8aee60d5a2ad686c77.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 11:12:47",
-   "last_report": "2026-12-07 12:18:11",
+   "last_report": "2026-12-07 12:18:34",
    "messages": [
     {
      "report_id": "1579455628311531531",
@@ -31471,8 +31495,20 @@
      "message_id": "1579472058495012968",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472058495012968",
      "filed_at": "2026-12-07 12:18:11",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:19:40"
+    },
+    {
+     "report_id": "1579472185817563228",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "rens just finds him funny bc he's retarded",
+     "message_id": "1579472181371346990",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472181371346990",
+     "filed_at": "2026-12-07 12:18:34",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:19:39"
     }
    ]
   },
@@ -32066,5 +32102,5 @@
   }
  },
  "count": 327,
- "updated_at": "2026-12-07 12:18:33"
+ "updated_at": "2026-12-07 12:20:10"
 }

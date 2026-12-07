@@ -29633,10 +29633,10 @@
    "display_name": ".9apf",
    "avatar_url": "https://cdn.discordapp.com/avatars/1070372210050596904/0578a82320dcaf9bddce5c3f369ac5fb.png?size=1024",
    "pfp": null,
-   "reports": 4,
-   "status": "rejected",
+   "reports": 6,
+   "status": "filed",
    "first_report": "2026-12-07 09:18:33",
-   "last_report": "2026-12-07 09:27:06",
+   "last_report": "2026-12-07 09:31:33",
    "messages": [
     {
      "report_id": "1579426881747292252",
@@ -29685,6 +29685,30 @@
      "filed_at": "2026-12-07 09:27:06",
      "status": "rejected",
      "responded_at": "2026-12-07 09:29:47"
+    },
+    {
+     "report_id": "1579430063458226250",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "we dont care what u say nigga u submissive",
+     "message_id": "1579430035310379059",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579430035310379059",
+     "filed_at": "2026-12-07 09:31:12",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579430153006882816",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "ur a loser bro go find urself another girl on god",
+     "message_id": "1579430146941784115",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579430146941784115",
+     "filed_at": "2026-12-07 09:31:33",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -29714,5 +29738,5 @@
   }
  },
  "count": 289,
- "updated_at": "2026-12-07 09:29:57"
+ "updated_at": "2026-12-07 09:31:33"
 }

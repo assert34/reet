@@ -25529,10 +25529,10 @@
    "display_name": "vxqurc",
    "avatar_url": "https://cdn.discordapp.com/avatars/1459756603103379477/d272dca7d7aa82c0ac46ae4c3d908819.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 05:02:29",
-   "last_report": "2026-12-07 05:02:29",
+   "last_report": "2026-12-07 12:07:05",
    "messages": [
     {
      "report_id": "1579362442146746398",
@@ -25545,6 +25545,18 @@
      "filed_at": "2026-12-07 05:02:29",
      "status": "rejected",
      "responded_at": "2026-12-07 05:05:20"
+    },
+    {
+     "report_id": "1579469296156016732",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579469265311113258",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579469265311113258",
+     "filed_at": "2026-12-07 12:07:05",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -31970,5 +31982,5 @@
   }
  },
  "count": 326,
- "updated_at": "2026-12-07 12:05:43"
+ "updated_at": "2026-12-07 12:07:20"
 }

@@ -16121,10 +16121,10 @@
    "display_name": "lavirint",
    "avatar_url": "https://cdn.discordapp.com/avatars/256465275833155594/82c4da4f93b980ac8188b949b6dc3ba5.png?size=1024",
    "pfp": "assets/people/lavirint/pfp.png",
-   "reports": 2,
+   "reports": 3,
    "status": "filed",
    "first_report": "2026-12-07 02:21:44",
-   "last_report": "2026-12-07 02:23:18",
+   "last_report": "2026-12-07 02:23:52",
    "messages": [
     {
      "report_id": "1579291789615960114",
@@ -16147,6 +16147,18 @@
      "message_id": "1579292179015143577",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579292179015143577",
      "filed_at": "2026-12-07 02:23:18",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579322520572792974",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "these niggas always pocket watching and hating",
+     "message_id": "1579322509017219215",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579322509017219215",
+     "filed_at": "2026-12-07 02:23:52",
      "status": "filed",
      "responded_at": null
     }
@@ -17822,5 +17834,5 @@
   }
  },
  "count": 109,
- "updated_at": "2026-12-07 02:23:40"
+ "updated_at": "2026-12-07 02:25:16"
 }

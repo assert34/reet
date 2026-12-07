@@ -3,9 +3,9 @@
   "1265805611908730931": {
    "name": "✯  𝙍𝘿𝙉𝘼",
    "icon": "assets/server/pfp.png",
-   "reports": 17,
+   "reports": 19,
    "statuses": {
-    "pending": 0,
+    "pending": 2,
     "actioned": 0,
     "closed": 16,
     "received": 17
@@ -13,20 +13,20 @@
    "channels": {
     "1526313291645718608": {
      "name": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
-     "reports": 15,
+     "reports": 17,
      "statuses": {
-      "pending": 0,
+      "pending": 2,
       "actioned": 0,
       "closed": 14,
       "received": 15
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 11,
+      "sub_racist_or_discriminatory_language_or_imagery": 12,
       "sub_other_threats": 1,
-      "threatening_behavior": 2,
+      "threatening_behavior": 3,
       "sub_glorifying_violence": 1
      },
-     "last_report": "2026-12-07 03:08:10"
+     "last_report": "2026-12-07 03:11:23"
     },
     "1526313358972948542": {
      "name": "✧「𝑴𝒆𝒅𝒊𝒂」⌑",
@@ -777,45 +777,36 @@
      "last_report": "2026-12-07 02:48:55"
     }
    }
+  },
+  "1574897410688294914": {
+   "name": "stab part 2",
+   "icon": null,
+   "reports": 1,
+   "statuses": {
+    "pending": 1,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {
+    "1579312170477551679": {
+     "name": "chat",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_other_threats": 1
+     },
+     "last_report": "2026-12-07 03:10:27"
+    }
+   }
   }
  },
  "reports": [
-  {
-   "id": "1579210178077786262",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:57:27",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:01:26"
-  },
-  {
-   "id": "1579210195622699098",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:57:31",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:01:26"
-  },
-  {
-   "id": "1579210214870089959",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:57:37",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:01:26"
-  },
   {
    "id": "1579210253327667260",
    "server_id": "dm",
@@ -12779,26 +12770,62 @@
    "filed_at": "2026-12-07 03:08:10",
    "status": "received",
    "responded_at": "2026-12-07 03:09:33"
+  },
+  {
+   "id": "1579334244923080754",
+   "server_id": "1574897410688294914",
+   "server": "stab part 2",
+   "channel_id": "1579312170477551679",
+   "channel": "chat",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 03:10:27",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579334251269070878",
+   "server_id": "1265805611908730931",
+   "server": "✯  𝙍𝘿𝙉𝘼",
+   "channel_id": "1526313291645718608",
+   "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 03:10:28",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579334479044939836",
+   "server_id": "1265805611908730931",
+   "server": "✯  𝙍𝘿𝙉𝘼",
+   "channel_id": "1526313291645718608",
+   "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+   "reason": "threatening_behavior",
+   "confidence": 0.9,
+   "filed_at": "2026-12-07 03:11:23",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 150895,
- "violations_found": 6869,
- "reports_queued": 6869,
- "reports_filed": 4117,
+ "messages_analyzed": 151109,
+ "violations_found": 6872,
+ "reports_queued": 6872,
+ "reports_filed": 4120,
  "reports_failed": 28,
- "last_report_time": "2026-12-07 03:08:10",
+ "last_report_time": "2026-12-07 03:11:23",
  "outcome_actioned": 303,
  "outcome_closed": 1666,
  "outcome_received": 2295,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 03:10:06",
+ "saved_at": "2026-12-07 03:11:42",
  "summary": {
-  "filed": 4117,
+  "filed": 4120,
   "accepted": 303,
   "denied": 1666,
   "failed": 28,
-  "pending": 2120,
-  "accept_rate": 7.36,
-  "markdown": "## Reporter\n4,117 filed\n303 accepted · 1,666 denied · 28 failed\n-# 7% accepted"
+  "pending": 2123,
+  "accept_rate": 7.35,
+  "markdown": "## Reporter\n4,120 filed\n303 accepted · 1,666 denied · 28 failed\n-# 7% accepted"
  }
 }

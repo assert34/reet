@@ -16277,10 +16277,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 32,
+   "reports": 33,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 06:39:36",
+   "last_report": "2026-12-07 06:40:47",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -16639,8 +16639,8 @@
      "message_id": "1579386331694637087",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386331694637087",
      "filed_at": "2026-12-07 06:37:45",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:38:03"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:40:16"
     },
     {
      "report_id": "1579386468143595573",
@@ -16651,8 +16651,8 @@
      "message_id": "1579386464062410854",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386464062410854",
      "filed_at": "2026-12-07 06:37:58",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:40:17"
     },
     {
      "report_id": "1579386880049549403",
@@ -16663,6 +16663,18 @@
      "message_id": "1579386874827509822",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386874827509822",
      "filed_at": "2026-12-07 06:39:36",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:40:15"
+    },
+    {
+     "report_id": "1579387177236828190",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "god ur retarded",
+     "message_id": "1579387173256560691",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579387173256560691",
+     "filed_at": "2026-12-07 06:40:47",
      "status": "filed",
      "responded_at": null
     }
@@ -23453,10 +23465,10 @@
    "display_name": "⸝⸝× ·̫ ×⸝⸝",
    "avatar_url": "https://cdn.discordapp.com/avatars/1110984042284859442/96628a7dc1334a68d307c7e709d96ba1.png?size=1024",
    "pfp": null,
-   "reports": 8,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:56:18",
-   "last_report": "2026-12-07 06:37:46",
+   "last_report": "2026-12-07 06:40:55",
    "messages": [
     {
      "report_id": "1579360883862413312",
@@ -23551,8 +23563,20 @@
      "message_id": "1579386344835387465",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386344835387465",
      "filed_at": "2026-12-07 06:37:46",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:38:02"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:40:16"
+    },
+    {
+     "report_id": "1579387211491840001",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "“Ur retarded” 🐷",
+     "message_id": "1579387207393747046",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579387207393747046",
+     "filed_at": "2026-12-07 06:40:55",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -24607,8 +24631,8 @@
      "message_id": "1579386383834030222",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579386383834030222",
      "filed_at": "2026-12-07 06:37:49",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:38:00"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:40:10"
     }
    ]
   },
@@ -25470,7 +25494,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1480249285483303045/0ce0d75d3e57ab3ee725ad4e6b950c46.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 06:37:52",
    "last_report": "2026-12-07 06:37:52",
    "messages": [
@@ -25483,12 +25507,36 @@
      "message_id": "1579386420647428191",
      "jump_url": "https://discord.com/channels/1567792710851498057/1578530687290712124/1579386420647428191",
      "filed_at": "2026-12-07 06:37:52",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:38:00"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:40:10"
+    }
+   ]
+  },
+  "1542667297519304817": {
+   "username": "whothebird",
+   "display_name": "pure",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1542667297519304817/1c9a81ed8c3fed8a7d78c37603a68c90.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 06:40:42",
+   "last_report": "2026-12-07 06:40:42",
+   "messages": [
+    {
+     "report_id": "1579387158374907944",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "I beat u up so bad u had to loud mic",
+     "message_id": "1579387104369180693",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579377172630609981/1579387104369180693",
+     "filed_at": "2026-12-07 06:40:42",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 228,
- "updated_at": "2026-12-07 06:39:53"
+ "count": 229,
+ "updated_at": "2026-12-07 06:41:29"
 }

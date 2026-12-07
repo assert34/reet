@@ -16097,10 +16097,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 18,
+   "reports": 19,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 05:12:38",
+   "last_report": "2026-12-07 05:33:48",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -16317,6 +16317,18 @@
      "filed_at": "2026-12-07 05:12:38",
      "status": "rejected",
      "responded_at": "2026-12-07 05:15:43"
+    },
+    {
+     "report_id": "1579370323189694578",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "oxy for wisdom teeth..?",
+     "message_id": "1579370317590175825",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370317590175825",
+     "filed_at": "2026-12-07 05:33:48",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:33:55"
     }
    ]
   },
@@ -23267,8 +23279,56 @@
      "responded_at": "2026-12-07 05:31:54"
     }
    ]
+  },
+  "1555203456946671626": {
+   "username": "franillaa",
+   "display_name": "stacy",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1555203456946671626/e566491a09d6fd28193c800b3cccf183.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:33:06",
+   "last_report": "2026-12-07 05:33:06",
+   "messages": [
+    {
+     "report_id": "1579370143056928870",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "i got ibuprofen for swelling and oxy for pain",
+     "message_id": "1579370136308162613",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370136308162613",
+     "filed_at": "2026-12-07 05:33:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:33:56"
+    }
+   ]
+  },
+  "1030063783491674132": {
+   "username": "blicam",
+   "display_name": "qpot",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:33:24",
+   "last_report": "2026-12-07 05:33:24",
+   "messages": [
+    {
+     "report_id": "1579370219728539721",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Medieval sephora worker looking ahh nigga",
+     "message_id": "1579370210786287732",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370210786287732",
+     "filed_at": "2026-12-07 05:33:24",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:33:56"
+    }
+   ]
   }
  },
- "count": 197,
- "updated_at": "2026-12-07 05:32:22"
+ "count": 199,
+ "updated_at": "2026-12-07 05:33:58"
 }

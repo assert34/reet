@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:04:18",
+ "updated_at": "2026-12-07 02:06:08",
  "count": 13,
  "servers": {
   "1265805611908730931": {
@@ -569,7 +569,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41362,
-   "reports": 121,
+   "reports": 123,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -724,7 +724,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 121
+     "reports": 123
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1499,7 +1499,7 @@
    "name": "..",
    "icon": "https://cdn.discordapp.com/icons/1563281124468330638/e7a127021ea9fbe2ef283790ef678554.png?size=1024",
    "member_count": 416,
-   "reports": 2,
+   "reports": 6,
    "channels": {
     "1573501729864024235": {
      "name": "___hidden___",
@@ -1579,7 +1579,7 @@
     "1577791053933846711": {
      "name": "txt",
      "type": "text",
-     "reports": 2
+     "reports": 6
     },
     "1576905485959962776": {
      "name": "cmds",
@@ -1899,11 +1899,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579284931085991936": {
-     "name": "KaizenJustice™'s room",
-     "type": "voice",
-     "reports": 0
-    },
     "1569405610812899489": {
      "name": "✟",
      "type": "category",
@@ -1947,6 +1942,16 @@
     "1572136878554091592": {
      "name": "$",
      "type": "category",
+     "reports": 0
+    },
+    "1579287713872486612": {
+     "name": "KaizenJustice™'s room",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579287782197559448": {
+     "name": "ChiefJustice™ 正's room",
+     "type": "voice",
      "reports": 0
     }
    }
@@ -2413,6 +2418,11 @@
     "1578888938741825668": {
      "name": "___hidden___",
      "type": "text",
+     "reports": 0
+    },
+    "1579287755312332870": {
+     "name": ",'s channel",
+     "type": "voice",
      "reports": 0
     }
    }

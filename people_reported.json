@@ -23203,8 +23203,8 @@
      "message_id": "1579380754771877909",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579380754771877909",
      "filed_at": "2026-12-07 06:15:16",
-     "status": "rejected",
-     "responded_at": "2026-12-07 06:17:20"
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:17:21"
     }
    ]
   },
@@ -24611,8 +24611,104 @@
      "responded_at": "2026-12-07 06:15:08"
     }
    ]
+  },
+  "1502042907715043529": {
+   "username": "asfhjgk",
+   "display_name": "trapgoth?! idk",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1502042907715043529/ee8c77e6f5a88650349a064c22db6236.png?size=1024",
+   "pfp": null,
+   "reports": 3,
+   "status": "filed",
+   "first_report": "2026-12-07 06:18:07",
+   "last_report": "2026-12-07 06:18:43",
+   "messages": [
+    {
+     "report_id": "1579381473331388516",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "\" whore \"",
+     "message_id": "1579381468315258963",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579381468315258963",
+     "filed_at": "2026-12-07 06:18:07",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579381509083758645",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "did u just call me a whore",
+     "message_id": "1579381504491130946",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579381504491130946",
+     "filed_at": "2026-12-07 06:18:15",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579381624737632376",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "she called me a whore when  the whole server has fuckedher",
+     "message_id": "1579381597881372793",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579381597881372793",
+     "filed_at": "2026-12-07 06:18:43",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1424983664437231626": {
+   "username": "p6e7",
+   "display_name": "_",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1424983664437231626/549142597baf0a84b397f3ebf266f41b.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 06:18:42",
+   "last_report": "2026-12-07 06:18:42",
+   "messages": [
+    {
+     "report_id": "1579381618131472406",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "bro why is a cuck moving me",
+     "message_id": "1579381555921428501",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579381555921428501",
+     "filed_at": "2026-12-07 06:18:42",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1072531539151302828": {
+   "username": "vpxc",
+   "display_name": "esi",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 06:18:56",
+   "last_report": "2026-12-07 06:18:56",
+   "messages": [
+    {
+     "report_id": "1579381681444491357",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Stop looking like a cuck",
+     "message_id": "1579381609050669107",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579381609050669107",
+     "filed_at": "2026-12-07 06:18:56",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 217,
- "updated_at": "2026-12-07 06:17:21"
+ "count": 220,
+ "updated_at": "2026-12-07 06:18:57"
 }

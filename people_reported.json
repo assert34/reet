@@ -30111,12 +30111,12 @@
   "1432066948526641297": {
    "username": "imsad24",
    "display_name": "wera",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1432066948526641297/a4409efca38cb9bcaf2e7d5f7c62a5e0.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1432066948526641297/49b0a521ae6bb8f1827a59c2d0ee45fa.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 08:51:04",
-   "last_report": "2026-12-07 08:51:04",
+   "last_report": "2026-12-07 12:34:06",
    "messages": [
     {
      "report_id": "1579419966346891356",
@@ -30129,6 +30129,18 @@
      "filed_at": "2026-12-07 08:51:04",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:53:02"
+    },
+    {
+     "report_id": "1579476091540734063",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "i never had u added dumbass",
+     "message_id": "1579475494548807751",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579475494548807751",
+     "filed_at": "2026-12-07 12:34:06",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32219,8 +32231,32 @@
      "responded_at": "2026-12-07 12:29:54"
     }
    ]
+  },
+  "924083929072406598": {
+   "username": "truewhitepower",
+   "display_name": "T e a r",
+   "avatar_url": "https://cdn.discordapp.com/avatars/924083929072406598/f086595774e6b545c68bce5d0bd431fe.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 12:34:03",
+   "last_report": "2026-12-07 12:34:03",
+   "messages": [
+    {
+     "report_id": "1579476077347217531",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga said mike",
+     "message_id": "1579475413648801924",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579475413648801924",
+     "filed_at": "2026-12-07 12:34:03",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 328,
- "updated_at": "2026-12-07 12:32:59"
+ "count": 329,
+ "updated_at": "2026-12-07 12:34:35"
 }

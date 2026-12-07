@@ -51,9 +51,9 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "assets/hood_customs/pfp.png",
-   "reports": 346,
+   "reports": 347,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 3,
     "closed": 314,
     "received": 337
@@ -61,15 +61,15 @@
    "channels": {
     "1572699396192210995": {
      "name": "text",
-     "reports": 346,
+     "reports": 347,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 3,
       "closed": 314,
       "received": 337
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 223,
+      "sub_racist_or_discriminatory_language_or_imagery": 224,
       "sub_other_threats": 60,
       "threatening_behavior": 37,
       "sub_csam": 14,
@@ -79,7 +79,7 @@
       "sub_ncp": 2,
       "sub_icaam": 1
      },
-     "last_report": "2026-12-07 05:52:53"
+     "last_report": "2026-12-07 05:56:44"
     }
    }
   },
@@ -228,9 +228,9 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "assets/study_group/pfp.png",
-   "reports": 60,
+   "reports": 61,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 54,
     "received": 57
@@ -298,19 +298,19 @@
     },
     "1579351463598096486": {
      "name": "・msg",
-     "reports": 22,
+     "reports": 23,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 20,
       "received": 21
      },
      "reasons": {
-      "sub_other_threats": 13,
+      "sub_other_threats": 14,
       "sub_self_harm_encouragement": 1,
       "sub_racist_or_discriminatory_language_or_imagery": 8
      },
-     "last_report": "2026-12-07 05:43:27"
+     "last_report": "2026-12-07 05:57:35"
     }
    }
   },
@@ -851,30 +851,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579217274508935198",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 21:25:39",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:27:52"
-  },
-  {
-   "id": "1579217286798246011",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 21:25:41",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:27:52"
-  },
   {
    "id": "1579217297996910764",
    "server_id": "dm",
@@ -12850,26 +12826,50 @@
    "filed_at": "2026-12-07 05:52:53",
    "status": "received",
    "responded_at": "2026-12-07 05:54:34"
+  },
+  {
+   "id": "1579376092215775373",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 05:56:44",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579376305928011796",
+   "server_id": "1566579500710371340",
+   "server": "study group",
+   "channel_id": "1579351463598096486",
+   "channel": "・msg",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 05:57:35",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 167198,
- "violations_found": 7245,
- "reports_queued": 7245,
- "reports_filed": 4480,
+ "messages_analyzed": 167268,
+ "violations_found": 7247,
+ "reports_queued": 7247,
+ "reports_filed": 4482,
  "reports_failed": 41,
- "last_report_time": "2026-12-07 05:52:53",
+ "last_report_time": "2026-12-07 05:57:35",
  "outcome_actioned": 305,
  "outcome_closed": 1972,
  "outcome_received": 2643,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 05:56:25",
+ "saved_at": "2026-12-07 05:58:01",
  "summary": {
-  "filed": 4480,
+  "filed": 4482,
   "accepted": 305,
   "denied": 1972,
   "failed": 41,
-  "pending": 2162,
-  "accept_rate": 6.81,
-  "markdown": "## Reporter\n4,480 filed\n305 accepted · 1,972 denied · 41 failed\n-# 7% accepted"
+  "pending": 2164,
+  "accept_rate": 6.8,
+  "markdown": "## Reporter\n4,482 filed\n305 accepted · 1,972 denied · 41 failed\n-# 7% accepted"
  }
 }

@@ -28483,8 +28483,8 @@
      "message_id": "1579413892956684359",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579413892956684359",
      "filed_at": "2026-12-07 08:27:00",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:28:17"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:30:25"
     },
     {
      "report_id": "1579414398337028278",
@@ -28495,8 +28495,8 @@
      "message_id": "1579414394318880779",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414394318880779",
      "filed_at": "2026-12-07 08:28:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:30:22"
     }
    ]
   },
@@ -28505,10 +28505,10 @@
    "display_name": "AKG10",
    "avatar_url": "https://cdn.discordapp.com/avatars/1147742751018975262/6d24bfd8750f0a10f992d6a535adaa9d.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:47:36",
-   "last_report": "2026-12-07 08:22:15",
+   "last_report": "2026-12-07 08:30:29",
    "messages": [
     {
      "report_id": "1579403994986451045",
@@ -28533,6 +28533,18 @@
      "filed_at": "2026-12-07 08:22:15",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:24:11"
+    },
+    {
+     "report_id": "1579414785970274304",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "I don’t want no moon cricket to come to me",
+     "message_id": "1579414781549477942",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414781549477942",
+     "filed_at": "2026-12-07 08:30:29",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28699,8 +28711,8 @@
      "message_id": "1579414345354444931",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414345354444931",
      "filed_at": "2026-12-07 08:28:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:30:22"
     }
    ]
   },
@@ -28902,7 +28914,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/971645317210574868/566dcd89750c6912b2ee760d635c3aac.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 08:26:57",
    "last_report": "2026-12-07 08:26:57",
    "messages": [
@@ -28915,12 +28927,12 @@
      "message_id": "1579413868835508255",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579413868835508255",
      "filed_at": "2026-12-07 08:26:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:28:18"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:30:26"
     }
    ]
   }
  },
  "count": 271,
- "updated_at": "2026-12-07 08:29:00"
+ "updated_at": "2026-12-07 08:30:36"
 }

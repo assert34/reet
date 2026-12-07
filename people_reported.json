@@ -29045,10 +29045,10 @@
    "display_name": "Holy World Babymuzan™ 正",
    "avatar_url": "https://cdn.discordapp.com/avatars/1504387264606900355/3d3639cd9e1de2c2ec9752b8a7cbad0d.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "suspended",
    "first_report": "2026-12-07 07:51:50",
-   "last_report": "2026-12-07 10:30:30",
+   "last_report": "2026-12-07 10:31:28",
    "messages": [
     {
      "report_id": "1579405058116947978",
@@ -29085,6 +29085,18 @@
      "filed_at": "2026-12-07 10:30:30",
      "status": "acknowledged",
      "responded_at": "2026-12-07 10:30:52"
+    },
+    {
+     "report_id": "1579445233735966812",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "ima break your jaw",
+     "message_id": "1579445225523253271",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579416030437179453/1579445225523253271",
+     "filed_at": "2026-12-07 10:31:28",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30278,5 +30290,5 @@
   }
  },
  "count": 295,
- "updated_at": "2026-12-07 10:30:55"
+ "updated_at": "2026-12-07 10:32:32"
 }

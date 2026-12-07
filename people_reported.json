@@ -22433,10 +22433,10 @@
    "display_name": "akii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1315159331087585301/cd078b146e1117bf1681520d11c69aee.png?size=1024",
    "pfp": null,
-   "reports": 31,
+   "reports": 32,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:05:23",
-   "last_report": "2026-12-07 07:51:29",
+   "last_report": "2026-12-07 07:52:37",
    "messages": [
     {
      "report_id": "1579348070393446410",
@@ -22809,6 +22809,18 @@
      "filed_at": "2026-12-07 07:51:29",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579405256264253450",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga got banned",
+     "message_id": "1579405250161418301",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405250161418301",
+     "filed_at": "2026-12-07 07:52:37",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:53:04"
     }
    ]
   },
@@ -27641,10 +27653,10 @@
    "display_name": "wjsq",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
-   "reports": 20,
+   "reports": 21,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:37:57",
-   "last_report": "2026-12-07 07:51:59",
+   "last_report": "2026-12-07 07:52:09",
    "messages": [
     {
      "report_id": "1579401563288633344",
@@ -27885,6 +27897,18 @@
      "filed_at": "2026-12-07 07:51:59",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579405136113967225",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "<@1059701855216750652> alr ur a loser",
+     "message_id": "1579405126647545877",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405126647545877",
+     "filed_at": "2026-12-07 07:52:09",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -27917,10 +27941,10 @@
    "display_name": "𝕶𝖎𝖗𝖆𝖎𝖓𝖙𝖍𝖊𝖘𝖍𝖆𝖉𝖔𝖜𝖘",
    "avatar_url": "https://cdn.discordapp.com/avatars/809863618622390304/efa0893d93e5c143a16513dcf773efff.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:47:23",
-   "last_report": "2026-12-07 07:47:23",
+   "last_report": "2026-12-07 07:52:11",
    "messages": [
     {
      "report_id": "1579403939781156976",
@@ -27933,6 +27957,18 @@
      "filed_at": "2026-12-07 07:47:23",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:48:59"
+    },
+    {
+     "report_id": "1579405145991544954",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "You DL pedo",
+     "message_id": "1579405134679773358",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405134679773358",
+     "filed_at": "2026-12-07 07:52:11",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:53:04"
     }
    ]
   },
@@ -27966,7 +28002,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1504387264606900355/374dbae7e75c03b9b9122f3fdc9897c4.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 07:51:50",
    "last_report": "2026-12-07 07:51:50",
    "messages": [
@@ -27979,12 +28015,12 @@
      "message_id": "1579405052135608436",
      "jump_url": "https://discord.com/channels/1563563840619286610/1579401702765756496/1579405052135608436",
      "filed_at": "2026-12-07 07:51:50",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:53:04"
     }
    ]
   }
  },
  "count": 259,
- "updated_at": "2026-12-07 07:52:01"
+ "updated_at": "2026-12-07 07:53:37"
 }

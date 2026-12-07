@@ -35981,10 +35981,10 @@
    "display_name": "q2q",
    "avatar_url": "https://cdn.discordapp.com/avatars/1282270689205682259/d67e2b29e1e3faeb31ce36e0775cf6c7.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "acknowledged",
    "first_report": "2026-12-07 15:12:07",
-   "last_report": "2026-12-07 15:12:29",
+   "last_report": "2026-12-07 15:16:29",
    "messages": [
     {
      "report_id": "1579515858856976596",
@@ -36009,10 +36009,22 @@
      "filed_at": "2026-12-07 15:12:29",
      "status": "rejected",
      "responded_at": "2026-12-07 15:15:19"
+    },
+    {
+     "report_id": "1579516958271873105",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "yo lil nigga",
+     "message_id": "1579516953159008449",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579516953159008449",
+     "filed_at": "2026-12-07 15:16:29",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 15:17:22"
     }
    ]
   }
  },
  "count": 388,
- "updated_at": "2026-12-07 15:15:48"
+ "updated_at": "2026-12-07 15:17:24"
 }

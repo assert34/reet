@@ -14621,10 +14621,10 @@
    "display_name": "xx",
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/70514f92f32bc9260b7f80d9610f474a.png?size=1024",
    "pfp": "assets\\people\\asfjahfhj\\pfp.png",
-   "reports": 8,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:52",
-   "last_report": "2026-12-07 02:49:08",
+   "last_report": "2026-12-07 04:05:43",
    "messages": [
     {
      "report_id": "1579273198568996965",
@@ -14721,6 +14721,42 @@
      "filed_at": "2026-12-07 02:49:08",
      "status": "rejected",
      "responded_at": "2026-12-07 02:51:51"
+    },
+    {
+     "report_id": "1579348137125093519",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_csam",
+     "content": "<@1397627075418132680> ur a pedo",
+     "message_id": "1579348086072016917",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348086072016917",
+     "filed_at": "2026-12-07 04:05:39",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579348150252994692",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_csam",
+     "content": "pedo ass nigga",
+     "message_id": "1579348102370828299",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348102370828299",
+     "filed_at": "2026-12-07 04:05:42",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579348155844263946",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "pedophilic ass nigga",
+     "message_id": "1579348146234990603",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348146234990603",
+     "filed_at": "2026-12-07 04:05:43",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -15967,8 +16003,8 @@
      "message_id": "1579347449313632340",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579347449313632340",
      "filed_at": "2026-12-07 04:02:56",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:04:57"
     }
    ]
   },
@@ -19927,8 +19963,8 @@
      "message_id": "1579347557031870546",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347557031870546",
      "filed_at": "2026-12-07 04:03:22",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:04:58"
     }
    ]
   },
@@ -20082,7 +20118,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1474893242423185449/f06f766172ee7a250d3e7d425fe51480.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 04:01:35",
    "last_report": "2026-12-07 04:01:35",
    "messages": [
@@ -20095,8 +20131,8 @@
      "message_id": "1579347108333490279",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347108333490279",
      "filed_at": "2026-12-07 04:01:35",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:02:54"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:04:59"
     }
    ]
   },
@@ -20106,7 +20142,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1576022417690591301/38f7f9b3469ba95688e85ceff58acb8b.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 04:02:10",
    "last_report": "2026-12-07 04:02:10",
    "messages": [
@@ -20119,8 +20155,8 @@
      "message_id": "1579347258506350726",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579347258506350726",
      "filed_at": "2026-12-07 04:02:10",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:02:53"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:04:56"
     }
    ]
   },
@@ -20130,7 +20166,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1429876911135396011/8706880d2eb9e72a5ba26f9d123d8f7c.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:03:08",
    "last_report": "2026-12-07 04:03:08",
    "messages": [
@@ -20143,8 +20179,8 @@
      "message_id": "1579347475402072166",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347475402072166",
      "filed_at": "2026-12-07 04:03:08",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:04:58"
     }
    ]
   },
@@ -20153,10 +20189,10 @@
    "display_name": "Cwazz",
    "avatar_url": "https://cdn.discordapp.com/avatars/1563951015382753374/cd619516477b218459c8a07adc0836c0.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "filed",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:04:10",
-   "last_report": "2026-12-07 04:04:10",
+   "last_report": "2026-12-07 04:05:40",
    "messages": [
     {
      "report_id": "1579347763089375323",
@@ -20167,12 +20203,96 @@
      "message_id": "1579347758530175008",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347758530175008",
      "filed_at": "2026-12-07 04:04:10",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:04:58"
+    },
+    {
+     "report_id": "1579348143043121252",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_icaam",
+     "content": "Zarey 15 year old dick",
+     "message_id": "1579348091897905156",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348091897905156",
+     "filed_at": "2026-12-07 04:05:40",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1144769137072144434": {
+   "username": "elmoelmoe",
+   "display_name": "Absentakali",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1144769137072144434/d3f7573402b918d551e37fe7f2e7cce5.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:04:47",
+   "last_report": "2026-12-07 04:04:47",
+   "messages": [
+    {
+     "report_id": "1579347921021833276",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_self_harm_encouragement",
+     "content": "Genuinely end it all early not even joking bro",
+     "message_id": "1579347872590200965",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579347872590200965",
+     "filed_at": "2026-12-07 04:04:47",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1505238287122432021": {
+   "username": "vvidolls",
+   "display_name": "june",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1505238287122432021/a_5bcbdbcbfbe8b3b5539a19838b416120.gif?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:05:14",
+   "last_report": "2026-12-07 04:05:14",
+   "messages": [
+    {
+     "report_id": "1579348030782570536",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_csam",
+     "content": "and don’t EVER call me a pedo",
+     "message_id": "1579348025988354142",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348025988354142",
+     "filed_at": "2026-12-07 04:05:14",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1315159331087585301": {
+   "username": "incased.",
+   "display_name": "akii",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1315159331087585301/cd078b146e1117bf1681520d11c69aee.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:05:23",
+   "last_report": "2026-12-07 04:05:23",
+   "messages": [
+    {
+     "report_id": "1579348070393446410",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "dudes 21 years old making fun of niggas in hood customs for clipping with medal",
+     "message_id": "1579348065456758960",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348065456758960",
+     "filed_at": "2026-12-07 04:05:23",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 160,
- "updated_at": "2026-12-07 04:04:10"
+ "count": 163,
+ "updated_at": "2026-12-07 04:05:46"
 }

@@ -28913,10 +28913,10 @@
    "display_name": "reflex",
    "avatar_url": "https://cdn.discordapp.com/avatars/194935877430935552/fc593fc7d2aaf3cc69147315aa91fb9f.png?size=1024",
    "pfp": null,
-   "reports": 10,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:33:06",
-   "last_report": "2026-12-07 13:55:07",
+   "last_report": "2026-12-07 14:14:49",
    "messages": [
     {
      "report_id": "1579400345317023775",
@@ -29037,6 +29037,18 @@
      "filed_at": "2026-12-07 13:55:07",
      "status": "rejected",
      "responded_at": "2026-12-07 13:57:21"
+    },
+    {
+     "report_id": "1579501437661085726",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "If that gay nigga gets unbanned lmk",
+     "message_id": "1579501430199550075",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579501430199550075",
+     "filed_at": "2026-12-07 14:14:49",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:15:48"
     }
    ]
   },
@@ -32839,8 +32851,8 @@
      "message_id": "1579501147306070077",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579501147306070077",
      "filed_at": "2026-12-07 14:13:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 14:13:44"
+     "status": "rejected",
+     "responded_at": "2026-12-07 14:15:48"
     }
    ]
   },
@@ -34721,10 +34733,10 @@
    "display_name": "I'm not sure",
    "avatar_url": "https://cdn.discordapp.com/avatars/1436414953207763064/b8bbcca8d5511ba08964de29f9538ec8.png?size=1024",
    "pfp": null,
-   "reports": 6,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 14:01:16",
-   "last_report": "2026-12-07 14:12:45",
+   "last_report": "2026-12-07 14:15:12",
    "messages": [
     {
      "report_id": "1579498026270068799",
@@ -34795,8 +34807,20 @@
      "message_id": "1579500864190808258",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579500864190808258",
      "filed_at": "2026-12-07 14:12:45",
+     "status": "rejected",
+     "responded_at": "2026-12-07 14:15:49"
+    },
+    {
+     "report_id": "1579501535627444378",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "little cuck not getting thigh job any day now",
+     "message_id": "1579501523115970651",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579501523115970651",
+     "filed_at": "2026-12-07 14:15:12",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 14:13:47"
+     "responded_at": "2026-12-07 14:15:48"
     }
    ]
   },
@@ -34806,7 +34830,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/832867480937562122/27e742094b717ae0911ff64bbdf1e2b1.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 14:13:32",
    "last_report": "2026-12-07 14:13:32",
    "messages": [
@@ -34819,12 +34843,12 @@
      "message_id": "1579501099298193440",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579501099298193440",
      "filed_at": "2026-12-07 14:13:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 14:13:46"
+     "status": "rejected",
+     "responded_at": "2026-12-07 14:15:49"
     }
    ]
   }
  },
  "count": 367,
- "updated_at": "2026-12-07 14:14:30"
+ "updated_at": "2026-12-07 14:16:06"
 }

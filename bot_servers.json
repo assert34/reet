@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:23:42",
+ "updated_at": "2026-12-07 02:25:18",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -578,7 +578,7 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
-   "member_count": 52042,
+   "member_count": 52041,
    "reports": 8,
    "channels": {
     "1543342679377838110": {
@@ -950,13 +950,18 @@
      "name": "nervykind's channel",
      "type": "voice",
      "reports": 0
+    },
+    "1579322547764469954": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
     }
    }
   },
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41371,
+   "member_count": 41370,
    "reports": 207,
    "channels": {
     "1391711444860407929": {
@@ -1892,7 +1897,7 @@
    "name": "..",
    "icon": "https://cdn.discordapp.com/icons/1563281124468330638/e7a127021ea9fbe2ef283790ef678554.png?size=1024",
    "member_count": 413,
-   "reports": 33,
+   "reports": 34,
    "channels": {
     "1573501729864024235": {
      "name": "___hidden___",
@@ -1967,7 +1972,7 @@
     "1577791053933846711": {
      "name": "txt",
      "type": "text",
-     "reports": 33
+     "reports": 34
     },
     "1576905485959962776": {
      "name": "cmds",
@@ -2620,7 +2625,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1100,
+   "member_count": 1101,
    "reports": 18,
    "channels": {
     "1577784791624061040": {
@@ -2783,7 +2788,7 @@
      "type": "voice",
      "reports": 0
     },
-    "1579321967901671516": {
+    "1579322829856444436": {
      "name": ";'s channel",
      "type": "voice",
      "reports": 0
@@ -3535,6 +3540,11 @@
     },
     "1579314153880031294": {
      "name": "ambxsh's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579322520627318795": {
+     "name": "skirmishreset's channel",
      "type": "voice",
      "reports": 0
     }

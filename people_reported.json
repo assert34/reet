@@ -17369,10 +17369,10 @@
    "display_name": "alycia",
    "avatar_url": "https://cdn.discordapp.com/avatars/1565203658227060832/9f6cb0571390df84222955f726de39ec.png?size=1024",
    "pfp": "assets/people/almostxdead/pfp.png",
-   "reports": 5,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:15:15",
-   "last_report": "2026-12-07 09:35:51",
+   "last_report": "2026-12-07 09:37:33",
    "messages": [
     {
      "report_id": "1579290156198797384",
@@ -17419,8 +17419,8 @@
      "message_id": "1579431115658240042",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579431115658240042",
      "filed_at": "2026-12-07 09:35:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 09:35:52"
+     "status": "rejected",
+     "responded_at": "2026-12-07 09:37:57"
     },
     {
      "report_id": "1579431235116335164",
@@ -17431,8 +17431,32 @@
      "message_id": "1579431225121181827",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579431225121181827",
      "filed_at": "2026-12-07 09:35:51",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 09:37:57"
+    },
+    {
+     "report_id": "1579431368331370668",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga I can fight",
+     "message_id": "1579431327177117777",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579431327177117777",
+     "filed_at": "2026-12-07 09:36:25",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:37:58"
+    },
+    {
+     "report_id": "1579431663547584613",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "uh “niggas can be niggas",
+     "message_id": "1579431651103211621",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579431651103211621",
+     "filed_at": "2026-12-07 09:37:33",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:37:57"
     }
    ]
   },
@@ -29503,8 +29527,8 @@
      "message_id": "1579431295480504422",
      "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579431295480504422",
      "filed_at": "2026-12-07 09:36:20",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:37:56"
     }
    ]
   },
@@ -29810,5 +29834,5 @@
   }
  },
  "count": 290,
- "updated_at": "2026-12-07 09:36:22"
+ "updated_at": "2026-12-07 09:37:58"
 }

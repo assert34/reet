@@ -264,20 +264,20 @@
    "icon": "assets/ways_1k/pfp.png",
    "reports": 13,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 0,
-    "closed": 12,
-    "received": 12
+    "closed": 13,
+    "received": 13
    },
    "channels": {
     "1579187535618252953": {
      "name": "ㆍmsg",
      "reports": 13,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
-      "closed": 12,
-      "received": 12
+      "closed": 13,
+      "received": 13
      },
      "reasons": {
       "sub_other_threats": 12,
@@ -12930,28 +12930,28 @@
    "reason": "sub_other_threats",
    "confidence": 0.8,
    "filed_at": "2026-12-07 09:07:58",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 09:09:28"
   }
  ],
- "messages_analyzed": 184905,
- "violations_found": 7640,
- "reports_queued": 7640,
+ "messages_analyzed": 185001,
+ "violations_found": 7641,
+ "reports_queued": 7641,
  "reports_filed": 4957,
  "reports_failed": 54,
  "last_report_time": "2026-12-07 09:07:58",
  "outcome_actioned": 310,
- "outcome_closed": 2305,
- "outcome_received": 3078,
+ "outcome_closed": 2306,
+ "outcome_received": 3079,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 09:09:04",
+ "saved_at": "2026-12-07 09:10:40",
  "summary": {
   "filed": 4957,
   "accepted": 310,
-  "denied": 2305,
+  "denied": 2306,
   "failed": 54,
-  "pending": 2288,
+  "pending": 2287,
   "accept_rate": 6.25,
-  "markdown": "## Reporter\n4,957 filed\n310 accepted · 2,305 denied · 54 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n4,957 filed\n310 accepted · 2,306 denied · 54 failed\n-# 6% accepted"
  }
 }

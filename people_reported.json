@@ -16087,8 +16087,8 @@
      "message_id": "1579310184327553178",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579310184327553178",
      "filed_at": "2026-12-07 01:34:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:36:17"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:38:25"
     }
    ]
   },
@@ -16098,7 +16098,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:34:56",
    "last_report": "2026-12-07 01:34:56",
    "messages": [
@@ -16111,8 +16111,8 @@
      "message_id": "1579310179357302886",
      "jump_url": "https://discord.com/channels/1551200149248671824/1579254705597583451/1579310179357302886",
      "filed_at": "2026-12-07 01:34:56",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:36:15"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:38:25"
     }
    ]
   },
@@ -16122,7 +16122,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:35:53",
    "last_report": "2026-12-07 01:35:53",
    "messages": [
@@ -16135,12 +16135,36 @@
      "message_id": "1579310315445948610",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579310315445948610",
      "filed_at": "2026-12-07 01:35:53",
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:38:26"
+    }
+   ]
+  },
+  "1112123543849812029": {
+   "username": "tracesofus",
+   "display_name": "traces",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1112123543849812029/50f8c83f0790ea6ffadf54b474045f5e.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 01:37:44",
+   "last_report": "2026-12-07 01:37:44",
+   "messages": [
+    {
+     "report_id": "1579310912895197294",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "That nigga trash",
+     "message_id": "1579310666718642320",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579310666718642320",
+     "filed_at": "2026-12-07 01:37:44",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 01:36:15"
+     "responded_at": "2026-12-07 01:38:25"
     }
    ]
   }
  },
- "count": 75,
- "updated_at": "2026-12-07 01:37:16"
+ "count": 76,
+ "updated_at": "2026-12-07 01:38:52"
 }

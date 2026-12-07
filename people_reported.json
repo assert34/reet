@@ -18542,13 +18542,13 @@
   },
   "864715115337220116": {
    "username": "ilybleh",
-   "display_name": "nity",
+   "display_name": "nity grity",
    "avatar_url": "https://cdn.discordapp.com/avatars/864715115337220116/18ced30635504ca2a6c2b30b08741171.png?size=1024",
    "pfp": "assets/people/ilybleh/pfp.png",
-   "reports": 10,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:11:28",
-   "last_report": "2026-12-07 05:04:53",
+   "last_report": "2026-12-07 05:29:35",
    "messages": [
     {
      "report_id": "1579319400811466922",
@@ -18669,6 +18669,18 @@
      "filed_at": "2026-12-07 05:04:53",
      "status": "rejected",
      "responded_at": "2026-12-07 05:07:24"
+    },
+    {
+     "report_id": "1579369261116424224",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_coppa",
+     "content": "yeah bc this 7 year old is frying exp ass",
+     "message_id": "1579369256355758181",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579369256355758181",
+     "filed_at": "2026-12-07 05:29:35",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:29:52"
     }
    ]
   },
@@ -23231,8 +23243,32 @@
      "responded_at": "2026-12-07 05:23:48"
     }
    ]
+  },
+  "666771738373390362": {
+   "username": "flamingoed",
+   "display_name": ":(",
+   "avatar_url": "https://cdn.discordapp.com/avatars/666771738373390362/2157aa1c507d4eaba996711aa13fa820.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:29:20",
+   "last_report": "2026-12-07 05:29:20",
+   "messages": [
+    {
+     "report_id": "1579369195374903407",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "ofc i come back and bleh's fatass is just sitting in vc",
+     "message_id": "1579369188202385529",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579369188202385529",
+     "filed_at": "2026-12-07 05:29:20",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:29:52"
+    }
+   ]
   }
  },
- "count": 196,
- "updated_at": "2026-12-07 05:29:09"
+ "count": 197,
+ "updated_at": "2026-12-07 05:30:45"
 }

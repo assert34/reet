@@ -23563,8 +23563,8 @@
      "message_id": "1579373919163388016",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373919163388016",
      "filed_at": "2026-12-07 05:48:08",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:48:24"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:50:27"
     }
    ]
   },
@@ -23791,8 +23791,8 @@
      "message_id": "1579374228887568456",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579374228887568456",
      "filed_at": "2026-12-07 05:49:27",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:50:27"
     }
    ]
   },
@@ -23861,10 +23861,10 @@
    "display_name": "xd",
    "avatar_url": "https://cdn.discordapp.com/avatars/434423480583323650/839efb334482cd39af7e7c2c1df94464.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:44:30",
-   "last_report": "2026-12-07 05:46:18",
+   "last_report": "2026-12-07 05:51:37",
    "messages": [
     {
      "report_id": "1579373013017821307",
@@ -23889,6 +23889,30 @@
      "filed_at": "2026-12-07 05:46:18",
      "status": "acknowledged",
      "responded_at": "2026-12-07 05:48:26"
+    },
+    {
+     "report_id": "1579374711022948405",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "im glad it covers this shitty pink role though",
+     "message_id": "1579374703636906095",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579374703636906095",
+     "filed_at": "2026-12-07 05:51:15",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579374806644563998",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "once this nigga i slave for pays me my 0.02% cut im buying mod no stress",
+     "message_id": "1579374799002673195",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579374799002673195",
+     "filed_at": "2026-12-07 05:51:37",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23918,5 +23942,5 @@
   }
  },
  "count": 210,
- "updated_at": "2026-12-07 05:50:02"
+ "updated_at": "2026-12-07 05:51:38"
 }

@@ -28913,10 +28913,10 @@
    "display_name": "reflex",
    "avatar_url": "https://cdn.discordapp.com/avatars/194935877430935552/fc593fc7d2aaf3cc69147315aa91fb9f.png?size=1024",
    "pfp": null,
-   "reports": 8,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:33:06",
-   "last_report": "2026-12-07 13:14:46",
+   "last_report": "2026-12-07 13:55:07",
    "messages": [
     {
      "report_id": "1579400345317023775",
@@ -29013,6 +29013,30 @@
      "filed_at": "2026-12-07 13:14:46",
      "status": "rejected",
      "responded_at": "2026-12-07 13:17:36"
+    },
+    {
+     "report_id": "1579496188674318487",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga sent me her third acc",
+     "message_id": "1579496178842730547",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579496178842730547",
+     "filed_at": "2026-12-07 13:53:57",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579496483160588359",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Actual nigga",
+     "message_id": "1579496475367575753",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579496475367575753",
+     "filed_at": "2026-12-07 13:55:07",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32213,10 +32237,10 @@
    "display_name": "proud being rahim",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 11:20:06",
-   "last_report": "2026-12-07 11:20:06",
+   "last_report": "2026-12-07 13:54:40",
    "messages": [
     {
      "report_id": "1579457471796355195",
@@ -32229,6 +32253,18 @@
      "filed_at": "2026-12-07 11:20:06",
      "status": "rejected",
      "responded_at": "2026-12-07 11:22:24"
+    },
+    {
+     "report_id": "1579496368312025138",
+     "server": "..",
+     "channel": "txt",
+     "reason": "threatening_behavior",
+     "content": "I will rape his wife he can sit cuckchair",
+     "message_id": "1579496358417666134",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579496358417666134",
+     "filed_at": "2026-12-07 13:54:40",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -34085,10 +34121,10 @@
    "display_name": "SLOTH THE COMBOSS",
    "avatar_url": "https://cdn.discordapp.com/avatars/1330440397335560237/a3a8038b147bc1e0a5241a4fa718b668.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:34:47",
-   "last_report": "2026-12-07 13:49:30",
+   "last_report": "2026-12-07 13:54:34",
    "messages": [
     {
      "report_id": "1579491362540097701",
@@ -34173,6 +34209,30 @@
      "filed_at": "2026-12-07 13:49:30",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:51:07"
+    },
+    {
+     "report_id": "1579496211722010756",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "lame niggas",
+     "message_id": "1579496198858080330",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579496198858080330",
+     "filed_at": "2026-12-07 13:54:03",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579496344073019413",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "add my discord and dm meeeeeeeeeeeeeeee im out this shitty server",
+     "message_id": "1579496254667493427",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579496254667493427",
+     "filed_at": "2026-12-07 13:54:34",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -34490,5 +34550,5 @@
   }
  },
  "count": 363,
- "updated_at": "2026-12-07 13:53:31"
+ "updated_at": "2026-12-07 13:55:08"
 }

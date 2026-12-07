@@ -16543,8 +16543,8 @@
      "message_id": "1579317423130157181",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579317423130157181",
      "filed_at": "2026-12-07 02:03:47",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:04:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:01"
     },
     {
      "report_id": "1579317482508779611",
@@ -16555,8 +16555,8 @@
      "message_id": "1579317471033430089",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579317471033430089",
      "filed_at": "2026-12-07 02:03:50",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:04:47"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:01"
     }
    ]
   },
@@ -16651,8 +16651,8 @@
      "message_id": "1579317757185495153",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579317757185495153",
      "filed_at": "2026-12-07 02:04:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:06:58"
     }
    ]
   },
@@ -16722,7 +16722,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/962780631840993300/9490f5602b5da440f5b2f5d614f1b082.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:57:37",
    "last_report": "2026-12-07 02:03:49",
    "messages": [
@@ -16747,8 +16747,8 @@
      "message_id": "1579317429945765889",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579317429945765889",
      "filed_at": "2026-12-07 02:03:49",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:04:47"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:01"
     }
    ]
   },
@@ -16854,7 +16854,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/419082723504947200/baa8187f57979991d38812e415d41191.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:03:37",
    "last_report": "2026-12-07 02:03:37",
    "messages": [
@@ -16867,8 +16867,8 @@
      "message_id": "1579317418302378048",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579317418302378048",
      "filed_at": "2026-12-07 02:03:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:04:45"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:06:58"
     }
    ]
   },
@@ -16919,8 +16919,44 @@
      "responded_at": "2026-12-07 02:04:45"
     }
    ]
+  },
+  "1578374612947959991": {
+   "username": "inviting_tiger_67669",
+   "display_name": "joshiela/@star",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578374612947959991/105dff23dd7b0806c1d9cdb6ed49acf2.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:06:30",
+   "last_report": "2026-12-07 02:06:55",
+   "messages": [
+    {
+     "report_id": "1579318150053371925",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@1579225015549821089> yo faggot",
+     "message_id": "1579318143636086889",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579318143636086889",
+     "filed_at": "2026-12-07 02:06:30",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:07:00"
+    },
+    {
+     "report_id": "1579318258484518996",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "its just that this nigga is annoying and bullying u might of became  an art form",
+     "message_id": "1579318252071551159",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579318252071551159",
+     "filed_at": "2026-12-07 02:06:55",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:07:00"
+    }
+   ]
   }
  },
- "count": 94,
- "updated_at": "2026-12-07 02:06:04"
+ "count": 95,
+ "updated_at": "2026-12-07 02:07:40"
 }

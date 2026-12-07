@@ -21749,10 +21749,10 @@
    "display_name": "how things used to be",
    "avatar_url": "https://cdn.discordapp.com/avatars/917935821984792617/55a145ebe510ae92a0fe739d2e9b50e2.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:32:48",
-   "last_report": "2026-12-07 08:15:45",
+   "last_report": "2026-12-07 08:16:15",
    "messages": [
     {
      "report_id": "1579339868004163686",
@@ -21837,6 +21837,18 @@
      "filed_at": "2026-12-07 08:15:45",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:15:59"
+    },
+    {
+     "report_id": "1579411204428800151",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Why ru calling a white person nigga...",
+     "message_id": "1579411199676776550",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579411199676776550",
+     "filed_at": "2026-12-07 08:16:15",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28589,10 +28601,10 @@
    "display_name": "⃟",
    "avatar_url": "https://cdn.discordapp.com/avatars/1050050437509828628/f5e3ff29c850e125a6b397234f7b5b14.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "filed",
    "first_report": "2026-12-07 08:12:31",
-   "last_report": "2026-12-07 08:16:04",
+   "last_report": "2026-12-07 08:16:32",
    "messages": [
     {
      "report_id": "1579410265311551558",
@@ -28615,6 +28627,18 @@
      "message_id": "1579411149454311549",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579411149454311549",
      "filed_at": "2026-12-07 08:16:04",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579411273412640819",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga means bro",
+     "message_id": "1579411220513951846",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579411220513951846",
+     "filed_at": "2026-12-07 08:16:32",
      "status": "filed",
      "responded_at": null
     }
@@ -28646,5 +28670,5 @@
   }
  },
  "count": 266,
- "updated_at": "2026-12-07 08:16:07"
+ "updated_at": "2026-12-07 08:17:44"
 }

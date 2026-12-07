@@ -15546,7 +15546,7 @@
    "avatar_url": "https://cdn.discordapp.com/guilds/1391707789830918154/users/1507862307328491682/avatars/e1a40ffb27140efe109713ae3f4834f1.png?size=1024",
    "pfp": "assets/people/loverzay/pfp.png",
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:05:15",
    "last_report": "2026-12-07 02:31:38",
    "messages": [
@@ -15571,8 +15571,8 @@
      "message_id": "1579324467253870603",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324467253870603",
      "filed_at": "2026-12-07 02:31:38",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:31:54"
     }
    ]
   },
@@ -17911,8 +17911,8 @@
      "message_id": "1579323776917569620",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579323776917569620",
      "filed_at": "2026-12-07 02:28:54",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:29:41"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:31:55"
     },
     {
      "report_id": "1579324003422568501",
@@ -17923,8 +17923,8 @@
      "message_id": "1579323990298730622",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579323990298730622",
      "filed_at": "2026-12-07 02:29:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:31:55"
     }
    ]
   },
@@ -17947,8 +17947,8 @@
      "message_id": "1579323868634415207",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579323868634415207",
      "filed_at": "2026-12-07 02:29:16",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:29:41"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:31:55"
     },
     {
      "report_id": "1579324078597083242",
@@ -17959,8 +17959,8 @@
      "message_id": "1579324065863172250",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324065863172250",
      "filed_at": "2026-12-07 02:30:03",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:31:55"
     },
     {
      "report_id": "1579324324052074567",
@@ -17971,8 +17971,8 @@
      "message_id": "1579324311724888175",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324311724888175",
      "filed_at": "2026-12-07 02:31:02",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:31:54"
     }
    ]
   },
@@ -17982,7 +17982,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1186605673644032081/d0201ad3348b05f8d664026b40a497d6.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:29:20",
    "last_report": "2026-12-07 02:29:20",
    "messages": [
@@ -17995,12 +17995,48 @@
      "message_id": "1579323885399183411",
      "jump_url": "https://discord.com/channels/1563563840619286610/1579268931657539749/1579323885399183411",
      "filed_at": "2026-12-07 02:29:20",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:29:39"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:31:51"
+    }
+   ]
+  },
+  "1484256832464617752": {
+   "username": "natuurlijk",
+   "display_name": "3 digit elo aba demon z tier",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1484256832464617752/8bb1b615045740586d12abec272a413b.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 02:32:10",
+   "last_report": "2026-12-07 02:32:11",
+   "messages": [
+    {
+     "report_id": "1579324612120940615",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "2 niggas reacting",
+     "message_id": "1579324551026708514",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579324551026708514",
+     "filed_at": "2026-12-07 02:32:10",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579324616801787995",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "1 is a ghana nigga who fakes a gf",
+     "message_id": "1579324571318747247",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579324571318747247",
+     "filed_at": "2026-12-07 02:32:11",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 113,
- "updated_at": "2026-12-07 02:31:40"
+ "count": 114,
+ "updated_at": "2026-12-07 02:33:16"
 }

@@ -88,12 +88,12 @@
   "1551200149248671824": {
    "name": "Chatpacks #2026",
    "icon": "assets/chatpacks_2026/pfp.png",
-   "reports": 7,
+   "reports": 8,
    "statuses": {
     "pending": 0,
     "actioned": 0,
     "closed": 7,
-    "received": 7
+    "received": 8
    },
    "channels": {
     "1579254705597583451": {
@@ -114,17 +114,17 @@
     },
     "1579389755328692284": {
      "name": "txt",
-     "reports": 1,
+     "reports": 2,
      "statuses": {
       "pending": 0,
       "actioned": 0,
       "closed": 1,
-      "received": 1
+      "received": 2
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 1
+      "sub_racist_or_discriminatory_language_or_imagery": 2
      },
-     "last_report": "2026-12-07 10:53:23"
+     "last_report": "2026-12-07 10:58:28"
     }
    }
   },
@@ -993,18 +993,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579317470676647996",
-   "server_id": "1391707789830918154",
-   "server": "Hood Customs",
-   "channel_id": "1572699396192210995",
-   "channel": "text",
-   "reason": "sub_other_threats",
-   "confidence": 0.63,
-   "filed_at": "2026-12-07 02:03:47",
-   "status": "closed",
-   "responded_at": "2026-12-07 02:07:01"
-  },
   {
    "id": "1579317476074979398",
    "server_id": "1391707789830918154",
@@ -12992,26 +12980,38 @@
    "filed_at": "2026-12-07 10:57:08",
    "status": "received",
    "responded_at": "2026-12-07 10:57:41"
+  },
+  {
+   "id": "1579452025673093235",
+   "server_id": "1551200149248671824",
+   "server": "Chatpacks #2026",
+   "channel_id": "1579389755328692284",
+   "channel": "txt",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 10:58:28",
+   "status": "received",
+   "responded_at": "2026-12-07 10:59:44"
   }
  ],
- "messages_analyzed": 189751,
- "violations_found": 7732,
- "reports_queued": 7732,
- "reports_filed": 5065,
+ "messages_analyzed": 189861,
+ "violations_found": 7734,
+ "reports_queued": 7734,
+ "reports_filed": 5067,
  "reports_failed": 58,
- "last_report_time": "2026-12-07 10:57:08",
+ "last_report_time": "2026-12-07 10:58:28",
  "outcome_actioned": 312,
  "outcome_closed": 2388,
- "outcome_received": 3183,
+ "outcome_received": 3185,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 10:58:16",
+ "saved_at": "2026-12-07 10:59:52",
  "summary": {
-  "filed": 5065,
+  "filed": 5067,
   "accepted": 312,
   "denied": 2388,
   "failed": 58,
-  "pending": 2307,
+  "pending": 2309,
   "accept_rate": 6.16,
-  "markdown": "## Reporter\n5,065 filed\n312 accepted · 2,388 denied · 58 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,067 filed\n312 accepted · 2,388 denied · 58 failed\n-# 6% accepted"
  }
 }

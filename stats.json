@@ -3,9 +3,9 @@
   "1265805611908730931": {
    "name": "✯  𝙍𝘿𝙉𝘼",
    "icon": "assets/server/pfp.png",
-   "reports": 219,
+   "reports": 220,
    "statuses": {
-    "pending": 1,
+    "pending": 2,
     "actioned": 1,
     "closed": 175,
     "received": 208
@@ -13,15 +13,15 @@
    "channels": {
     "1526313291645718608": {
      "name": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
-     "reports": 196,
+     "reports": 197,
      "statuses": {
-      "pending": 1,
+      "pending": 2,
       "actioned": 0,
       "closed": 160,
       "received": 186
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 132,
+      "sub_racist_or_discriminatory_language_or_imagery": 133,
       "sub_other_threats": 37,
       "threatening_behavior": 13,
       "sub_glorifying_violence": 1,
@@ -30,7 +30,7 @@
       "sub_other_child_safety": 1,
       "sub_self_harm_encouragement": 1
      },
-     "last_report": "2026-12-07 07:13:16"
+     "last_report": "2026-12-07 07:15:06"
     },
     "1526313358972948542": {
      "name": "✧「𝑴𝒆𝒅𝒊𝒂」⌑",
@@ -244,9 +244,9 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "assets/study_group/pfp.png",
-   "reports": 76,
+   "reports": 77,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 66,
     "received": 73
@@ -314,9 +314,9 @@
     },
     "1579351463598096486": {
      "name": "・msg",
-     "reports": 38,
+     "reports": 39,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 32,
       "received": 37
@@ -324,10 +324,10 @@
      "reasons": {
       "sub_other_threats": 21,
       "sub_self_harm_encouragement": 3,
-      "sub_racist_or_discriminatory_language_or_imagery": 10,
+      "sub_racist_or_discriminatory_language_or_imagery": 11,
       "threatening_behavior": 4
      },
-     "last_report": "2026-12-07 07:12:54"
+     "last_report": "2026-12-07 07:14:10"
     }
    }
   },
@@ -869,30 +869,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579220449488011346",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 21:38:16",
-   "status": "received",
-   "responded_at": "2026-12-06 21:39:55"
-  },
-  {
-   "id": "1579220463765164043",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "threatening_behavior",
-   "confidence": 0.9,
-   "filed_at": "2026-12-06 21:38:19",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:42:09"
-  },
   {
    "id": "1579220478680367155",
    "server_id": "dm",
@@ -12868,26 +12844,50 @@
    "filed_at": "2026-12-07 07:13:16",
    "status": "pending",
    "responded_at": null
+  },
+  {
+   "id": "1579395580877209703",
+   "server_id": "1566579500710371340",
+   "server": "study group",
+   "channel_id": "1579351463598096486",
+   "channel": "・msg",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 07:14:10",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579395813795303476",
+   "server_id": "1265805611908730931",
+   "server": "✯  𝙍𝘿𝙉𝘼",
+   "channel_id": "1526313291645718608",
+   "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 07:15:06",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 174714,
- "violations_found": 7423,
- "reports_queued": 7423,
- "reports_filed": 4691,
+ "messages_analyzed": 174870,
+ "violations_found": 7425,
+ "reports_queued": 7425,
+ "reports_filed": 4694,
  "reports_failed": 48,
- "last_report_time": "2026-12-07 07:13:16",
+ "last_report_time": "2026-12-07 07:15:06",
  "outcome_actioned": 305,
  "outcome_closed": 2114,
  "outcome_received": 2829,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 07:13:34",
+ "saved_at": "2026-12-07 07:15:10",
  "summary": {
-  "filed": 4691,
+  "filed": 4694,
   "accepted": 305,
   "denied": 2114,
   "failed": 48,
-  "pending": 2224,
+  "pending": 2227,
   "accept_rate": 6.5,
-  "markdown": "## Reporter\n4,691 filed\n305 accepted · 2,114 denied · 48 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,694 filed\n305 accepted · 2,114 denied · 48 failed\n-# 6% accepted"
  }
 }

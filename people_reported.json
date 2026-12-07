@@ -33869,10 +33869,10 @@
    "display_name": "x",
    "avatar_url": "https://cdn.discordapp.com/avatars/1321045374982426624/07b8a1f963d55b36b6bee06e5f46f45a.png?size=1024",
    "pfp": null,
-   "reports": 8,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:31:36",
-   "last_report": "2026-12-07 13:38:53",
+   "last_report": "2026-12-07 13:39:23",
    "messages": [
     {
      "report_id": "1579490565203034185",
@@ -33969,6 +33969,18 @@
      "filed_at": "2026-12-07 13:38:53",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579492522621665381",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "yo faggot nobodys speaking to u go back to the corner",
+     "message_id": "1579492516170956912",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579492516170956912",
+     "filed_at": "2026-12-07 13:39:23",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -34022,5 +34034,5 @@
   }
  },
  "count": 359,
- "updated_at": "2026-12-07 13:39:02"
+ "updated_at": "2026-12-07 13:40:38"
 }

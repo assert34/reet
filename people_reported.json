@@ -31049,10 +31049,10 @@
    "display_name": "waeww",
    "avatar_url": "https://cdn.discordapp.com/avatars/1472939303163396307/2955c5b53ba73a4666fe68b2922e8f45.png?size=1024",
    "pfp": null,
-   "reports": 22,
+   "reports": 24,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:48:39",
-   "last_report": "2026-12-07 12:21:37",
+   "last_report": "2026-12-07 12:22:25",
    "messages": [
     {
      "report_id": "1579449558226964623",
@@ -31317,6 +31317,30 @@
      "filed_at": "2026-12-07 12:21:37",
      "status": "acknowledged",
      "responded_at": "2026-12-07 12:21:42"
+    },
+    {
+     "report_id": "1579473121218658375",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "you think i want to see you get cucked?",
+     "message_id": "1579473115371667558",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473115371667558",
+     "filed_at": "2026-12-07 12:22:17",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579473154697601155",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas",
+     "message_id": "1579473150184259736",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473150184259736",
+     "filed_at": "2026-12-07 12:22:25",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -31505,10 +31529,10 @@
    "display_name": "a world too busy burning",
    "avatar_url": "https://cdn.discordapp.com/avatars/1523800422962167888/7b2bc055c275dc8aee60d5a2ad686c77.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 11:12:47",
-   "last_report": "2026-12-07 12:18:34",
+   "last_report": "2026-12-07 12:22:32",
    "messages": [
     {
      "report_id": "1579455628311531531",
@@ -31545,6 +31569,18 @@
      "filed_at": "2026-12-07 12:18:34",
      "status": "rejected",
      "responded_at": "2026-12-07 12:21:44"
+    },
+    {
+     "report_id": "1579473182052716635",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "ur just a dumbass",
+     "message_id": "1579473176335749244",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473176335749244",
+     "filed_at": "2026-12-07 12:22:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32138,5 +32174,5 @@
   }
  },
  "count": 327,
- "updated_at": "2026-12-07 12:21:46"
+ "updated_at": "2026-12-07 12:23:22"
 }

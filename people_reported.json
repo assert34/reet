@@ -34171,8 +34171,8 @@
      "message_id": "1579495059735322715",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495059735322715",
      "filed_at": "2026-12-07 13:49:30",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:51:07"
     }
    ]
   },
@@ -34181,10 +34181,10 @@
    "display_name": "dark",
    "avatar_url": "https://cdn.discordapp.com/avatars/836256090173079552/1a19ad8d483ce97f04bda26e714440ec.png?size=1024",
    "pfp": null,
-   "reports": 4,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:47:28",
-   "last_report": "2026-12-07 13:49:06",
+   "last_report": "2026-12-07 13:51:45",
    "messages": [
     {
      "report_id": "1579494557177880706",
@@ -34219,8 +34219,8 @@
      "message_id": "1579494854793240738",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579494854793240738",
      "filed_at": "2026-12-07 13:48:43",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:49:01"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:51:07"
     },
     {
      "report_id": "1579494964512161802",
@@ -34231,6 +34231,54 @@
      "message_id": "1579494914520260691",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579494914520260691",
      "filed_at": "2026-12-07 13:49:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:51:08"
+    },
+    {
+     "report_id": "1579495319882961078",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579495308948148309",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495308948148309",
+     "filed_at": "2026-12-07 13:50:30",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:51:05"
+    },
+    {
+     "report_id": "1579495364631990434",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga get the rope",
+     "message_id": "1579495355546996857",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495355546996857",
+     "filed_at": "2026-12-07 13:50:41",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:51:05"
+    },
+    {
+     "report_id": "1579495435054219377",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579495425503662101",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495425503662101",
+     "filed_at": "2026-12-07 13:50:59",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:51:04"
+    },
+    {
+     "report_id": "1579495634707423345",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "it was a accident you retard",
+     "message_id": "1579495622724030545",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495622724030545",
+     "filed_at": "2026-12-07 13:51:45",
      "status": "filed",
      "responded_at": null
     }
@@ -34242,7 +34290,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1509041971736608858/67cdeb76a0a0852bce5b2ae0c100f5e1.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "filed",
    "first_report": "2026-12-07 13:47:43",
    "last_report": "2026-12-07 13:48:40",
    "messages": [
@@ -34267,8 +34315,8 @@
      "message_id": "1579494842877087866",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579494842877087866",
      "filed_at": "2026-12-07 13:48:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:49:02"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:51:06"
     }
    ]
   },
@@ -34298,5 +34346,5 @@
   }
  },
  "count": 362,
- "updated_at": "2026-12-07 13:50:19"
+ "updated_at": "2026-12-07 13:51:55"
 }

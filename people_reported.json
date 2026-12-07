@@ -24571,8 +24571,8 @@
      "message_id": "1579520505881436181",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579520505881436181",
      "filed_at": "2026-12-07 15:30:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 15:31:54"
+     "status": "rejected",
+     "responded_at": "2026-12-07 15:34:00"
     }
    ]
   },
@@ -33307,8 +33307,8 @@
      "message_id": "1579520975505199136",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579520975505199136",
      "filed_at": "2026-12-07 15:32:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 15:33:56"
     }
    ]
   },
@@ -36319,8 +36319,8 @@
      "message_id": "1579520691739299872",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579520691739299872",
      "filed_at": "2026-12-07 15:31:20",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 15:31:54"
+     "status": "rejected",
+     "responded_at": "2026-12-07 15:33:57"
     },
     {
      "report_id": "1579520977233256590",
@@ -36331,8 +36331,8 @@
      "message_id": "1579520970597736600",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579520970597736600",
      "filed_at": "2026-12-07 15:32:27",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 15:33:57"
     }
    ]
   },
@@ -36414,7 +36414,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1398799120164196352/9587f5f85df8a24cb4b224d2c8faea8e.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 15:32:57",
    "last_report": "2026-12-07 15:32:57",
    "messages": [
@@ -36427,12 +36427,12 @@
      "message_id": "1579521076856102923",
      "jump_url": "https://discord.com/channels/1563563840619286610/1579416030437179453/1579521076856102923",
      "filed_at": "2026-12-07 15:32:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 15:33:57"
     }
    ]
   }
  },
  "count": 394,
- "updated_at": "2026-12-07 15:33:31"
+ "updated_at": "2026-12-07 15:35:07"
 }

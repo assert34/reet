@@ -17957,10 +17957,10 @@
    "display_name": "cdlw",
    "avatar_url": "https://cdn.discordapp.com/avatars/1125819638371057684/a63ee81dbb3d2553444c2e11482a631b.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:22:45",
-   "last_report": "2026-12-07 02:53:59",
+   "last_report": "2026-12-07 02:54:34",
    "messages": [
     {
      "report_id": "1579322240892281016",
@@ -17997,6 +17997,18 @@
      "filed_at": "2026-12-07 02:53:59",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:54:02"
+    },
+    {
+     "report_id": "1579330251107078319",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "u retard",
+     "message_id": "1579330244689662086",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579330244689662086",
+     "filed_at": "2026-12-07 02:54:34",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -18410,5 +18422,5 @@
   }
  },
  "count": 122,
- "updated_at": "2026-12-07 02:54:05"
+ "updated_at": "2026-12-07 02:55:40"
 }

@@ -47,32 +47,32 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "assets/hood_customs/pfp.png",
-   "reports": 158,
+   "reports": 159,
    "statuses": {
     "pending": 0,
     "actioned": 3,
     "closed": 140,
-    "received": 153
+    "received": 154
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
-     "reports": 158,
+     "reports": 159,
      "statuses": {
       "pending": 0,
       "actioned": 3,
       "closed": 140,
-      "received": 153
+      "received": 154
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 101,
-      "sub_other_threats": 26,
+      "sub_other_threats": 27,
       "threatening_behavior": 22,
       "sub_csam": 5,
       "sub_illicit_goods": 2,
       "sub_coppa": 2
      },
-     "last_report": "2026-12-07 01:57:37"
+     "last_report": "2026-12-07 02:01:30"
     }
    }
   },
@@ -174,9 +174,9 @@
   "1565841598405939303": {
    "name": "/ways 1k",
    "icon": "assets/ways_1k/pfp.png",
-   "reports": 4,
+   "reports": 5,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 4,
     "received": 4
@@ -184,17 +184,17 @@
    "channels": {
     "1579187535618252953": {
      "name": "ㆍmsg",
-     "reports": 4,
+     "reports": 5,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 4,
       "received": 4
      },
      "reasons": {
-      "sub_other_threats": 4
+      "sub_other_threats": 5
      },
-     "last_report": "2026-12-07 01:47:27"
+     "last_report": "2026-12-07 02:02:09"
     }
    }
   },
@@ -258,9 +258,9 @@
   "1567792710851498057": {
    "name": "avengers drop",
    "icon": "assets/avengers_drop/pfp.png",
-   "reports": 27,
+   "reports": 28,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 7,
     "received": 27
@@ -438,17 +438,18 @@
     },
     "1578530687290712124": {
      "name": "psa",
-     "reports": 1,
+     "reports": 2,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 1,
       "received": 1
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 1
+      "sub_racist_or_discriminatory_language_or_imagery": 1,
+      "sub_other_threats": 1
      },
-     "last_report": "2026-12-06 19:11:52"
+     "last_report": "2026-12-07 02:02:38"
     },
     "1577915637093761185": {
      "name": "ami-debunks",
@@ -730,42 +731,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579207877472821459",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:48:18",
-   "status": "closed",
-   "responded_at": "2026-12-06 20:51:23"
-  },
-  {
-   "id": "1579207962226851961",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:48:38",
-   "status": "closed",
-   "responded_at": "2026-12-06 20:51:34"
-  },
-  {
-   "id": "1579207973287235736",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_other_threats",
-   "confidence": 0.63,
-   "filed_at": "2026-12-06 20:48:41",
-   "status": "closed",
-   "responded_at": "2026-12-06 20:51:34"
-  },
   {
    "id": "1579207985039941652",
    "server_id": "dm",
@@ -12729,26 +12694,62 @@
    "filed_at": "2026-12-07 01:57:37",
    "status": "closed",
    "responded_at": "2026-12-07 02:00:18"
+  },
+  {
+   "id": "1579316894073098347",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 02:01:30",
+   "status": "received",
+   "responded_at": "2026-12-07 02:02:28"
+  },
+  {
+   "id": "1579317056086741114",
+   "server_id": "1565841598405939303",
+   "server": "/ways 1k",
+   "channel_id": "1579187535618252953",
+   "channel": "ㆍmsg",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 02:02:09",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579317178807619768",
+   "server_id": "1567792710851498057",
+   "server": "avengers drop",
+   "channel_id": "1578530687290712124",
+   "channel": "psa",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 02:02:38",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 141644,
- "violations_found": 6737,
- "reports_queued": 6737,
- "reports_filed": 3995,
+ "messages_analyzed": 141761,
+ "violations_found": 6741,
+ "reports_queued": 6741,
+ "reports_filed": 3998,
  "reports_failed": 18,
- "last_report_time": "2026-12-07 01:57:37",
+ "last_report_time": "2026-12-07 02:02:38",
  "outcome_actioned": 303,
  "outcome_closed": 1550,
- "outcome_received": 2175,
+ "outcome_received": 2176,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 02:01:14",
+ "saved_at": "2026-12-07 02:02:50",
  "summary": {
-  "filed": 3995,
+  "filed": 3998,
   "accepted": 303,
   "denied": 1550,
   "failed": 18,
-  "pending": 2124,
+  "pending": 2127,
   "accept_rate": 7.58,
-  "markdown": "## Reporter\n3,995 filed\n303 accepted · 1,550 denied · 18 failed\n-# 8% accepted"
+  "markdown": "## Reporter\n3,998 filed\n303 accepted · 1,550 denied · 18 failed\n-# 8% accepted"
  }
 }

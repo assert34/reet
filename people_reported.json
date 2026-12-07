@@ -27101,10 +27101,10 @@
    "display_name": "esi",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:18:56",
-   "last_report": "2026-12-07 11:55:51",
+   "last_report": "2026-12-07 11:58:26",
    "messages": [
     {
      "report_id": "1579381681444491357",
@@ -27127,8 +27127,20 @@
      "message_id": "1579466461884321863",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579466461884321863",
      "filed_at": "2026-12-07 11:55:51",
+     "status": "rejected",
+     "responded_at": "2026-12-07 11:59:16"
+    },
+    {
+     "report_id": "1579467115386380289",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Shut up cuck",
+     "message_id": "1579467111036624949",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579467111036624949",
+     "filed_at": "2026-12-07 11:58:26",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 11:57:12"
+     "responded_at": "2026-12-07 11:59:15"
     }
    ]
   },
@@ -31830,7 +31842,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1373136247559688226/dc495a1198a00a6a283c01911816894e.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 11:57:17",
    "last_report": "2026-12-07 11:57:17",
    "messages": [
@@ -31843,12 +31855,12 @@
      "message_id": "1579466777874931733",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579466777874931733",
      "filed_at": "2026-12-07 11:57:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:59:16"
     }
    ]
   }
  },
  "count": 322,
- "updated_at": "2026-12-07 11:57:41"
+ "updated_at": "2026-12-07 11:59:18"
 }

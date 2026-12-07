@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:57:19",
+ "updated_at": "2026-12-07 02:58:55",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -578,7 +578,7 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
-   "member_count": 52042,
+   "member_count": 52041,
    "reports": 11,
    "channels": {
     "1543342679377838110": {
@@ -971,7 +971,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41371,
+   "member_count": 41370,
    "reports": 220,
    "channels": {
     "1391711444860407929": {
@@ -2099,7 +2099,7 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1338,
+   "member_count": 1337,
    "reports": 4,
    "channels": {
     "1569405604487897108": {
@@ -3420,7 +3420,7 @@
   "1574897410688294914": {
    "name": "stab part 2",
    "icon": "https://cdn.discordapp.com/icons/1574897410688294914/a3e30bad35bc0af04ced5dc696ed97be.png?size=1024",
-   "member_count": 886,
+   "member_count": 888,
    "reports": 0,
    "channels": {
     "1574897412047114381": {
@@ -3555,6 +3555,11 @@
     },
     "1579330682197647491": {
      "name": "neegyss's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579331079519735828": {
+     "name": "69213's channel",
      "type": "voice",
      "reports": 0
     }

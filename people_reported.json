@@ -33821,10 +33821,10 @@
    "display_name": "x",
    "avatar_url": "https://cdn.discordapp.com/avatars/1321045374982426624/07b8a1f963d55b36b6bee06e5f46f45a.png?size=1024",
    "pfp": null,
-   "reports": 4,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:31:36",
-   "last_report": "2026-12-07 13:32:01",
+   "last_report": "2026-12-07 13:33:32",
    "messages": [
     {
      "report_id": "1579490565203034185",
@@ -33873,10 +33873,58 @@
      "filed_at": "2026-12-07 13:32:01",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:32:29"
+    },
+    {
+     "report_id": "1579490948143128620",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas so proud of his preschool beef that he had to put that shit as his display",
+     "message_id": "1579490941339963434",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579490941339963434",
+     "filed_at": "2026-12-07 13:33:08",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579491049402007583",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1579491044821831844",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579491044821831844",
+     "filed_at": "2026-12-07 13:33:32",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1457172151537766642": {
+   "username": "silkgutz",
+   "display_name": "silkgutz",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1457172151537766642/7d830f33cab3236817a8b6b1f212beee.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:33:33",
+   "last_report": "2026-12-07 13:33:33",
+   "messages": [
+    {
+     "report_id": "1579491056121028658",
+     "server": "..",
+     "channel": "txt",
+     "reason": "threatening_behavior",
+     "content": "well jump them",
+     "message_id": "1579491050702114824",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579491050702114824",
+     "filed_at": "2026-12-07 13:33:33",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 357,
- "updated_at": "2026-12-07 13:32:36"
+ "count": 358,
+ "updated_at": "2026-12-07 13:34:12"
 }

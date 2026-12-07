@@ -17995,8 +17995,8 @@
      "message_id": "1579330019728302233",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579330019728302233",
      "filed_at": "2026-12-07 02:53:59",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:54:02"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:56:13"
     },
     {
      "report_id": "1579330251107078319",
@@ -18007,8 +18007,8 @@
      "message_id": "1579330244689662086",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579330244689662086",
      "filed_at": "2026-12-07 02:54:34",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:56:16"
     }
    ]
   },
@@ -18419,8 +18419,32 @@
      "responded_at": "2026-12-07 02:51:52"
     }
    ]
+  },
+  "1578412665942843394": {
+   "username": "sneezedd",
+   "display_name": "wuf",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578412665942843394/dc3a6a8805ca45522ca463d6a298c42d.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:57:14",
+   "last_report": "2026-12-07 02:57:14",
+   "messages": [
+    {
+     "report_id": "1579330921067450458",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Bro Ur dumbass",
+     "message_id": "1579330914172018759",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579330914172018759",
+     "filed_at": "2026-12-07 02:57:14",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 122,
- "updated_at": "2026-12-07 02:55:40"
+ "count": 123,
+ "updated_at": "2026-12-07 02:57:17"
 }

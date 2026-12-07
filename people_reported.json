@@ -18535,8 +18535,8 @@
      "message_id": "1579518111986487559",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579518111986487559",
      "filed_at": "2026-12-07 15:21:06",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 15:21:26"
+     "status": "rejected",
+     "responded_at": "2026-12-07 15:23:28"
     },
     {
      "report_id": "1579518157326913677",
@@ -18547,8 +18547,8 @@
      "message_id": "1579518152109457519",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579518152109457519",
      "filed_at": "2026-12-07 15:21:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 15:21:25"
+     "status": "rejected",
+     "responded_at": "2026-12-07 15:23:27"
     }
    ]
   },
@@ -36066,7 +36066,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1488622352039411925/a_9535f025c0cfac0af4d54e90a1146058.gif?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 15:20:52",
    "last_report": "2026-12-07 15:20:52",
    "messages": [
@@ -36079,12 +36079,36 @@
      "message_id": "1579518036610650194",
      "jump_url": "https://discord.com/channels/1567792710851498057/1579515397647106120/1579518036610650194",
      "filed_at": "2026-12-07 15:20:52",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 15:21:25"
+     "status": "rejected",
+     "responded_at": "2026-12-07 15:23:27"
+    }
+   ]
+  },
+  "1198603244507775170": {
+   "username": "ok104",
+   "display_name": "⃟⃟⃟⃟⃟⃟⃟⃟⃟",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1198603244507775170/a9659425351ac008b5da8c5c88c9be1b.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 15:23:33",
+   "last_report": "2026-12-07 15:23:33",
+   "messages": [
+    {
+     "report_id": "1579518736975794307",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga ian want u",
+     "message_id": "1579518730944380951",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579518730944380951",
+     "filed_at": "2026-12-07 15:23:33",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 389,
- "updated_at": "2026-12-07 15:22:14"
+ "count": 390,
+ "updated_at": "2026-12-07 15:23:50"
 }

@@ -17777,10 +17777,10 @@
    "display_name": "huge",
    "avatar_url": "https://cdn.discordapp.com/avatars/419082723504947200/baa8187f57979991d38812e415d41191.png?size=1024",
    "pfp": "assets/people/kurayei/pfp.png",
-   "reports": 13,
+   "reports": 15,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:03:37",
-   "last_report": "2026-12-07 04:50:28",
+   "last_report": "2026-12-07 04:51:43",
    "messages": [
     {
      "report_id": "1579317425197944892",
@@ -17935,6 +17935,30 @@
      "message_id": "1579359413448220746",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359413448220746",
      "filed_at": "2026-12-07 04:50:28",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:50:47"
+    },
+    {
+     "report_id": "1579359722556100639",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "threatening_behavior",
+     "content": "i beat him 5-2",
+     "message_id": "1579359701911601205",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359701911601205",
+     "filed_at": "2026-12-07 04:51:41",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579359731913334815",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_other_threats",
+     "content": "idiot",
+     "message_id": "1579359704172208270",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359704172208270",
+     "filed_at": "2026-12-07 04:51:43",
      "status": "filed",
      "responded_at": null
     }
@@ -20225,10 +20249,10 @@
    "display_name": "day",
    "avatar_url": "https://cdn.discordapp.com/avatars/1531742339197046802/649bfe648d25e157113440ca47ebb825.png?size=1024",
    "pfp": null,
-   "reports": 10,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:32:40",
-   "last_report": "2026-12-07 04:50:36",
+   "last_report": "2026-12-07 04:51:39",
    "messages": [
     {
      "report_id": "1579339837029482640",
@@ -20347,6 +20371,18 @@
      "message_id": "1579359443869503552",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359443869503552",
      "filed_at": "2026-12-07 04:50:36",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:50:46"
+    },
+    {
+     "report_id": "1579359713248682086",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga gotta be trolling u framed on me twice and snuck me when i was low and i still belted the fuck out of you",
+     "message_id": "1579359680424050719",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579359680424050719",
+     "filed_at": "2026-12-07 04:51:39",
      "status": "filed",
      "responded_at": null
     }
@@ -22158,7 +22194,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1555410960892694571/a648b6e4eebdd235b1f5e7a6bd47456b.png?size=1024",
    "pfp": null,
    "reports": 3,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:43:22",
    "last_report": "2026-12-07 04:48:47",
    "messages": [
@@ -22195,8 +22231,8 @@
      "message_id": "1579358987357524159",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579358987357524159",
      "filed_at": "2026-12-07 04:48:47",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:50:47"
     }
    ]
   },
@@ -22230,7 +22266,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1499690330231144488/88e776c1057b35c0b70b8172c8000005.png?size=1024",
    "pfp": null,
    "reports": 3,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 04:46:09",
    "last_report": "2026-12-07 04:47:39",
    "messages": [
@@ -22267,8 +22303,8 @@
      "message_id": "1579358641000292353",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579358641000292353",
      "filed_at": "2026-12-07 04:47:39",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:48:43"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:50:45"
     }
    ]
   },
@@ -22278,7 +22314,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1540593436305002569/a_827845f33010a8f67600def758e0128e.gif?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 04:48:17",
    "last_report": "2026-12-07 04:48:17",
    "messages": [
@@ -22291,12 +22327,12 @@
      "message_id": "1579358861515694223",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579358861515694223",
      "filed_at": "2026-12-07 04:48:17",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:48:42"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:50:45"
     }
    ]
   }
  },
  "count": 186,
- "updated_at": "2026-12-07 04:50:39"
+ "updated_at": "2026-12-07 04:52:16"
 }

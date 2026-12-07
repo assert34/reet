@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-07 05:00:19",
+ "updated_at": "2026-12-07 05:01:55",
  "count": 16,
  "servers": {
   "1265805611908730931": {
    "name": "✯  𝙍𝘿𝙉𝘼",
    "icon": "https://cdn.discordapp.com/icons/1265805611908730931/a_d526a54a6765ca7bccf90a6ffe4dcd9a.gif?size=1024",
    "member_count": 2783,
-   "reports": 132,
+   "reports": 135,
    "channels": {
     "1278469896266711080": {
      "name": "___hidden___",
@@ -51,7 +51,7 @@
     "1526313291645718608": {
      "name": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
      "type": "text",
-     "reports": 129
+     "reports": 131
     },
     "1526308959177281607": {
      "name": "࿏〘✟〙𝑨𝒏𝒏𝒐𝒖𝒏𝒄𝒆𝒎𝒆𝒏𝒕𝒔",
@@ -96,7 +96,7 @@
     "1526313358972948542": {
      "name": "✧「𝑴𝒆𝒅𝒊𝒂」⌑",
      "type": "text",
-     "reports": 3
+     "reports": 4
     },
     "1353204212334596127": {
      "name": "___hidden___",
@@ -996,7 +996,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41384,
+   "member_count": 41385,
    "reports": 311,
    "channels": {
     "1391711444860407929": {
@@ -3424,6 +3424,11 @@
     },
     "1579359882136522782": {
      "name": "ascdkcmz's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579362138277937274": {
+     "name": "ambxsh's channel",
      "type": "voice",
      "reports": 0
     }

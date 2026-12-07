@@ -13241,10 +13241,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 90,
+   "reports": 92,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 11:31:33",
+   "last_report": "2026-12-07 13:02:44",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14325,6 +14325,30 @@
      "filed_at": "2026-12-07 11:31:33",
      "status": "rejected",
      "responded_at": "2026-12-07 11:34:40"
+    },
+    {
+     "report_id": "1579483136226754713",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "zor shut the fuck up faggot",
+     "message_id": "1579483127724769291",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579483127724769291",
+     "filed_at": "2026-12-07 13:02:05",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:48"
+    },
+    {
+     "report_id": "1579483295387754517",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga art u got cucked by brook",
+     "message_id": "1579483273720242287",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579483273720242287",
+     "filed_at": "2026-12-07 13:02:44",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30678,7 +30702,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1531260481443205210/a_b4eafab765a164b1e8bd460410084998.gif?size=1024",
    "pfp": null,
    "reports": 4,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 09:51:22",
    "last_report": "2026-12-07 13:01:46",
    "messages": [
@@ -30703,8 +30727,8 @@
      "message_id": "1579482816742428794",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579482816742428794",
      "filed_at": "2026-12-07 13:00:51",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:50"
     },
     {
      "report_id": "1579483044211859571",
@@ -30715,8 +30739,8 @@
      "message_id": "1579483036016316537",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579483036016316537",
      "filed_at": "2026-12-07 13:01:44",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:49"
     },
     {
      "report_id": "1579483055741997076",
@@ -30727,8 +30751,8 @@
      "message_id": "1579483047978606594",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579483047978606594",
      "filed_at": "2026-12-07 13:01:46",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:49"
     }
    ]
   },
@@ -32587,8 +32611,8 @@
      "message_id": "1579482679093633037",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579482679093633037",
      "filed_at": "2026-12-07 13:00:18",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:00:36"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:02:38"
     }
    ]
   },
@@ -32755,12 +32779,96 @@
      "message_id": "1579482867979780107",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579482867979780107",
      "filed_at": "2026-12-07 13:01:03",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:49"
+    }
+   ]
+  },
+  "1526431782071959693": {
+   "username": "asfd12awd3",
+   "display_name": "just",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1526431782071959693/0d7f9bd994629cc25c0824822ca9371d.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 13:02:07",
+   "last_report": "2026-12-07 13:02:07",
+   "messages": [
+    {
+     "report_id": "1579483143302414479",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "send ur xmr addy",
+     "message_id": "1579483130169921630",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579483130169921630",
+     "filed_at": "2026-12-07 13:02:07",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:48"
+    }
+   ]
+  },
+  "1227265197006262294": {
+   "username": "baddieshub.com",
+   "display_name": "cursed",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1227265197006262294/b8873ac66097e530e579e064f64c466e.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 13:02:29",
+   "last_report": "2026-12-07 13:02:29",
+   "messages": [
+    {
+     "report_id": "1579483234377666643",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_illicit_goods",
+     "content": "xans",
+     "message_id": "1579483225556779143",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579483225556779143",
+     "filed_at": "2026-12-07 13:02:29",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:02:39"
+    }
+   ]
+  },
+  "1524297990951407695": {
+   "username": "allegations.com",
+   "display_name": "allegations.com",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1524297990951407695/3b36a54b87dc7bba84dab8420af981ef.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 13:02:45",
+   "last_report": "2026-12-07 13:03:21",
+   "messages": [
+    {
+     "report_id": "1579483303654723769",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_cybercrime",
+     "content": "booter bee",
+     "message_id": "1579483287670493298",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579483287670493298",
+     "filed_at": "2026-12-07 13:02:45",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579483454859514018",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_cybercrime",
+     "content": "booter pee",
+     "message_id": "1579483448374984755",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579483448374984755",
+     "filed_at": "2026-12-07 13:03:21",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 338,
- "updated_at": "2026-12-07 13:01:59"
+ "count": 341,
+ "updated_at": "2026-12-07 13:03:37"
 }

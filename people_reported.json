@@ -18437,10 +18437,10 @@
    "display_name": "rainfnr",
    "avatar_url": "https://cdn.discordapp.com/avatars/607148632881365012/abf1647204a4af56d449e9e9f612a301.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:42:53",
-   "last_report": "2026-12-07 02:42:53",
+   "last_report": "2026-12-07 03:20:10",
    "messages": [
     {
      "report_id": "1579327308991438961",
@@ -18453,6 +18453,18 @@
      "filed_at": "2026-12-07 02:42:53",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:43:01"
+    },
+    {
+     "report_id": "1579336692844990536",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579336686176047125",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579336686176047125",
+     "filed_at": "2026-12-07 03:20:10",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:20:40"
     }
    ]
   },
@@ -18919,8 +18931,8 @@
      "message_id": "1579336126437531732",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579336126437531732",
      "filed_at": "2026-12-07 03:18:03",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:18:30"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:20:42"
     },
     {
      "report_id": "1579336166560505970",
@@ -18931,8 +18943,8 @@
      "message_id": "1579336158146597036",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579336158146597036",
      "filed_at": "2026-12-07 03:18:05",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:18:29"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:20:42"
     },
     {
      "report_id": "1579336282516226048",
@@ -18943,12 +18955,12 @@
      "message_id": "1579336274676818104",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579336274676818104",
      "filed_at": "2026-12-07 03:18:33",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:20:42"
     }
    ]
   }
  },
  "count": 135,
- "updated_at": "2026-12-07 03:19:45"
+ "updated_at": "2026-12-07 03:21:21"
 }

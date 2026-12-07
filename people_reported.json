@@ -14585,10 +14585,10 @@
    "display_name": "Bosh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": "assets\\people\\b0sh\\pfp.png",
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "filed",
    "first_report": "2026-12-07 01:07:47",
-   "last_report": "2026-12-07 01:14:50",
+   "last_report": "2026-12-07 04:14:27",
    "messages": [
     {
      "report_id": "1579273177111208007",
@@ -14613,6 +14613,18 @@
      "filed_at": "2026-12-07 01:14:50",
      "status": "rejected",
      "responded_at": "2026-12-07 01:18:18"
+    },
+    {
+     "report_id": "1579350353684467783",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "next nigga to call me douglas banned",
+     "message_id": "1579350305168949269",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579350305168949269",
+     "filed_at": "2026-12-07 04:14:27",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -19697,10 +19709,10 @@
    "display_name": "day",
    "avatar_url": "https://cdn.discordapp.com/avatars/1531742339197046802/649bfe648d25e157113440ca47ebb825.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "filed",
    "first_report": "2026-12-07 03:32:40",
-   "last_report": "2026-12-07 04:08:16",
+   "last_report": "2026-12-07 04:14:28",
    "messages": [
     {
      "report_id": "1579339837029482640",
@@ -19725,6 +19737,18 @@
      "filed_at": "2026-12-07 04:08:16",
      "status": "rejected",
      "responded_at": "2026-12-07 04:11:16"
+    },
+    {
+     "report_id": "1579350358608580670",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "“master” this nigga is a man slut",
+     "message_id": "1579350345048531117",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579350345048531117",
+     "filed_at": "2026-12-07 04:14:28",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -20717,10 +20741,10 @@
    "display_name": "hi",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:11:41",
-   "last_report": "2026-12-07 04:13:15",
+   "last_report": "2026-12-07 04:15:15",
    "messages": [
     {
      "report_id": "1579349652711677962",
@@ -20781,6 +20805,18 @@
      "filed_at": "2026-12-07 04:13:15",
      "status": "acknowledged",
      "responded_at": "2026-12-07 04:13:25"
+    },
+    {
+     "report_id": "1579350553341853786",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "dont cuck me again love..",
+     "message_id": "1579350503769505794",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579350503769505794",
+     "filed_at": "2026-12-07 04:15:15",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -20807,8 +20843,32 @@
      "responded_at": "2026-12-07 04:13:29"
     }
    ]
+  },
+  "1198310642562646066": {
+   "username": "xtides",
+   "display_name": "tides",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1198310642562646066/0e2fe9ec44c37b85140529079cde34ff.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:13:58",
+   "last_report": "2026-12-07 04:13:58",
+   "messages": [
+    {
+     "report_id": "1579350231739273287",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_other_threats",
+     "content": "Dumb ass",
+     "message_id": "1579350227780112538",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579350227780112538",
+     "filed_at": "2026-12-07 04:13:58",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 168,
- "updated_at": "2026-12-07 04:13:47"
+ "count": 169,
+ "updated_at": "2026-12-07 04:15:23"
 }

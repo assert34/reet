@@ -16277,10 +16277,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 33,
+   "reports": 34,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 06:40:47",
+   "last_report": "2026-12-07 06:41:38",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -16663,8 +16663,8 @@
      "message_id": "1579386874827509822",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386874827509822",
      "filed_at": "2026-12-07 06:39:36",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:40:15"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:42:20"
     },
     {
      "report_id": "1579387177236828190",
@@ -16675,8 +16675,20 @@
      "message_id": "1579387173256560691",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579387173256560691",
      "filed_at": "2026-12-07 06:40:47",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:42:21"
+    },
+    {
+     "report_id": "1579387394275282974",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas",
+     "message_id": "1579387389678321697",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579387389678321697",
+     "filed_at": "2026-12-07 06:41:38",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:42:20"
     }
    ]
   },
@@ -23575,8 +23587,8 @@
      "message_id": "1579387207393747046",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579387207393747046",
      "filed_at": "2026-12-07 06:40:55",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:42:21"
     }
    ]
   },
@@ -25518,7 +25530,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1542667297519304817/1c9a81ed8c3fed8a7d78c37603a68c90.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 06:40:42",
    "last_report": "2026-12-07 06:40:42",
    "messages": [
@@ -25531,12 +25543,36 @@
      "message_id": "1579387104369180693",
      "jump_url": "https://discord.com/channels/1563563840619286610/1579377172630609981/1579387104369180693",
      "filed_at": "2026-12-07 06:40:42",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:42:20"
+    }
+   ]
+  },
+  "1401213591968813208": {
+   "username": "1586394",
+   "display_name": "a",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1401213591968813208/601484b37dee9b6ebf642e56eecc138b.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 06:41:46",
+   "last_report": "2026-12-07 06:41:46",
+   "messages": [
+    {
+     "report_id": "1579387425854070804",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "DUMBASS",
+     "message_id": "1579387421584269463",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579387421584269463",
+     "filed_at": "2026-12-07 06:41:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:42:18"
     }
    ]
   }
  },
- "count": 229,
- "updated_at": "2026-12-07 06:41:29"
+ "count": 230,
+ "updated_at": "2026-12-07 06:43:05"
 }

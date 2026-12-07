@@ -24677,10 +24677,10 @@
    "display_name": "Clara = goat",
    "avatar_url": "https://cdn.discordapp.com/avatars/1431626267299549265/a_c86425d0e056d1c07ca93950f6b2b40c.gif?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:33:25",
-   "last_report": "2026-12-07 04:33:25",
+   "last_report": "2026-12-07 12:23:36",
    "messages": [
     {
      "report_id": "1579355124889821246",
@@ -24693,6 +24693,18 @@
      "filed_at": "2026-12-07 04:33:25",
      "status": "rejected",
      "responded_at": "2026-12-07 04:36:17"
+    },
+    {
+     "report_id": "1579473448621834326",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Ufucking ugly racist slut",
+     "message_id": "1579473178424516659",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579473178424516659",
+     "filed_at": "2026-12-07 12:23:36",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:23:45"
     }
    ]
   },
@@ -31049,10 +31061,10 @@
    "display_name": "waeww",
    "avatar_url": "https://cdn.discordapp.com/avatars/1472939303163396307/2955c5b53ba73a4666fe68b2922e8f45.png?size=1024",
    "pfp": null,
-   "reports": 24,
+   "reports": 25,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:48:39",
-   "last_report": "2026-12-07 12:22:25",
+   "last_report": "2026-12-07 12:24:17",
    "messages": [
     {
      "report_id": "1579449558226964623",
@@ -31291,8 +31303,8 @@
      "message_id": "1579472708004216924",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472708004216924",
      "filed_at": "2026-12-07 12:20:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:21:43"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:23:49"
     },
     {
      "report_id": "1579472900686086195",
@@ -31303,8 +31315,8 @@
      "message_id": "1579472895153938595",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472895153938595",
      "filed_at": "2026-12-07 12:21:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:21:42"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:23:48"
     },
     {
      "report_id": "1579472950258700340",
@@ -31315,8 +31327,8 @@
      "message_id": "1579472943405211860",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472943405211860",
      "filed_at": "2026-12-07 12:21:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:21:42"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:23:47"
     },
     {
      "report_id": "1579473121218658375",
@@ -31327,8 +31339,8 @@
      "message_id": "1579473115371667558",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473115371667558",
      "filed_at": "2026-12-07 12:22:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:23:49"
     },
     {
      "report_id": "1579473154697601155",
@@ -31339,6 +31351,18 @@
      "message_id": "1579473150184259736",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473150184259736",
      "filed_at": "2026-12-07 12:22:25",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:23:49"
+    },
+    {
+     "report_id": "1579473621712109569",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "you dont even stand for what you say retardä",
+     "message_id": "1579473190214828155",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473190214828155",
+     "filed_at": "2026-12-07 12:24:17",
      "status": "filed",
      "responded_at": null
     }
@@ -31579,8 +31603,8 @@
      "message_id": "1579473176335749244",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579473176335749244",
      "filed_at": "2026-12-07 12:22:32",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:23:48"
     }
    ]
   },
@@ -32174,5 +32198,5 @@
   }
  },
  "count": 327,
- "updated_at": "2026-12-07 12:23:22"
+ "updated_at": "2026-12-07 12:24:58"
 }

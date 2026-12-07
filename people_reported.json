@@ -23177,10 +23177,10 @@
    "display_name": "Leaf Badge",
    "avatar_url": "https://cdn.discordapp.com/avatars/1514023746950922321/ec40324c812d675287cc620a24469a21.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:10:38",
-   "last_report": "2026-12-07 05:10:38",
+   "last_report": "2026-12-07 05:21:07",
    "messages": [
     {
      "report_id": "1579364492205359114",
@@ -23193,10 +23193,22 @@
      "filed_at": "2026-12-07 05:10:38",
      "status": "acknowledged",
      "responded_at": "2026-12-07 05:11:35"
+    },
+    {
+     "report_id": "1579367127696015412",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "ye ur a cuck",
+     "message_id": "1579367097161752596",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579367097161752596",
+     "filed_at": "2026-12-07 05:21:07",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
  "count": 196,
- "updated_at": "2026-12-07 05:19:32"
+ "updated_at": "2026-12-07 05:21:08"
 }

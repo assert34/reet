@@ -32585,10 +32585,10 @@
    "display_name": "Pheona",
    "avatar_url": "https://cdn.discordapp.com/avatars/1554247533600055299/50fa70058214d2347c27b9a1ee84ab6c.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:47:55",
-   "last_report": "2026-12-07 12:56:20",
+   "last_report": "2026-12-07 12:58:25",
    "messages": [
     {
      "report_id": "1579479569474392154",
@@ -32611,8 +32611,8 @@
      "message_id": "1579481399965261976",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579481399965261976",
      "filed_at": "2026-12-07 12:55:12",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:56:29"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:58:35"
     },
     {
      "report_id": "1579481690068222023",
@@ -32623,8 +32623,20 @@
      "message_id": "1579481682476540080",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579481682476540080",
      "filed_at": "2026-12-07 12:56:20",
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:58:34"
+    },
+    {
+     "report_id": "1579482215224447198",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga a monster",
+     "message_id": "1579482186543796254",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579482186543796254",
+     "filed_at": "2026-12-07 12:58:25",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 12:56:29"
+     "responded_at": "2026-12-07 12:58:34"
     }
    ]
   },
@@ -32671,8 +32683,8 @@
      "message_id": "1579481602650804245",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579481602650804245",
      "filed_at": "2026-12-07 12:56:00",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:56:31"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:58:34"
     },
     {
      "report_id": "1579481789809041518",
@@ -32683,12 +32695,12 @@
      "message_id": "1579481783513125017",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579481783513125017",
      "filed_at": "2026-12-07 12:56:44",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:58:34"
     }
    ]
   }
  },
  "count": 338,
- "updated_at": "2026-12-07 12:57:08"
+ "updated_at": "2026-12-07 12:58:45"
 }

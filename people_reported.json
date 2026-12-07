@@ -16012,7 +16012,7 @@
    "username": "xumia",
    "display_name": "xu",
    "avatar_url": "https://cdn.discordapp.com/avatars/846545880978685972/69b5f652845a6b3d67bad57e63d8b3cd.png?size=1024",
-   "pfp": null,
+   "pfp": "assets/people/xumia/pfp.png",
    "reports": 1,
    "status": "rejected",
    "first_report": "2026-12-07 01:28:20",
@@ -16036,7 +16036,7 @@
    "username": "icrysometimes33",
    "display_name": "candy bracelets",
    "avatar_url": "https://cdn.discordapp.com/avatars/1468426593058947082/8e0577691a6f17a6b8f6628b6a28d041.png?size=1024",
-   "pfp": null,
+   "pfp": "assets/people/icrysometimes33/pfp.png",
    "reports": 1,
    "status": "rejected",
    "first_report": "2026-12-07 01:28:37",
@@ -16055,8 +16055,68 @@
      "responded_at": "2026-12-07 01:33:34"
     }
    ]
+  },
+  "167591983374794752": {
+   "username": "historicalartifact9827",
+   "display_name": "vize",
+   "avatar_url": "https://cdn.discordapp.com/avatars/167591983374794752/b68556feb7e1fa7e4ea5e2dc80e22bb3.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 01:34:20",
+   "last_report": "2026-12-07 01:34:57",
+   "messages": [
+    {
+     "report_id": "1579310057064108175",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "kb die slut soll brennen",
+     "message_id": "1579310031025872987",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579304149177213118/1579310031025872987",
+     "filed_at": "2026-12-07 01:34:20",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579310214039998464",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": ",r retard zuzu",
+     "message_id": "1579310184327553178",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579310184327553178",
+     "filed_at": "2026-12-07 01:34:57",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1214548337156562967": {
+   "username": "dawns.wrld",
+   "display_name": "OG Duenzo/Horsky",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 01:34:56",
+   "last_report": "2026-12-07 01:34:56",
+   "messages": [
+    {
+     "report_id": "1579310209103302656",
+     "server": "Chatpacks #2026",
+     "channel": "txt",
+     "reason": "sub_other_threats",
+     "content": "nice uenzo isnt even a group you inbred",
+     "message_id": "1579310179357302886",
+     "jump_url": "https://discord.com/channels/1551200149248671824/1579254705597583451/1579310179357302886",
+     "filed_at": "2026-12-07 01:34:56",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 72,
- "updated_at": "2026-12-07 01:34:05"
+ "count": 74,
+ "updated_at": "2026-12-07 01:35:40"
 }

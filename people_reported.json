@@ -18389,10 +18389,10 @@
    "display_name": "huge",
    "avatar_url": "https://cdn.discordapp.com/avatars/419082723504947200/baa8187f57979991d38812e415d41191.png?size=1024",
    "pfp": "assets/people/kurayei/pfp.png",
-   "reports": 24,
+   "reports": 25,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:03:37",
-   "last_report": "2026-12-07 07:04:59",
+   "last_report": "2026-12-07 07:15:06",
    "messages": [
     {
      "report_id": "1579317425197944892",
@@ -18681,6 +18681,18 @@
      "filed_at": "2026-12-07 07:04:59",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:07:05"
+    },
+    {
+     "report_id": "1579395813795303476",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas get plat and dont know how to act",
+     "message_id": "1579395804836405269",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579395804836405269",
+     "filed_at": "2026-12-07 07:15:06",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -25661,10 +25673,10 @@
    "display_name": "filip",
    "avatar_url": "https://cdn.discordapp.com/avatars/1358005456047706232/15048428b5712d9197eee4a98b7a8f4b.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "filed",
    "first_report": "2026-12-07 06:30:11",
-   "last_report": "2026-12-07 06:32:25",
+   "last_report": "2026-12-07 07:14:10",
    "messages": [
     {
      "report_id": "1579384511895183450",
@@ -25689,6 +25701,18 @@
      "filed_at": "2026-12-07 06:32:25",
      "status": "rejected",
      "responded_at": "2026-12-07 06:35:36"
+    },
+    {
+     "report_id": "1579395580877209703",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga can it stop autocorrecting",
+     "message_id": "1579395576695365644",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579395576695365644",
+     "filed_at": "2026-12-07 07:14:10",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -26486,5 +26510,5 @@
   }
  },
  "count": 244,
- "updated_at": "2026-12-07 07:13:35"
+ "updated_at": "2026-12-07 07:15:12"
 }

@@ -6,8 +6,8 @@
    "reports": 156,
    "statuses": {
     "pending": 0,
-    "actioned": 0,
-    "closed": 124,
+    "actioned": 1,
+    "closed": 125,
     "received": 150
    },
    "channels": {
@@ -17,7 +17,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 109,
+      "closed": 110,
       "received": 128
      },
      "reasons": {
@@ -36,7 +36,7 @@
      "reports": 23,
      "statuses": {
       "pending": 0,
-      "actioned": 0,
+      "actioned": 1,
       "closed": 15,
       "received": 22
      },
@@ -55,7 +55,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 3,
-    "closed": 281,
+    "closed": 282,
     "received": 306
    },
    "channels": {
@@ -65,7 +65,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 3,
-      "closed": 281,
+      "closed": 282,
       "received": 306
      },
      "reasons": {
@@ -779,9 +779,9 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "assets/der_hood_entertainment/pfp.png",
-   "reports": 35,
+   "reports": 36,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 30,
     "received": 34
@@ -789,21 +789,21 @@
    "channels": {
     "1513347498708701206": {
      "name": "﹕chat",
-     "reports": 35,
+     "reports": 36,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 30,
       "received": 34
      },
      "reasons": {
       "threatening_behavior": 3,
-      "sub_other_threats": 25,
+      "sub_other_threats": 26,
       "sub_icaam": 3,
       "sub_self_harm_encouragement": 1,
       "sub_coppa": 3
      },
-     "last_report": "2026-12-07 05:10:38"
+     "last_report": "2026-12-07 05:15:51"
     }
    }
   },
@@ -836,18 +836,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579216040100102276",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.86,
-   "filed_at": "2026-12-06 21:20:44",
-   "status": "actioned",
-   "responded_at": "2026-12-06 21:27:42"
-  },
   {
    "id": "1579216054565998694",
    "server_id": "dm",
@@ -12785,8 +12773,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 05:10:23",
-   "status": "received",
-   "responded_at": "2026-12-07 05:11:37"
+   "status": "actioned",
+   "responded_at": "2026-12-07 05:15:43"
   },
   {
    "id": "1579364492205359114",
@@ -12821,8 +12809,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 05:12:38",
-   "status": "received",
-   "responded_at": "2026-12-07 05:13:40"
+   "status": "closed",
+   "responded_at": "2026-12-07 05:15:43"
   },
   {
    "id": "1579365002018689054",
@@ -12833,28 +12821,40 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 05:12:40",
-   "status": "received",
-   "responded_at": "2026-12-07 05:13:41"
+   "status": "closed",
+   "responded_at": "2026-12-07 05:15:44"
+  },
+  {
+   "id": "1579365801788440586",
+   "server_id": "1337095566550896663",
+   "server": "Der Hood Entertainment",
+   "channel_id": "1513347498708701206",
+   "channel": "﹕chat",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 05:15:51",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 164420,
- "violations_found": 7191,
- "reports_queued": 7191,
- "reports_filed": 4426,
+ "messages_analyzed": 164503,
+ "violations_found": 7192,
+ "reports_queued": 7192,
+ "reports_filed": 4427,
  "reports_failed": 41,
- "last_report_time": "2026-12-07 05:12:40",
- "outcome_actioned": 304,
- "outcome_closed": 1918,
+ "last_report_time": "2026-12-07 05:15:51",
+ "outcome_actioned": 305,
+ "outcome_closed": 1920,
  "outcome_received": 2592,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 05:14:41",
+ "saved_at": "2026-12-07 05:16:17",
  "summary": {
-  "filed": 4426,
-  "accepted": 304,
-  "denied": 1918,
+  "filed": 4427,
+  "accepted": 305,
+  "denied": 1920,
   "failed": 41,
-  "pending": 2163,
-  "accept_rate": 6.87,
-  "markdown": "## Reporter\n4,426 filed\n304 accepted · 1,918 denied · 41 failed\n-# 7% accepted"
+  "pending": 2161,
+  "accept_rate": 6.89,
+  "markdown": "## Reporter\n4,427 filed\n305 accepted · 1,920 denied · 41 failed\n-# 7% accepted"
  }
 }

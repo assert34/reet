@@ -15161,10 +15161,10 @@
    "display_name": "king snake",
    "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/a9c65f07c8bfcf94479732e4c4f08abe.png?size=1024",
    "pfp": "assets\\people\\vv02489\\pfp.png",
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:46:01",
-   "last_report": "2026-12-07 02:07:48",
+   "last_report": "2026-12-07 02:11:38",
    "messages": [
     {
      "report_id": "1579282798722813994",
@@ -15225,6 +15225,18 @@
      "filed_at": "2026-12-07 02:07:48",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:10:23"
+    },
+    {
+     "report_id": "1579289244034400316",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga ur dad puts his penis in ur mouth and ur uncle rubs on you",
+     "message_id": "1579289194843472024",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579289194843472024",
+     "filed_at": "2026-12-07 02:11:38",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:12:42"
     }
    ]
   },
@@ -15343,8 +15355,8 @@
      "message_id": "1579288595603398799",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579288595603398799",
      "filed_at": "2026-12-07 02:09:06",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:10:22"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:12:48"
     }
    ]
   },
@@ -15475,8 +15487,8 @@
      "message_id": "1579289073804386414",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579289073804386414",
      "filed_at": "2026-12-07 02:10:58",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:12:46"
     }
    ]
   },
@@ -15486,7 +15498,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/d8a2b9669903cef1f78906bdb5046d06.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:08:47",
    "last_report": "2026-12-07 02:08:47",
    "messages": [
@@ -15499,8 +15511,8 @@
      "message_id": "1579288519946535085",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579288519946535085",
      "filed_at": "2026-12-07 02:08:47",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:10:20"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:12:45"
     }
    ]
   },
@@ -15510,7 +15522,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1451102638409252897/a59b3132732b4fe0b4e7ed50ad98017f.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:09:00",
    "last_report": "2026-12-07 02:09:00",
    "messages": [
@@ -15523,8 +15535,8 @@
      "message_id": "1579288578679115867",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579288578679115867",
      "filed_at": "2026-12-07 02:09:00",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:10:19"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:12:44"
     }
    ]
   },
@@ -15547,8 +15559,8 @@
      "message_id": "1579288635511935048",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579288635511935048",
      "filed_at": "2026-12-07 02:09:14",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:10:21"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:12:47"
     },
     {
      "report_id": "1579288915268075600",
@@ -15559,12 +15571,12 @@
      "message_id": "1579288910025195682",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579288910025195682",
      "filed_at": "2026-12-07 02:10:19",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:12:49"
     }
    ]
   }
  },
  "count": 62,
- "updated_at": "2026-12-07 02:11:34"
+ "updated_at": "2026-12-07 02:13:26"
 }

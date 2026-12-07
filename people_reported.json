@@ -17417,10 +17417,10 @@
    "display_name": "Nikki [best chat mod]",
    "avatar_url": "https://cdn.discordapp.com/avatars/892068364774703155/bca974940e37029b863d8462a001ff8b.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "filed",
    "first_report": "2026-12-07 02:11:37",
-   "last_report": "2026-12-07 02:11:37",
+   "last_report": "2026-12-07 02:12:28",
    "messages": [
     {
      "report_id": "1579319438900068442",
@@ -17431,6 +17431,18 @@
      "message_id": "1579319427504017420",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579319427504017420",
      "filed_at": "2026-12-07 02:11:37",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579319653422080091",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "bitchass gone",
+     "message_id": "1579319641329762369",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579319641329762369",
+     "filed_at": "2026-12-07 02:12:28",
      "status": "filed",
      "responded_at": null
     }
@@ -17471,8 +17483,32 @@
      "responded_at": null
     }
    ]
+  },
+  "1578593733291671572": {
+   "username": "hyperyti",
+   "display_name": "casu",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578593733291671572/1b51f67525c655ac551ab770b6256849.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:13:55",
+   "last_report": "2026-12-07 02:13:55",
+   "messages": [
+    {
+     "report_id": "1579320017101525133",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "sub_other_threats",
+     "content": "inbred creature",
+     "message_id": "1579320005839949925",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579268931657539749/1579320005839949925",
+     "filed_at": "2026-12-07 02:13:55",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 100,
- "updated_at": "2026-12-07 02:12:28"
+ "count": 101,
+ "updated_at": "2026-12-07 02:14:04"
 }

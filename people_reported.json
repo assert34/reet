@@ -16303,8 +16303,8 @@
      "message_id": "1579364965905727499",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579364965905727499",
      "filed_at": "2026-12-07 05:12:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:13:40"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:15:43"
     }
    ]
   },
@@ -18031,8 +18031,8 @@
      "message_id": "1579364977209245707",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579364977209245707",
      "filed_at": "2026-12-07 05:12:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:13:41"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:15:44"
     }
    ]
   },
@@ -21486,7 +21486,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1558580575801966804/a4190bbc6338715c4531e65972a97b27.png?size=1024",
    "pfp": null,
    "reports": 23,
-   "status": "acknowledged",
+   "status": "suspended",
    "first_report": "2026-12-07 04:07:14",
    "last_report": "2026-12-07 05:10:23",
    "messages": [
@@ -21763,8 +21763,8 @@
      "message_id": "1579364425972850760",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313358972948542/1579364425972850760",
      "filed_at": "2026-12-07 05:10:23",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:11:37"
+     "status": "suspended",
+     "responded_at": "2026-12-07 05:15:43"
     }
    ]
   },
@@ -23081,10 +23081,10 @@
    "display_name": "k",
    "avatar_url": "https://cdn.discordapp.com/avatars/1146313638567760002/d95bfd5f8ca4e0be8c0ad5493e18053c.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 05:04:42",
-   "last_report": "2026-12-07 05:04:42",
+   "last_report": "2026-12-07 05:15:51",
    "messages": [
     {
      "report_id": "1579362997564870767",
@@ -23097,6 +23097,18 @@
      "filed_at": "2026-12-07 05:04:42",
      "status": "rejected",
      "responded_at": "2026-12-07 05:07:24"
+    },
+    {
+     "report_id": "1579365801788440586",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "bro this cuck nity",
+     "message_id": "1579365795983532205",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579365795983532205",
+     "filed_at": "2026-12-07 05:15:51",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23186,5 +23198,5 @@
   }
  },
  "count": 196,
- "updated_at": "2026-12-07 05:14:44"
+ "updated_at": "2026-12-07 05:16:19"
 }

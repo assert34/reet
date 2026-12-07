@@ -15451,8 +15451,8 @@
      "message_id": "1579321094459101296",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579321094459101296",
      "filed_at": "2026-12-07 02:18:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:18:38"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:20:52"
     },
     {
      "report_id": "1579321322759262288",
@@ -15463,8 +15463,8 @@
      "message_id": "1579321311543697452",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579321311543697452",
      "filed_at": "2026-12-07 02:19:06",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:20:52"
     }
    ]
   },
@@ -15858,7 +15858,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1565203658227060832/9f6cb0571390df84222955f726de39ec.png?size=1024",
    "pfp": "assets/people/almostxdead/pfp.png",
    "reports": 2,
-   "status": "acknowledged",
+   "status": "filed",
    "first_report": "2026-12-07 02:15:15",
    "last_report": "2026-12-07 02:18:33",
    "messages": [
@@ -15883,8 +15883,8 @@
      "message_id": "1579321176084193431",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579321176084193431",
      "filed_at": "2026-12-07 02:18:33",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:18:38"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:20:52"
     }
    ]
   },
@@ -17610,7 +17610,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1577841458654875759/8ece26eec79135c7d188a097318102e4.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:17:37",
    "last_report": "2026-12-07 02:17:37",
    "messages": [
@@ -17623,8 +17623,8 @@
      "message_id": "1579320937457909864",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579320937457909864",
      "filed_at": "2026-12-07 02:17:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:18:40"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:20:52"
     }
    ]
   },
@@ -17634,7 +17634,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1510732845696417864/a_7825562f2fb97394b970620724837ae4.gif?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:18:47",
    "last_report": "2026-12-07 02:18:47",
    "messages": [
@@ -17647,8 +17647,8 @@
      "message_id": "1579321224461557894",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579321224461557894",
      "filed_at": "2026-12-07 02:18:47",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:20:52"
     }
    ]
   },
@@ -17658,7 +17658,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:19:12",
    "last_report": "2026-12-07 02:19:12",
    "messages": [
@@ -17671,12 +17671,36 @@
      "message_id": "1579321340454772798",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579321340454772798",
      "filed_at": "2026-12-07 02:19:12",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:20:50"
+    }
+   ]
+  },
+  "1356983661412749363": {
+   "username": "enjoylifebye",
+   "display_name": "enjoylifebye",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1356983661412749363/4205d1d452ed1ccacc0a48a6a994e720.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:21:50",
+   "last_report": "2026-12-07 02:21:50",
+   "messages": [
+    {
+     "report_id": "1579322011807907950",
+     "server": "oh",
+     "channel": "┃gen",
+     "reason": "threatening_behavior",
+     "content": "i beat u 3 times or 2",
+     "message_id": "1579321958775128218",
+     "jump_url": "https://discord.com/channels/1527925090661175316/1541229547280666665/1579321958775128218",
+     "filed_at": "2026-12-07 02:21:50",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 105,
- "updated_at": "2026-12-07 02:20:28"
+ "count": 106,
+ "updated_at": "2026-12-07 02:22:04"
 }

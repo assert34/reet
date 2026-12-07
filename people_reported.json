@@ -34709,10 +34709,10 @@
    "display_name": "I'm not sure",
    "avatar_url": "https://cdn.discordapp.com/avatars/1436414953207763064/b8bbcca8d5511ba08964de29f9538ec8.png?size=1024",
    "pfp": null,
-   "reports": 4,
-   "status": "filed",
+   "reports": 5,
+   "status": "acknowledged",
    "first_report": "2026-12-07 14:01:16",
-   "last_report": "2026-12-07 14:08:26",
+   "last_report": "2026-12-07 14:09:50",
    "messages": [
     {
      "report_id": "1579498026270068799",
@@ -34747,8 +34747,8 @@
      "message_id": "1579499615592517804",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579499615592517804",
      "filed_at": "2026-12-07 14:07:38",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:09:41"
     },
     {
      "report_id": "1579499833742467215",
@@ -34759,6 +34759,18 @@
      "message_id": "1579499821180657725",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579499821180657725",
      "filed_at": "2026-12-07 14:08:26",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:09:41"
+    },
+    {
+     "report_id": "1579500184931668160",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "my gosh such a cuck",
+     "message_id": "1579500173699326169",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579500173699326169",
+     "filed_at": "2026-12-07 14:09:50",
      "status": "filed",
      "responded_at": null
     }
@@ -34766,5 +34778,5 @@
   }
  },
  "count": 366,
- "updated_at": "2026-12-07 14:09:39"
+ "updated_at": "2026-12-07 14:11:16"
 }

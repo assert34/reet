@@ -15737,10 +15737,10 @@
    "display_name": "gray",
    "avatar_url": "https://cdn.discordapp.com/avatars/1334324556852363407/b7ef81dbbae69f60cde75f43e707757d.png?size=1024",
    "pfp": "assets/people/royceful/pfp.png",
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:09:14",
-   "last_report": "2026-12-07 02:10:19",
+   "last_report": "2026-12-07 02:22:42",
    "messages": [
     {
      "report_id": "1579288641245683733",
@@ -15765,6 +15765,18 @@
      "filed_at": "2026-12-07 02:10:19",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:12:49"
+    },
+    {
+     "report_id": "1579322230553190451",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1579322158394376336",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579322158394376336",
+     "filed_at": "2026-12-07 02:22:42",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:03"
     }
    ]
   },
@@ -17429,10 +17441,10 @@
    "display_name": "s",
    "avatar_url": "https://cdn.discordapp.com/avatars/864715115337220116/c8615e7250b755a0675ed8ca84e018c8.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 3,
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:11:28",
-   "last_report": "2026-12-07 02:11:28",
+   "last_report": "2026-12-07 02:22:47",
    "messages": [
     {
      "report_id": "1579319400811466922",
@@ -17445,6 +17457,30 @@
      "filed_at": "2026-12-07 02:11:28",
      "status": "rejected",
      "responded_at": "2026-12-07 02:14:06"
+    },
+    {
+     "report_id": "1579322210529706026",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "who the buck is talking to ur stupid ass",
+     "message_id": "1579322089226371272",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579322089226371272",
+     "filed_at": "2026-12-07 02:22:38",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:07"
+    },
+    {
+     "report_id": "1579322250178461728",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_icaam",
+     "content": "we all ageplay anyway",
+     "message_id": "1579322243148808235",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579322243148808235",
+     "filed_at": "2026-12-07 02:22:47",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:05"
     }
    ]
   },
@@ -17682,7 +17718,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1356983661412749363/4205d1d452ed1ccacc0a48a6a994e720.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:21:50",
    "last_report": "2026-12-07 02:21:50",
    "messages": [
@@ -17695,12 +17731,96 @@
      "message_id": "1579321958775128218",
      "jump_url": "https://discord.com/channels/1527925090661175316/1541229547280666665/1579321958775128218",
      "filed_at": "2026-12-07 02:21:50",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:03"
+    }
+   ]
+  },
+  "1069168325659209758": {
+   "username": "nervykind",
+   "display_name": "🍡",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1069168325659209758/d9c62051da046399d979401ad39f2ef8.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:22:40",
+   "last_report": "2026-12-07 02:23:10",
+   "messages": [
+    {
+     "report_id": "1579322218666532888",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_icaam",
+     "content": "i dint ageplay",
+     "message_id": "1579322091931574333",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579322091931574333",
+     "filed_at": "2026-12-07 02:22:40",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:06"
+    },
+    {
+     "report_id": "1579322347947687938",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_icaam",
+     "content": "ong we all ageplay",
+     "message_id": "1579322342088249465",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579322342088249465",
+     "filed_at": "2026-12-07 02:23:10",
      "status": "filed",
      "responded_at": null
     }
    ]
+  },
+  "1125819638371057684": {
+   "username": "cdlw",
+   "display_name": "cdlw",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1125819638371057684/a63ee81dbb3d2553444c2e11482a631b.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:22:45",
+   "last_report": "2026-12-07 02:22:45",
+   "messages": [
+    {
+     "report_id": "1579322240892281016",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "I will rape you",
+     "message_id": "1579322179575619615",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579322179575619615",
+     "filed_at": "2026-12-07 02:22:45",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:05"
+    }
+   ]
+  },
+  "1576343396186853609": {
+   "username": "supercars62",
+   "display_name": "cutecatboy833",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1576343396186853609/40cc619983216a9fa2bf9192a1bbadd7.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:22:55",
+   "last_report": "2026-12-07 02:22:55",
+   "messages": [
+    {
+     "report_id": "1579322283535634554",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "And i will rape your whole family tree",
+     "message_id": "1579322272013877311",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579322272013877311",
+     "filed_at": "2026-12-07 02:22:55",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:23:05"
+    }
+   ]
   }
  },
- "count": 106,
- "updated_at": "2026-12-07 02:22:04"
+ "count": 109,
+ "updated_at": "2026-12-07 02:23:40"
 }

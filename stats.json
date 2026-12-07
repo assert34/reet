@@ -321,10 +321,10 @@
    "icon": "assets/study_group/pfp.png",
    "reports": 199,
    "statuses": {
-    "pending": 3,
+    "pending": 0,
     "actioned": 0,
-    "closed": 165,
-    "received": 191
+    "closed": 167,
+    "received": 194
    },
    "channels": {
     "1579252250084376707": {
@@ -456,10 +456,10 @@
      "name": "・msg",
      "reports": 42,
      "statuses": {
-      "pending": 3,
+      "pending": 0,
       "actioned": 0,
-      "closed": 31,
-      "received": 38
+      "closed": 33,
+      "received": 41
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 22,
@@ -937,9 +937,9 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "assets/der_hood_entertainment/pfp.png",
-   "reports": 79,
+   "reports": 80,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 1,
     "closed": 66,
     "received": 78
@@ -947,16 +947,16 @@
    "channels": {
     "1513347498708701206": {
      "name": "﹕chat",
-     "reports": 79,
+     "reports": 80,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 1,
       "closed": 66,
       "received": 78
      },
      "reasons": {
       "threatening_behavior": 5,
-      "sub_other_threats": 51,
+      "sub_other_threats": 52,
       "sub_icaam": 5,
       "sub_self_harm_encouragement": 1,
       "sub_coppa": 11,
@@ -964,7 +964,7 @@
       "sub_csam": 1,
       "sub_racist_or_discriminatory_language_or_imagery": 2
      },
-     "last_report": "2026-12-07 11:51:33"
+     "last_report": "2026-12-07 11:57:17"
     }
    }
   },
@@ -1013,18 +1013,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579320017101525133",
-   "server_id": "1563563840619286610",
-   "server": "/strongest",
-   "channel_id": "1579268931657539749",
-   "channel": "・txt",
-   "reason": "sub_other_threats",
-   "confidence": 0.63,
-   "filed_at": "2026-12-07 02:13:55",
-   "status": "pending",
-   "responded_at": null
-  },
   {
    "id": "1579320207867125772",
    "server_id": "1391707789830918154",
@@ -12986,8 +12974,8 @@
    "reason": "sub_self_harm_encouragement",
    "confidence": 0.89,
    "filed_at": "2026-12-07 11:55:13",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 11:57:13"
   },
   {
    "id": "1579466431622545511",
@@ -12998,8 +12986,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 11:55:43",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 11:57:13"
   },
   {
    "id": "1579466466489663489",
@@ -13010,28 +12998,40 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 11:55:51",
+   "status": "received",
+   "responded_at": "2026-12-07 11:57:12"
+  },
+  {
+   "id": "1579466826381791272",
+   "server_id": "1337095566550896663",
+   "server": "Der Hood Entertainment",
+   "channel_id": "1513347498708701206",
+   "channel": "﹕chat",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 11:57:17",
    "status": "pending",
    "responded_at": null
   }
  ],
- "messages_analyzed": 193515,
- "violations_found": 7800,
- "reports_queued": 7800,
- "reports_filed": 5157,
+ "messages_analyzed": 193643,
+ "violations_found": 7801,
+ "reports_queued": 7801,
+ "reports_filed": 5159,
  "reports_failed": 62,
- "last_report_time": "2026-12-07 11:55:51",
+ "last_report_time": "2026-12-07 11:57:17",
  "outcome_actioned": 313,
- "outcome_closed": 2457,
- "outcome_received": 3268,
+ "outcome_closed": 2459,
+ "outcome_received": 3274,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 11:56:03",
+ "saved_at": "2026-12-07 11:57:39",
  "summary": {
-  "filed": 5157,
+  "filed": 5159,
   "accepted": 313,
-  "denied": 2457,
+  "denied": 2459,
   "failed": 62,
   "pending": 2325,
   "accept_rate": 6.07,
-  "markdown": "## Reporter\n5,157 filed\n313 accepted · 2,457 denied · 62 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,159 filed\n313 accepted · 2,459 denied · 62 failed\n-# 6% accepted"
  }
 }

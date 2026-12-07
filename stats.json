@@ -371,9 +371,9 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "assets/study_group/pfp.png",
-   "reports": 262,
+   "reports": 263,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 224,
     "received": 257
@@ -506,22 +506,22 @@
     },
     "1579452511914565687": {
      "name": "・msg",
-     "reports": 105,
+     "reports": 106,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 90,
       "received": 104
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 59,
-      "sub_other_threats": 41,
+      "sub_other_threats": 42,
       "threatening_behavior": 2,
       "sub_self_harm_encouragement": 1,
       "sub_icaam": 1,
       "sub_csam": 1
      },
-     "last_report": "2026-12-07 14:34:28"
+     "last_report": "2026-12-07 14:40:05"
     }
    }
   },
@@ -1067,18 +1067,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579355019604394046",
-   "server_id": "1563281124468330638",
-   "server": "..",
-   "channel_id": "1577791053933846711",
-   "channel": "txt",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-07 04:33:00",
-   "status": "pending",
-   "responded_at": null
-  },
   {
    "id": "1579355113066070030",
    "server_id": "1563281124468330638",
@@ -13066,26 +13054,38 @@
    "filed_at": "2026-12-07 14:37:19",
    "status": "received",
    "responded_at": "2026-12-07 14:38:25"
+  },
+  {
+   "id": "1579507799023427734",
+   "server_id": "1566579500710371340",
+   "server": "study group",
+   "channel_id": "1579452511914565687",
+   "channel": "・msg",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 14:40:05",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 208399,
- "violations_found": 8100,
- "reports_queued": 8100,
- "reports_filed": 5512,
- "reports_failed": 76,
- "last_report_time": "2026-12-07 14:37:19",
+ "messages_analyzed": 208479,
+ "violations_found": 8101,
+ "reports_queued": 8101,
+ "reports_filed": 5514,
+ "reports_failed": 77,
+ "last_report_time": "2026-12-07 14:40:05",
  "outcome_actioned": 314,
  "outcome_closed": 2702,
  "outcome_received": 3581,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 14:38:37",
+ "saved_at": "2026-12-07 14:40:14",
  "summary": {
-  "filed": 5512,
+  "filed": 5514,
   "accepted": 314,
   "denied": 2702,
-  "failed": 76,
-  "pending": 2420,
-  "accept_rate": 5.7,
-  "markdown": "## Reporter\n5,512 filed\n314 accepted · 2,702 denied · 76 failed\n-# 6% accepted"
+  "failed": 77,
+  "pending": 2421,
+  "accept_rate": 5.69,
+  "markdown": "## Reporter\n5,514 filed\n314 accepted · 2,702 denied · 77 failed\n-# 6% accepted"
  }
 }

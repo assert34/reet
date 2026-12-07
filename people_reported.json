@@ -21425,10 +21425,10 @@
    "display_name": "akii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1315159331087585301/cd078b146e1117bf1681520d11c69aee.png?size=1024",
    "pfp": null,
-   "reports": 12,
+   "reports": 14,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:05:23",
-   "last_report": "2026-12-07 04:41:25",
+   "last_report": "2026-12-07 05:52:53",
    "messages": [
     {
      "report_id": "1579348070393446410",
@@ -21573,6 +21573,30 @@
      "filed_at": "2026-12-07 04:41:25",
      "status": "rejected",
      "responded_at": "2026-12-07 04:44:37"
+    },
+    {
+     "report_id": "1579374911430987827",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "why would i have to use aimview on something blatant dipshit",
+     "message_id": "1579374904770568283",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579374904770568283",
+     "filed_at": "2026-12-07 05:52:02",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:52:29"
+    },
+    {
+     "report_id": "1579375124975583314",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "poor nigga",
+     "message_id": "1579375118340333642",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579375118340333642",
+     "filed_at": "2026-12-07 05:52:53",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23393,10 +23417,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 14,
+   "reports": 15,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 05:48:08",
+   "last_report": "2026-12-07 05:52:41",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23565,6 +23589,18 @@
      "filed_at": "2026-12-07 05:48:08",
      "status": "rejected",
      "responded_at": "2026-12-07 05:50:27"
+    },
+    {
+     "report_id": "1579375073490370664",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "I still have some since malone and me jugged that retard",
+     "message_id": "1579375066511056958",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579375066511056958",
+     "filed_at": "2026-12-07 05:52:41",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23791,8 +23827,8 @@
      "message_id": "1579374228887568456",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579374228887568456",
      "filed_at": "2026-12-07 05:49:27",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:50:27"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:52:28"
     }
    ]
   },
@@ -23899,8 +23935,8 @@
      "message_id": "1579374703636906095",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579374703636906095",
      "filed_at": "2026-12-07 05:51:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:52:30"
     },
     {
      "report_id": "1579374806644563998",
@@ -23911,8 +23947,8 @@
      "message_id": "1579374799002673195",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579374799002673195",
      "filed_at": "2026-12-07 05:51:37",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:52:30"
     }
    ]
   },
@@ -23939,8 +23975,44 @@
      "responded_at": "2026-12-07 05:46:22"
     }
    ]
+  },
+  "679047829187985581": {
+   "username": "confided",
+   "display_name": "c",
+   "avatar_url": "https://cdn.discordapp.com/avatars/679047829187985581/0de94ab4491c6cbb29ef691e709eafeb.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:52:21",
+   "last_report": "2026-12-07 05:52:43",
+   "messages": [
+    {
+     "report_id": "1579374992095977522",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "add the generated report nexttime dipshit and maybe mods will do something",
+     "message_id": "1579374984739168357",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579374984739168357",
+     "filed_at": "2026-12-07 05:52:21",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:52:29"
+    },
+    {
+     "report_id": "1579375079769513986",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "same nigga crying bc he didnt click 2 buttons to generate a report",
+     "message_id": "1579375070277537823",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579375070277537823",
+     "filed_at": "2026-12-07 05:52:43",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 210,
- "updated_at": "2026-12-07 05:51:38"
+ "count": 211,
+ "updated_at": "2026-12-07 05:53:14"
 }

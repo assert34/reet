@@ -15161,10 +15161,10 @@
    "display_name": "king snake",
    "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/a9c65f07c8bfcf94479732e4c4f08abe.png?size=1024",
    "pfp": "assets\\people\\vv02489\\pfp.png",
-   "reports": 6,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:46:01",
-   "last_report": "2026-12-07 02:11:38",
+   "last_report": "2026-12-07 02:13:47",
    "messages": [
     {
      "report_id": "1579282798722813994",
@@ -15235,8 +15235,20 @@
      "message_id": "1579289194843472024",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579289194843472024",
      "filed_at": "2026-12-07 02:11:38",
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:15:07"
+    },
+    {
+     "report_id": "1579289788077572258",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "id beat on yo mom and fuck ur sister or sum on sum calm shit",
+     "message_id": "1579289740912365669",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579289740912365669",
+     "filed_at": "2026-12-07 02:13:47",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 02:12:42"
+     "responded_at": "2026-12-07 02:15:08"
     }
    ]
   },
@@ -15575,8 +15587,80 @@
      "responded_at": "2026-12-07 02:12:49"
     }
    ]
+  },
+  "851478427679588393": {
+   "username": "bj9q",
+   "display_name": "bj9q",
+   "avatar_url": "https://cdn.discordapp.com/avatars/851478427679588393/a1b2f9dcd6127ff336990ee379c38f43.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:13:31",
+   "last_report": "2026-12-07 02:13:31",
+   "messages": [
+    {
+     "report_id": "1579289718359597147",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "u broke like joc nigga go fuck wit dat dog like vic",
+     "message_id": "1579289712206545079",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579289712206545079",
+     "filed_at": "2026-12-07 02:13:31",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:15:06"
+    }
+   ]
+  },
+  "1503073440993640670": {
+   "username": "ppermanent",
+   "display_name": "mariam",
+   "avatar_url": "https://cdn.discordapp.com/guilds/1565841598405939303/users/1503073440993640670/avatars/fb497c60f87ebad3b50687ca15de8752.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:14:43",
+   "last_report": "2026-12-07 02:14:43",
+   "messages": [
+    {
+     "report_id": "1579290022199173180",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_threats",
+     "content": "This loser lost ahha",
+     "message_id": "1579289804833689781",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579289804833689781",
+     "filed_at": "2026-12-07 02:14:43",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:15:06"
+    }
+   ]
+  },
+  "1565203658227060832": {
+   "username": "almostxdead",
+   "display_name": "alycia",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1565203658227060832/9f6cb0571390df84222955f726de39ec.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:15:15",
+   "last_report": "2026-12-07 02:15:15",
+   "messages": [
+    {
+     "report_id": "1579290156198797384",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Where’s my bf nigga",
+     "message_id": "1579289959708229765",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579289959708229765",
+     "filed_at": "2026-12-07 02:15:15",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 62,
- "updated_at": "2026-12-07 02:13:26"
+ "count": 65,
+ "updated_at": "2026-12-07 02:15:17"
 }

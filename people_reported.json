@@ -23285,10 +23285,10 @@
    "display_name": "stacy",
    "avatar_url": "https://cdn.discordapp.com/avatars/1555203456946671626/e566491a09d6fd28193c800b3cccf183.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:06",
-   "last_report": "2026-12-07 05:33:06",
+   "last_report": "2026-12-07 05:34:48",
    "messages": [
     {
      "report_id": "1579370143056928870",
@@ -23301,6 +23301,18 @@
      "filed_at": "2026-12-07 05:33:06",
      "status": "acknowledged",
      "responded_at": "2026-12-07 05:33:56"
+    },
+    {
+     "report_id": "1579370565221875873",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "“i have anxiety” theres a whole bottle of as needed xans for u",
+     "message_id": "1579370534993531045",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370534993531045",
+     "filed_at": "2026-12-07 05:34:48",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23309,10 +23321,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 05:33:24",
+   "last_report": "2026-12-07 05:34:12",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23325,10 +23337,70 @@
      "filed_at": "2026-12-07 05:33:24",
      "status": "acknowledged",
      "responded_at": "2026-12-07 05:33:56"
+    },
+    {
+     "report_id": "1579370421881536533",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Ancient mesophotamian skinwalker looking ahh nigga",
+     "message_id": "1579370416600780881",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370416600780881",
+     "filed_at": "2026-12-07 05:34:12",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1555006606767431715": {
+   "username": "zombie.b",
+   "display_name": "b",
+   "avatar_url": "https://cdn.discordapp.com/guilds/1337095566550896663/users/1555006606767431715/avatars/213d0255cf9ca4272bfeb4623f13d246.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 05:34:04",
+   "last_report": "2026-12-07 05:34:04",
+   "messages": [
+    {
+     "report_id": "1579370388587024487",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_coppa",
+     "content": "7 year old kid in vc",
+     "message_id": "1579370358543355925",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579370358543355925",
+     "filed_at": "2026-12-07 05:34:04",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1545086111414493347": {
+   "username": "deleted_user_oxvd1ovx9",
+   "display_name": "Foot massage",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1545086111414493347/928bf20b79f3cd45868f64d22f2f1e4d.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 05:34:44",
+   "last_report": "2026-12-07 05:34:44",
+   "messages": [
+    {
+     "report_id": "1579370558666313760",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas",
+     "message_id": "1579370530056970284",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370530056970284",
+     "filed_at": "2026-12-07 05:34:44",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 199,
- "updated_at": "2026-12-07 05:33:58"
+ "count": 201,
+ "updated_at": "2026-12-07 05:35:34"
 }

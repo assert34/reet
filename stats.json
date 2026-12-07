@@ -50,20 +50,20 @@
    "icon": "assets/hood_customs/pfp.png",
    "reports": 258,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 3,
-    "closed": 237,
-    "received": 252
+    "closed": 238,
+    "received": 253
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
      "reports": 258,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 3,
-      "closed": 237,
-      "received": 252
+      "closed": 238,
+      "received": 253
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 160,
@@ -168,7 +168,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 3,
+    "closed": 4,
     "received": 4
    },
    "channels": {
@@ -178,7 +178,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 3,
+      "closed": 4,
       "received": 4
      },
      "reasons": {
@@ -12793,8 +12793,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 03:37:09",
-   "status": "received",
-   "responded_at": "2026-12-07 03:38:13"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:40:14"
   },
   {
    "id": "1579341243958173826",
@@ -12805,28 +12805,28 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-07 03:38:16",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:40:15"
   }
  ],
- "messages_analyzed": 154012,
- "violations_found": 6929,
- "reports_queued": 6929,
+ "messages_analyzed": 154123,
+ "violations_found": 6932,
+ "reports_queued": 6932,
  "reports_filed": 4167,
- "reports_failed": 30,
+ "reports_failed": 32,
  "last_report_time": "2026-12-07 03:38:16",
  "outcome_actioned": 303,
- "outcome_closed": 1711,
- "outcome_received": 2344,
+ "outcome_closed": 1713,
+ "outcome_received": 2345,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 03:40:08",
+ "saved_at": "2026-12-07 03:41:44",
  "summary": {
   "filed": 4167,
   "accepted": 303,
-  "denied": 1711,
-  "failed": 30,
-  "pending": 2123,
+  "denied": 1713,
+  "failed": 32,
+  "pending": 2119,
   "accept_rate": 7.27,
-  "markdown": "## Reporter\n4,167 filed\n303 accepted · 1,711 denied · 30 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,167 filed\n303 accepted · 1,713 denied · 32 failed\n-# 7% accepted"
  }
 }

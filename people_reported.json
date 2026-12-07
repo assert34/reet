@@ -26549,10 +26549,10 @@
    "display_name": "filip",
    "avatar_url": "https://cdn.discordapp.com/avatars/1358005456047706232/15048428b5712d9197eee4a98b7a8f4b.png?size=1024",
    "pfp": null,
-   "reports": 12,
+   "reports": 13,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:30:11",
-   "last_report": "2026-12-07 08:20:56",
+   "last_report": "2026-12-07 08:23:20",
    "messages": [
     {
      "report_id": "1579384511895183450",
@@ -26695,8 +26695,20 @@
      "message_id": "1579412375851896934",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579412375851896934",
      "filed_at": "2026-12-07 08:20:56",
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:24:12"
+    },
+    {
+     "report_id": "1579412986404143155",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "is this nigga wearing fake uggs",
+     "message_id": "1579412958193123392",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579412958193123392",
+     "filed_at": "2026-12-07 08:23:20",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 08:22:09"
+     "responded_at": "2026-12-07 08:24:11"
     }
    ]
   },
@@ -28483,8 +28495,8 @@
      "message_id": "1579412706811846790",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579412706811846790",
      "filed_at": "2026-12-07 08:22:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:24:11"
     }
    ]
   },
@@ -28746,7 +28758,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1411256228960665623/fdbbb68089650db60fe669df4cb10665.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "suspended",
    "first_report": "2026-12-07 08:19:54",
    "last_report": "2026-12-07 08:19:54",
    "messages": [
@@ -28759,12 +28771,36 @@
      "message_id": "1579412114651619341",
      "jump_url": "https://discord.com/channels/1563563840619286610/1579401702765756496/1579412114651619341",
      "filed_at": "2026-12-07 08:19:54",
+     "status": "suspended",
+     "responded_at": "2026-12-07 08:24:11"
+    }
+   ]
+  },
+  "1292636077898862665": {
+   "username": "lain_______",
+   "display_name": "LAINUHSHAHAH",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1292636077898862665/99467160406c81bb78274d1a53cf30be.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 08:24:04",
+   "last_report": "2026-12-07 08:24:04",
+   "messages": [
+    {
+     "report_id": "1579413166801031259",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_csam",
+     "content": "https://klipy.com/gifs/764-com",
+     "message_id": "1579413104868073472",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579413104868073472",
+     "filed_at": "2026-12-07 08:24:04",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 08:20:07"
+     "responded_at": "2026-12-07 08:24:11"
     }
    ]
   }
  },
- "count": 268,
- "updated_at": "2026-12-07 08:22:36"
+ "count": 269,
+ "updated_at": "2026-12-07 08:24:12"
 }

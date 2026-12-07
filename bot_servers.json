@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:20:31",
+ "updated_at": "2026-12-07 02:22:06",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -816,11 +816,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579281884540702874": {
-     "name": "hzhd's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1552305507686027304": {
      "name": "﹕gamepasses",
      "type": "text",
@@ -949,6 +944,11 @@
     "1342821860781330472": {
      "name": "📊 // GAME STATS",
      "type": "category",
+     "reports": 0
+    },
+    "1579322018007093328": {
+     "name": "nervykind's channel",
+     "type": "voice",
      "reports": 0
     }
    }
@@ -1419,11 +1419,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579316657866809364": {
-     "name": "bondritual's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1579319503399952514": {
      "name": "raspberryspongecake's channel",
      "type": "voice",
@@ -1440,7 +1435,7 @@
    "name": "oh",
    "icon": "https://cdn.discordapp.com/icons/1527925090661175316/6adf1a9703b819c1292d70007044dbe2.png?size=1024",
    "member_count": 269,
-   "reports": 0,
+   "reports": 1,
    "channels": {
     "1527925091458089010": {
      "name": "02",
@@ -1475,7 +1470,7 @@
     "1541229547280666665": {
      "name": "┃gen",
      "type": "text",
-     "reports": 0
+     "reports": 1
     },
     "1541581039409827890": {
      "name": "___hidden___",
@@ -2635,7 +2630,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1100,
+   "member_count": 1099,
    "reports": 18,
    "channels": {
     "1577784791624061040": {
@@ -2790,6 +2785,21 @@
     },
     "1579319383375876126": {
      "name": "Joseph Wilson 3372's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579321838620639355": {
+     "name": "thc's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579321892987211806": {
+     "name": "sudoku champion's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579321967901671516": {
+     "name": ";'s channel",
      "type": "voice",
      "reports": 0
     }

@@ -15713,10 +15713,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 7,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 03:04:41",
+   "last_report": "2026-12-07 03:05:51",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -15801,6 +15801,18 @@
      "filed_at": "2026-12-07 03:04:41",
      "status": "acknowledged",
      "responded_at": "2026-12-07 03:05:07"
+    },
+    {
+     "report_id": "1579333087022547015",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579333080815108210",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579333080815108210",
+     "filed_at": "2026-12-07 03:05:51",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -18233,10 +18245,10 @@
    "display_name": "3 digit elo aba demon z tier",
    "avatar_url": "https://cdn.discordapp.com/avatars/1484256832464617752/8bb1b615045740586d12abec272a413b.png?size=1024",
    "pfp": null,
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:32:10",
-   "last_report": "2026-12-07 03:05:03",
+   "last_report": "2026-12-07 03:06:32",
    "messages": [
     {
      "report_id": "1579324612120940615",
@@ -18295,6 +18307,18 @@
      "message_id": "1579332874665205881",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579332874665205881",
      "filed_at": "2026-12-07 03:05:03",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579333259773477016",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "and paula prob the other nigga",
+     "message_id": "1579333252697825331",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579333252697825331",
+     "filed_at": "2026-12-07 03:06:32",
      "status": "filed",
      "responded_at": null
     }
@@ -18551,8 +18575,56 @@
      "responded_at": "2026-12-07 03:05:06"
     }
    ]
+  },
+  "1562941834571812937": {
+   "username": "ihateu4",
+   "display_name": "V",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1562941834571812937/dff46d4b7d989d93e72bb97cb2a40083.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 03:06:18",
+   "last_report": "2026-12-07 03:06:18",
+   "messages": [
+    {
+     "report_id": "1579333202471026810",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_self_harm_encouragement",
+     "content": "kill yourself",
+     "message_id": "1579333196019929220",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579333196019929220",
+     "filed_at": "2026-12-07 03:06:18",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1197463508225380415": {
+   "username": "occasionals",
+   "display_name": "so you like my hair?",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1197463508225380415/7e88b4f90107a8ff97d50c89fc83575b.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 03:06:42",
+   "last_report": "2026-12-07 03:06:42",
+   "messages": [
+    {
+     "report_id": "1579333304207810600",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "sick depo me or else ill rape you",
+     "message_id": "1579333295634653328",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579333295634653328",
+     "filed_at": "2026-12-07 03:06:42",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 124,
- "updated_at": "2026-12-07 03:05:20"
+ "count": 126,
+ "updated_at": "2026-12-07 03:06:55"
 }

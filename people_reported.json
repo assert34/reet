@@ -30457,14 +30457,14 @@
    ]
   },
   "1579100952781258852": {
-   "username": "agent.owns.you",
-   "display_name": "𝗔𝗴𝗲𝗻𝘁  †",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1579100952781258852/0f798cfc62fd0bc27faf27faa4cd2614.png?size=1024",
+   "username": "pinkcnni",
+   "display_name": "littl poptard",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1579100952781258852/266a4f51dfa47279b40bf33058e2ea11.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 08:42:56",
-   "last_report": "2026-12-07 08:42:56",
+   "last_report": "2026-12-07 15:19:00",
    "messages": [
     {
      "report_id": "1579417917513146431",
@@ -30477,6 +30477,18 @@
      "filed_at": "2026-12-07 08:42:56",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:44:53"
+    },
+    {
+     "report_id": "1579517594283671785",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "yo hush down nigga",
+     "message_id": "1579517493339365450",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579517493339365450",
+     "filed_at": "2026-12-07 15:19:00",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -36026,5 +36038,5 @@
   }
  },
  "count": 388,
- "updated_at": "2026-12-07 15:17:24"
+ "updated_at": "2026-12-07 15:19:00"
 }

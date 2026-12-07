@@ -12809,24 +12809,24 @@
    "responded_at": "2026-12-07 03:40:15"
   }
  ],
- "messages_analyzed": 154279,
- "violations_found": 6934,
- "reports_queued": 6934,
+ "messages_analyzed": 154347,
+ "violations_found": 6936,
+ "reports_queued": 6936,
  "reports_filed": 4167,
- "reports_failed": 35,
+ "reports_failed": 37,
  "last_report_time": "2026-12-07 03:38:16",
  "outcome_actioned": 303,
  "outcome_closed": 1713,
  "outcome_received": 2345,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 03:44:56",
+ "saved_at": "2026-12-07 03:46:32",
  "summary": {
   "filed": 4167,
   "accepted": 303,
   "denied": 1713,
-  "failed": 35,
-  "pending": 2116,
+  "failed": 37,
+  "pending": 2114,
   "accept_rate": 7.27,
-  "markdown": "## Reporter\n4,167 filed\n303 accepted · 1,713 denied · 35 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,167 filed\n303 accepted · 1,713 denied · 37 failed\n-# 7% accepted"
  }
 }

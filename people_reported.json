@@ -14863,8 +14863,8 @@
      "message_id": "1579377738517708851",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579377738517708851",
      "filed_at": "2026-12-07 06:03:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:04:51"
     }
    ]
   },
@@ -16075,8 +16075,8 @@
      "message_id": "1579377295095758921",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377295095758921",
      "filed_at": "2026-12-07 06:01:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:02:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:04:53"
     }
    ]
   },
@@ -21679,8 +21679,8 @@
      "message_id": "1579377579474026669",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377579474026669",
      "filed_at": "2026-12-07 06:02:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:02:46"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:04:52"
     }
    ]
   },
@@ -23707,8 +23707,8 @@
      "message_id": "1579377267153445027",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377267153445027",
      "filed_at": "2026-12-07 06:01:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 06:02:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:04:53"
     },
     {
      "report_id": "1579377769844834346",
@@ -23719,8 +23719,8 @@
      "message_id": "1579377765516316795",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377765516316795",
      "filed_at": "2026-12-07 06:03:24",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:04:52"
     },
     {
      "report_id": "1579377908319916154",
@@ -23731,8 +23731,8 @@
      "message_id": "1579377903911567391",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377903911567391",
      "filed_at": "2026-12-07 06:03:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:04:52"
     }
    ]
   },
@@ -24275,8 +24275,32 @@
      "responded_at": "2026-12-07 06:00:40"
     }
    ]
+  },
+  "1363960615760039999": {
+   "username": "xvfhsgzd",
+   "display_name": "jacaerys",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1363960615760039999/732bf0bfee6ac444621ad9511d2099cc.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 06:05:45",
+   "last_report": "2026-12-07 06:05:45",
+   "messages": [
+    {
+     "report_id": "1579378360843501569",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Whore mum",
+     "message_id": "1579378331412070461",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579378331412070461",
+     "filed_at": "2026-12-07 06:05:45",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 213,
- "updated_at": "2026-12-07 06:04:31"
+ "count": 214,
+ "updated_at": "2026-12-07 06:06:08"
 }

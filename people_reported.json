@@ -30331,8 +30331,8 @@
      "message_id": "1579479335478366219",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579479335478366219",
      "filed_at": "2026-12-07 12:47:09",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:48:18"
     }
    ]
   },
@@ -31505,10 +31505,10 @@
    "display_name": "shdjfjkajakfgh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1578107080244596768/5eed62d872f25d7a587f630e78966724.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:53:43",
-   "last_report": "2026-12-07 10:55:45",
+   "last_report": "2026-12-07 12:48:37",
    "messages": [
     {
      "report_id": "1579450832317980852",
@@ -31533,6 +31533,30 @@
      "filed_at": "2026-12-07 10:55:45",
      "status": "acknowledged",
      "responded_at": "2026-12-07 10:57:42"
+    },
+    {
+     "report_id": "1579479725053837394",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "yo cuck",
+     "message_id": "1579479720754413639",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579479720754413639",
+     "filed_at": "2026-12-07 12:48:32",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579479746683609150",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "stfu cuck",
+     "message_id": "1579479743227633775",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579479743227633775",
+     "filed_at": "2026-12-07 12:48:37",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32395,8 +32419,8 @@
      "message_id": "1579479312728457281",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579479312728457281",
      "filed_at": "2026-12-07 12:47:07",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:48:19"
     }
    ]
   },
@@ -32477,10 +32501,10 @@
    "display_name": "0_o",
    "avatar_url": "https://cdn.discordapp.com/avatars/777672200643018774/a_25dd27fdbc8de3f90c2b0b55ead2aa77.gif?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:45:47",
-   "last_report": "2026-12-07 12:45:47",
+   "last_report": "2026-12-07 12:48:28",
    "messages": [
     {
      "report_id": "1579479034721730630",
@@ -32493,6 +32517,18 @@
      "filed_at": "2026-12-07 12:45:47",
      "status": "acknowledged",
      "responded_at": "2026-12-07 12:46:15"
+    },
+    {
+     "report_id": "1579479706229809202",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Stfu u cuck",
+     "message_id": "1579479701850693663",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579479701850693663",
+     "filed_at": "2026-12-07 12:48:28",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32502,7 +32538,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/777216774608519248/cc27a9f707377280e56020f6212cff40.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 12:45:56",
    "last_report": "2026-12-07 12:45:56",
    "messages": [
@@ -32515,12 +32551,36 @@
      "message_id": "1579479039888990249",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579479039888990249",
      "filed_at": "2026-12-07 12:45:56",
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:48:18"
+    }
+   ]
+  },
+  "1554247533600055299": {
+   "username": "zvzjxvzhzgzvzjksj",
+   "display_name": "Pheona",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1554247533600055299/50fa70058214d2347c27b9a1ee84ab6c.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 12:47:55",
+   "last_report": "2026-12-07 12:47:55",
+   "messages": [
+    {
+     "report_id": "1579479569474392154",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Niggas started playing this year for the first time",
+     "message_id": "1579479564105547987",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579479564105547987",
+     "filed_at": "2026-12-07 12:47:55",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 12:46:13"
+     "responded_at": "2026-12-07 12:48:19"
     }
    ]
   }
  },
- "count": 335,
- "updated_at": "2026-12-07 12:47:27"
+ "count": 336,
+ "updated_at": "2026-12-07 12:49:04"
 }

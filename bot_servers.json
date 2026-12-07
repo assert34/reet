@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 08:37:04",
+ "updated_at": "2026-12-07 08:38:40",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -2666,7 +2666,7 @@
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
    "member_count": 1102,
-   "reports": 100,
+   "reports": 101,
    "channels": {
     "1566579501494837258": {
      "name": "___hidden___",
@@ -2806,7 +2806,7 @@
     "1579413889043664906": {
      "name": "・msg",
      "type": "text",
-     "reports": 4
+     "reports": 5
     }
    }
   },
@@ -3444,6 +3444,11 @@
     },
     "1579393369111662755": {
      "name": "snooowfox's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579416794295173220": {
+     "name": "sianna's channel",
      "type": "voice",
      "reports": 0
     }

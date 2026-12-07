@@ -26719,8 +26719,8 @@
      "message_id": "1579413821636739166",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579413821636739166",
      "filed_at": "2026-12-07 08:26:41",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:28:17"
     }
    ]
   },
@@ -28421,10 +28421,10 @@
    "display_name": "𝕶𝖎𝖗𝖆𝖎𝖓𝖙𝖍𝖊𝖘𝖍𝖆𝖉𝖔𝖜𝖘",
    "avatar_url": "https://cdn.discordapp.com/avatars/809863618622390304/efa0893d93e5c143a16513dcf773efff.png?size=1024",
    "pfp": null,
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:47:23",
-   "last_report": "2026-12-07 08:27:00",
+   "last_report": "2026-12-07 08:28:57",
    "messages": [
     {
      "report_id": "1579403939781156976",
@@ -28483,6 +28483,18 @@
      "message_id": "1579413892956684359",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579413892956684359",
      "filed_at": "2026-12-07 08:27:00",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:28:17"
+    },
+    {
+     "report_id": "1579414398337028278",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "No one wants your swastika  cookie",
+     "message_id": "1579414394318880779",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414394318880779",
+     "filed_at": "2026-12-07 08:28:57",
      "status": "filed",
      "responded_at": null
     }
@@ -28637,10 +28649,10 @@
    "display_name": "Johnny elbows",
    "avatar_url": "https://cdn.discordapp.com/avatars/987468290127429632/8893b607b2597735cc1d5188fddf6d68.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 08:09:22",
-   "last_report": "2026-12-07 08:25:51",
+   "last_report": "2026-12-07 08:28:45",
    "messages": [
     {
      "report_id": "1579409470273101976",
@@ -28675,8 +28687,20 @@
      "message_id": "1579413613825888327",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579413613825888327",
      "filed_at": "2026-12-07 08:25:51",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:26:14"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:28:17"
+    },
+    {
+     "report_id": "1579414350224171028",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "we know its you pedo",
+     "message_id": "1579414345354444931",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414345354444931",
+     "filed_at": "2026-12-07 08:28:45",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28854,7 +28878,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1498567006398709821/27fb1cc4ee732d8bf3e764c6900fbaaa.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 08:24:52",
    "last_report": "2026-12-07 08:24:52",
    "messages": [
@@ -28867,8 +28891,8 @@
      "message_id": "1579413362222170235",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579413362222170235",
      "filed_at": "2026-12-07 08:24:52",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:26:14"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:28:18"
     }
    ]
   },
@@ -28878,7 +28902,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/971645317210574868/566dcd89750c6912b2ee760d635c3aac.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 08:26:57",
    "last_report": "2026-12-07 08:26:57",
    "messages": [
@@ -28891,12 +28915,12 @@
      "message_id": "1579413868835508255",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579413868835508255",
      "filed_at": "2026-12-07 08:26:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:28:18"
     }
    ]
   }
  },
  "count": 271,
- "updated_at": "2026-12-07 08:27:24"
+ "updated_at": "2026-12-07 08:29:00"
 }

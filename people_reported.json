@@ -18185,10 +18185,10 @@
    "display_name": "3 digit elo aba demon z tier",
    "avatar_url": "https://cdn.discordapp.com/avatars/1484256832464617752/8bb1b615045740586d12abec272a413b.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:32:10",
-   "last_report": "2026-12-07 02:32:11",
+   "last_report": "2026-12-07 03:01:36",
    "messages": [
     {
      "report_id": "1579324612120940615",
@@ -18213,6 +18213,30 @@
      "filed_at": "2026-12-07 02:32:11",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:34:09"
+    },
+    {
+     "report_id": "1579332012320358555",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "im tryna sleep call nigga",
+     "message_id": "1579331279856337008",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579331279856337008",
+     "filed_at": "2026-12-07 03:01:34",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579332016195768391",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "icl yall niggas on",
+     "message_id": "1579331799337668783",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579331799337668783",
+     "filed_at": "2026-12-07 03:01:36",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -18426,7 +18450,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1578412665942843394/dc3a6a8805ca45522ca463d6a298c42d.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:57:14",
    "last_report": "2026-12-07 02:57:14",
    "messages": [
@@ -18439,12 +18463,12 @@
      "message_id": "1579330914172018759",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579330914172018759",
      "filed_at": "2026-12-07 02:57:14",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:58:29"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:00:40"
     }
    ]
   }
  },
  "count": 123,
- "updated_at": "2026-12-07 03:00:29"
+ "updated_at": "2026-12-07 03:02:06"
 }

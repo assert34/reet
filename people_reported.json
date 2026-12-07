@@ -14669,10 +14669,10 @@
    "display_name": "xx",
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/70514f92f32bc9260b7f80d9610f474a.png?size=1024",
    "pfp": "assets\\people\\asfjahfhj\\pfp.png",
-   "reports": 15,
+   "reports": 16,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:52",
-   "last_report": "2026-12-07 04:24:36",
+   "last_report": "2026-12-07 06:03:17",
    "messages": [
     {
      "report_id": "1579273198568996965",
@@ -14853,6 +14853,18 @@
      "filed_at": "2026-12-07 04:24:36",
      "status": "rejected",
      "responded_at": "2026-12-07 04:28:03"
+    },
+    {
+     "report_id": "1579377742359830558",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579377738517708851",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579377738517708851",
+     "filed_at": "2026-12-07 06:03:17",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23489,10 +23501,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 17,
+   "reports": 19,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 06:01:25",
+   "last_report": "2026-12-07 06:03:57",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23697,6 +23709,30 @@
      "filed_at": "2026-12-07 06:01:25",
      "status": "acknowledged",
      "responded_at": "2026-12-07 06:02:48"
+    },
+    {
+     "report_id": "1579377769844834346",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Niggas are talking about money they dont have",
+     "message_id": "1579377765516316795",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377765516316795",
+     "filed_at": "2026-12-07 06:03:24",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579377908319916154",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga ur dumb",
+     "message_id": "1579377903911567391",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377903911567391",
+     "filed_at": "2026-12-07 06:03:57",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -24242,5 +24278,5 @@
   }
  },
  "count": 213,
- "updated_at": "2026-12-07 06:02:55"
+ "updated_at": "2026-12-07 06:04:31"
 }

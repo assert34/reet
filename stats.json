@@ -13015,24 +13015,24 @@
    "responded_at": "2026-12-07 12:11:33"
   }
  ],
- "messages_analyzed": 194633,
- "violations_found": 7815,
- "reports_queued": 7815,
+ "messages_analyzed": 194780,
+ "violations_found": 7816,
+ "reports_queued": 7816,
  "reports_filed": 5176,
- "reports_failed": 63,
+ "reports_failed": 64,
  "last_report_time": "2026-12-07 12:09:54",
  "outcome_actioned": 313,
  "outcome_closed": 2479,
  "outcome_received": 3293,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 12:12:07",
+ "saved_at": "2026-12-07 12:13:43",
  "summary": {
   "filed": 5176,
   "accepted": 313,
   "denied": 2479,
-  "failed": 63,
-  "pending": 2321,
+  "failed": 64,
+  "pending": 2320,
   "accept_rate": 6.05,
-  "markdown": "## Reporter\n5,176 filed\n313 accepted · 2,479 denied · 63 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,176 filed\n313 accepted · 2,479 denied · 64 failed\n-# 6% accepted"
  }
 }

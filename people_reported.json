@@ -15197,10 +15197,10 @@
    "display_name": "🐍",
    "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/47605e4e9741006fbc67b401048af346.png?size=1024",
    "pfp": "assets\\people\\vv02489\\pfp.png",
-   "reports": 12,
+   "reports": 14,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:46:01",
-   "last_report": "2026-12-07 03:29:15",
+   "last_report": "2026-12-07 03:32:03",
    "messages": [
     {
      "report_id": "1579282798722813994",
@@ -15345,6 +15345,30 @@
      "filed_at": "2026-12-07 03:29:15",
      "status": "acknowledged",
      "responded_at": "2026-12-07 03:29:59"
+    },
+    {
+     "report_id": "1579339523769245717",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "whats keystone is that the new 764 server send me the link",
+     "message_id": "1579339511412826155",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579339511412826155",
+     "filed_at": "2026-12-07 03:31:25",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:32:03"
+    },
+    {
+     "report_id": "1579339682976632944",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga leave we dont like you",
+     "message_id": "1579339671354216532",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579339671354216532",
+     "filed_at": "2026-12-07 03:32:03",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -17755,8 +17779,8 @@
      "message_id": "1579339014777999394",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579339014777999394",
      "filed_at": "2026-12-07 03:29:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:29:57"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:32:02"
     }
    ]
   },
@@ -18511,8 +18535,8 @@
      "message_id": "1579339211050582180",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579339211050582180",
      "filed_at": "2026-12-07 03:30:32",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:32:03"
     }
    ]
   },
@@ -19133,10 +19157,10 @@
    "display_name": "grapestreetcrabs",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/2.png",
    "pfp": "assets/people/akwf/pfp.png",
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:23:55",
-   "last_report": "2026-12-07 03:29:39",
+   "last_report": "2026-12-07 03:31:52",
    "messages": [
     {
      "report_id": "1579337632486527058",
@@ -19173,6 +19197,18 @@
      "filed_at": "2026-12-07 03:29:39",
      "status": "acknowledged",
      "responded_at": "2026-12-07 03:29:59"
+    },
+    {
+     "report_id": "1579339636835225671",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "youre a faggot nigga",
+     "message_id": "1579339625086984263",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579339625086984263",
+     "filed_at": "2026-12-07 03:31:52",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:32:03"
     }
    ]
   },
@@ -19205,10 +19241,10 @@
    "display_name": "stefan",
    "avatar_url": "https://cdn.discordapp.com/avatars/141075183271280641/8eb7a0ba5c49e11f08091abfe4389fa6.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 03:26:35",
-   "last_report": "2026-12-07 03:26:35",
+   "last_report": "2026-12-07 03:31:09",
    "messages": [
     {
      "report_id": "1579338304879460493",
@@ -19221,6 +19257,18 @@
      "filed_at": "2026-12-07 03:26:35",
      "status": "rejected",
      "responded_at": "2026-12-07 03:30:00"
+    },
+    {
+     "report_id": "1579339456505315338",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "ye did u also get dms of ngas asking if you have csam",
+     "message_id": "1579339335814357073",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579339335814357073",
+     "filed_at": "2026-12-07 03:31:09",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:32:04"
     }
    ]
   },
@@ -19247,8 +19295,32 @@
      "responded_at": "2026-12-07 03:29:59"
     }
    ]
+  },
+  "1269626125877772297": {
+   "username": "looters",
+   "display_name": "siv",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 03:31:07",
+   "last_report": "2026-12-07 03:31:07",
+   "messages": [
+    {
+     "report_id": "1579339443377143942",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "ur a weirdo pedo",
+     "message_id": "1579339276846375226",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579339276846375226",
+     "filed_at": "2026-12-07 03:31:07",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:32:04"
+    }
+   ]
   }
  },
- "count": 141,
- "updated_at": "2026-12-07 03:30:33"
+ "count": 142,
+ "updated_at": "2026-12-07 03:32:10"
 }

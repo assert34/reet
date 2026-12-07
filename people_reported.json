@@ -35285,10 +35285,10 @@
    "display_name": "...",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 14:34:28",
-   "last_report": "2026-12-07 14:57:07",
+   "last_report": "2026-12-07 15:02:55",
    "messages": [
     {
      "report_id": "1579506384100397086",
@@ -35313,6 +35313,18 @@
      "filed_at": "2026-12-07 14:57:07",
      "status": "acknowledged",
      "responded_at": "2026-12-07 14:58:39"
+    },
+    {
+     "report_id": "1579513542069981267",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "shut ur mouth nigga",
+     "message_id": "1579513536416325753",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579513536416325753",
+     "filed_at": "2026-12-07 15:02:55",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -35399,8 +35411,92 @@
      "responded_at": "2026-12-07 15:02:42"
     }
    ]
+  },
+  "1375819249708306495": {
+   "username": "4got2live",
+   "display_name": "ray",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1375819249708306495/8fd7e0e45e8d3199b13d050c06f9ecf0.png?size=1024",
+   "pfp": null,
+   "reports": 4,
+   "status": "filed",
+   "first_report": "2026-12-07 15:03:38",
+   "last_report": "2026-12-07 15:03:57",
+   "messages": [
+    {
+     "report_id": "1579513725591887915",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "yoo cuck",
+     "message_id": "1579513720000880671",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579513720000880671",
+     "filed_at": "2026-12-07 15:03:38",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579513738418065530",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "wsg cuck",
+     "message_id": "1579513729731788933",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579513729731788933",
+     "filed_at": "2026-12-07 15:03:42",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579513751609020557",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "cucckiy cuck cuk",
+     "message_id": "1579513745892319444",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579513745892319444",
+     "filed_at": "2026-12-07 15:03:44",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579513804524359743",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "shush cuck",
+     "message_id": "1579513799449387069",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579513799449387069",
+     "filed_at": "2026-12-07 15:03:57",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1575843389247594583": {
+   "username": "dhfhs",
+   "display_name": "marceline",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1575843389247594583/2a2f9f003b1fc72fcedd4b871055021f.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 15:04:18",
+   "last_report": "2026-12-07 15:04:18",
+   "messages": [
+    {
+     "report_id": "1579513890880888913",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "im not amy you idiot",
+     "message_id": "1579513864691785874",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579513864691785874",
+     "filed_at": "2026-12-07 15:04:18",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 381,
- "updated_at": "2026-12-07 15:02:47"
+ "count": 383,
+ "updated_at": "2026-12-07 15:04:25"
 }

@@ -16169,10 +16169,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 20,
+   "reports": 22,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 05:40:40",
+   "last_report": "2026-12-07 06:07:28",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -16413,6 +16413,30 @@
      "filed_at": "2026-12-07 05:40:40",
      "status": "acknowledged",
      "responded_at": "2026-12-07 05:42:14"
+    },
+    {
+     "report_id": "1579378686094745712",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "shut the fuck up dumbass",
+     "message_id": "1579378682127065168",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579378682127065168",
+     "filed_at": "2026-12-07 06:07:02",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579378793993212036",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1579378790214410283",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579378790214410283",
+     "filed_at": "2026-12-07 06:07:28",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23501,10 +23525,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 19,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 06:03:57",
+   "last_report": "2026-12-07 06:06:50",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23731,8 +23755,20 @@
      "message_id": "1579377903911567391",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579377903911567391",
      "filed_at": "2026-12-07 06:03:57",
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:06:54"
+    },
+    {
+     "report_id": "1579378635003928618",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga he is black what are you even talking about",
+     "message_id": "1579378631463936031",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579378631463936031",
+     "filed_at": "2026-12-07 06:06:50",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 06:04:52"
+     "responded_at": "2026-12-07 06:06:54"
     }
    ]
   },
@@ -24282,7 +24318,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1363960615760039999/732bf0bfee6ac444621ad9511d2099cc.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 06:05:45",
    "last_report": "2026-12-07 06:05:45",
    "messages": [
@@ -24295,12 +24331,36 @@
      "message_id": "1579378331412070461",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579378331412070461",
      "filed_at": "2026-12-07 06:05:45",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:06:54"
+    }
+   ]
+  },
+  "1573208212973428777": {
+   "username": "x_v_x_v_x_v_x_v_x_v_x_v_x_v",
+   "display_name": "x_v",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1573208212973428777/57865edf5175c95f6e67d841acbb67c2.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 06:07:43",
+   "last_report": "2026-12-07 06:07:43",
+   "messages": [
+    {
+     "report_id": "1579378856475754577",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "punch my head in nigga",
+     "message_id": "1579378852159823985",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579378852159823985",
+     "filed_at": "2026-12-07 06:07:43",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 214,
- "updated_at": "2026-12-07 06:06:08"
+ "count": 215,
+ "updated_at": "2026-12-07 06:07:43"
 }

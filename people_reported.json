@@ -15749,10 +15749,10 @@
    "display_name": "gray",
    "avatar_url": "https://cdn.discordapp.com/avatars/1334324556852363407/b7ef81dbbae69f60cde75f43e707757d.png?size=1024",
    "pfp": "assets/people/royceful/pfp.png",
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:09:14",
-   "last_report": "2026-12-07 02:22:42",
+   "last_report": "2026-12-07 02:34:58",
    "messages": [
     {
      "report_id": "1579288641245683733",
@@ -15789,6 +15789,18 @@
      "filed_at": "2026-12-07 02:22:42",
      "status": "rejected",
      "responded_at": "2026-12-07 02:25:18"
+    },
+    {
+     "report_id": "1579325314515996726",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Feel like niggas watching me",
+     "message_id": "1579325088782753824",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579325088782753824",
+     "filed_at": "2026-12-07 02:34:58",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:36:23"
     }
    ]
   },
@@ -17275,8 +17287,8 @@
      "message_id": "1579318484393795757",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579318484393795757",
      "filed_at": "2026-12-07 02:07:51",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:09:22"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:36:23"
     },
     {
      "report_id": "1579318573183139981",
@@ -17477,10 +17489,10 @@
    "display_name": "s",
    "avatar_url": "https://cdn.discordapp.com/avatars/864715115337220116/c8615e7250b755a0675ed8ca84e018c8.png?size=1024",
    "pfp": null,
-   "reports": 3,
-   "status": "rejected",
+   "reports": 4,
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:11:28",
-   "last_report": "2026-12-07 02:22:47",
+   "last_report": "2026-12-07 02:35:06",
    "messages": [
     {
      "report_id": "1579319400811466922",
@@ -17517,6 +17529,18 @@
      "filed_at": "2026-12-07 02:22:47",
      "status": "rejected",
      "responded_at": "2026-12-07 02:25:19"
+    },
+    {
+     "report_id": "1579325350897393816",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "guys an idiot",
+     "message_id": "1579325190561726608",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579325190561726608",
+     "filed_at": "2026-12-07 02:35:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:36:25"
     }
    ]
   },
@@ -17981,10 +18005,10 @@
    "display_name": "tylin",
    "avatar_url": "https://cdn.discordapp.com/avatars/1186605673644032081/d0201ad3348b05f8d664026b40a497d6.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:29:20",
-   "last_report": "2026-12-07 02:29:20",
+   "last_report": "2026-12-07 02:36:17",
    "messages": [
     {
      "report_id": "1579323896128209027",
@@ -17997,6 +18021,18 @@
      "filed_at": "2026-12-07 02:29:20",
      "status": "rejected",
      "responded_at": "2026-12-07 02:31:51"
+    },
+    {
+     "report_id": "1579325649330372719",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "<@1537043200563351593> this chucky guy added me after i beat on him 💀",
+     "message_id": "1579325641977897071",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579268931657539749/1579325641977897071",
+     "filed_at": "2026-12-07 02:36:17",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:36:23"
     }
    ]
   },
@@ -18042,7 +18078,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1535418463764615199/f07c9abd2dba64e3ccc791efed8bbd70.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:33:37",
    "last_report": "2026-12-07 02:33:37",
    "messages": [
@@ -18055,12 +18091,60 @@
      "message_id": "1579324964820099135",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324964820099135",
      "filed_at": "2026-12-07 02:33:37",
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:36:23"
+    }
+   ]
+  },
+  "967829000816840724": {
+   "username": "limefnr",
+   "display_name": "Limefnr",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:34:59",
+   "last_report": "2026-12-07 02:34:59",
+   "messages": [
+    {
+     "report_id": "1579325321746976859",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Bitchass",
+     "message_id": "1579325097737457725",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579325097737457725",
+     "filed_at": "2026-12-07 02:34:59",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 02:34:07"
+     "responded_at": "2026-12-07 02:36:23"
+    }
+   ]
+  },
+  "1170482715045417024": {
+   "username": "resignqtion",
+   "display_name": "ryan",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1170482715045417024/1e419b6ef0152ea7d6c96799121cc587.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:36:14",
+   "last_report": "2026-12-07 02:36:14",
+   "messages": [
+    {
+     "report_id": "1579325635329789994",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_threats",
+     "content": "when have i ever cucked someone LMK",
+     "message_id": "1579325628837003306",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579325628837003306",
+     "filed_at": "2026-12-07 02:36:14",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:36:23"
     }
    ]
   }
  },
- "count": 115,
- "updated_at": "2026-12-07 02:34:52"
+ "count": 117,
+ "updated_at": "2026-12-07 02:36:28"
 }

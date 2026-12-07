@@ -19229,10 +19229,10 @@
    "display_name": "exp",
    "avatar_url": "https://cdn.discordapp.com/avatars/1425243233470124157/f0690682c11e2d33a650f9d8e774b675.png?size=1024",
    "pfp": "assets/people/hzhd/pfp.png",
-   "reports": 3,
-   "status": "rejected",
+   "reports": 4,
+   "status": "filed",
    "first_report": "2026-12-07 02:48:55",
-   "last_report": "2026-12-07 04:10:05",
+   "last_report": "2026-12-07 04:28:59",
    "messages": [
     {
      "report_id": "1579328825056170175",
@@ -19269,6 +19269,18 @@
      "filed_at": "2026-12-07 04:10:05",
      "status": "rejected",
      "responded_at": "2026-12-07 04:13:30"
+    },
+    {
+     "report_id": "1579354006877110364",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "fatass",
+     "message_id": "1579353979735900201",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579353979735900201",
+     "filed_at": "2026-12-07 04:28:59",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -20957,10 +20969,10 @@
    "display_name": "Zyuga",
    "avatar_url": "https://cdn.discordapp.com/avatars/1558580575801966804/a4190bbc6338715c4531e65972a97b27.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:07:14",
-   "last_report": "2026-12-07 04:12:39",
+   "last_report": "2026-12-07 04:28:40",
    "messages": [
     {
      "report_id": "1579348537261559878",
@@ -21045,6 +21057,18 @@
      "filed_at": "2026-12-07 04:12:39",
      "status": "acknowledged",
      "responded_at": "2026-12-07 04:13:25"
+    },
+    {
+     "report_id": "1579353931597742233",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "bella just micro cheated on her nigga",
+     "message_id": "1579353927399383062",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579353927399383062",
+     "filed_at": "2026-12-07 04:28:40",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -21305,10 +21329,10 @@
    "display_name": "transparency",
    "avatar_url": "https://cdn.discordapp.com/avatars/1512657159362576539/8f2a9b30276682edb3d736091214e409.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:19:41",
-   "last_report": "2026-12-07 04:19:41",
+   "last_report": "2026-12-07 04:28:47",
    "messages": [
     {
      "report_id": "1579351665042137160",
@@ -21321,6 +21345,30 @@
      "filed_at": "2026-12-07 04:19:41",
      "status": "acknowledged",
      "responded_at": "2026-12-07 04:21:40"
+    },
+    {
+     "report_id": "1579353822399172730",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ill clear your networth you poor ass fuck nigga",
+     "message_id": "1579353732598997057",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579353732598997057",
+     "filed_at": "2026-12-07 04:28:15",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579353957870870634",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga i dont do free shows",
+     "message_id": "1579353948685598825",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579353948685598825",
+     "filed_at": "2026-12-07 04:28:47",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -21494,5 +21542,5 @@
   }
  },
  "count": 177,
- "updated_at": "2026-12-07 04:28:12"
+ "updated_at": "2026-12-07 04:29:48"
 }

@@ -23203,8 +23203,8 @@
      "message_id": "1579380754771877909",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579380754771877909",
      "filed_at": "2026-12-07 06:15:16",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 06:17:20"
     }
    ]
   },
@@ -23981,10 +23981,10 @@
    "display_name": "fantasy2018",
    "avatar_url": "https://cdn.discordapp.com/avatars/1433793606124310662/c903e3c7358eb03fd3be0e9e45dfe9e1.png?size=1024",
    "pfp": null,
-   "reports": 14,
+   "reports": 15,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:39:59",
-   "last_report": "2026-12-07 06:15:19",
+   "last_report": "2026-12-07 06:17:01",
    "messages": [
     {
      "report_id": "1579371876319494194",
@@ -24151,8 +24151,20 @@
      "message_id": "1579380765739978773",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579380765739978773",
      "filed_at": "2026-12-07 06:15:19",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:17:20"
+    },
+    {
+     "report_id": "1579381196268245043",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "the nigga said this",
+     "message_id": "1579381191944052759",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579381191944052759",
+     "filed_at": "2026-12-07 06:17:01",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:17:19"
     }
    ]
   },
@@ -24547,8 +24559,8 @@
      "message_id": "1579380811654897806",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579380811654897806",
      "filed_at": "2026-12-07 06:15:30",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 06:17:21"
     }
    ]
   },
@@ -24602,5 +24614,5 @@
   }
  },
  "count": 217,
- "updated_at": "2026-12-07 06:15:45"
+ "updated_at": "2026-12-07 06:17:21"
 }

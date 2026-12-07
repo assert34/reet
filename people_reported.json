@@ -16963,8 +16963,8 @@
      "message_id": "1579401484221816973",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401484221816973",
      "filed_at": "2026-12-07 07:38:02",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:38:25"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:40:33"
     }
    ]
   },
@@ -22385,10 +22385,10 @@
    "display_name": "akii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1315159331087585301/cd078b146e1117bf1681520d11c69aee.png?size=1024",
    "pfp": null,
-   "reports": 20,
+   "reports": 21,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:05:23",
-   "last_report": "2026-12-07 07:35:38",
+   "last_report": "2026-12-07 07:40:05",
    "messages": [
     {
      "report_id": "1579348070393446410",
@@ -22629,6 +22629,18 @@
      "filed_at": "2026-12-07 07:35:38",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:36:19"
+    },
+    {
+     "report_id": "1579402101677621388",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "this niggas so cringe",
+     "message_id": "1579402087366795284",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579402087366795284",
+     "filed_at": "2026-12-07 07:40:05",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:40:31"
     }
    ]
   },
@@ -24343,8 +24355,8 @@
      "message_id": "1579401507361529937",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401507361529937",
      "filed_at": "2026-12-07 07:38:08",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:38:24"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:40:32"
     }
    ]
   },
@@ -27413,10 +27425,10 @@
    "display_name": "@d_kt",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
-   "reports": 4,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:37:57",
-   "last_report": "2026-12-07 07:39:05",
+   "last_report": "2026-12-07 07:40:32",
    "messages": [
     {
      "report_id": "1579401563288633344",
@@ -27427,8 +27439,8 @@
      "message_id": "1579401478928465961",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401478928465961",
      "filed_at": "2026-12-07 07:37:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:38:25"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:40:34"
     },
     {
      "report_id": "1579401597769744576",
@@ -27439,8 +27451,8 @@
      "message_id": "1579401491809181741",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401491809181741",
      "filed_at": "2026-12-07 07:38:05",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:38:24"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:40:32"
     },
     {
      "report_id": "1579401836232835144",
@@ -27451,8 +27463,8 @@
      "message_id": "1579401824325337109",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401824325337109",
      "filed_at": "2026-12-07 07:39:02",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:40:34"
     },
     {
      "report_id": "1579401849507942471",
@@ -27463,6 +27475,42 @@
      "message_id": "1579401838736707676",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401838736707676",
      "filed_at": "2026-12-07 07:39:05",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:40:33"
+    },
+    {
+     "report_id": "1579401885117317203",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "you’d take it like good silly slut",
+     "message_id": "1579401873734115399",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401873734115399",
+     "filed_at": "2026-12-07 07:39:13",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:40:31"
+    },
+    {
+     "report_id": "1579401920500600855",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "ugly slut",
+     "message_id": "1579401909360394431",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579401909360394431",
+     "filed_at": "2026-12-07 07:39:22",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:40:31"
+    },
+    {
+     "report_id": "1579402213585981471",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Yo slut",
+     "message_id": "1579402200948674741",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579402200948674741",
+     "filed_at": "2026-12-07 07:40:32",
      "status": "filed",
      "responded_at": null
     }
@@ -27470,5 +27518,5 @@
   }
  },
  "count": 255,
- "updated_at": "2026-12-07 07:39:13"
+ "updated_at": "2026-12-07 07:40:49"
 }

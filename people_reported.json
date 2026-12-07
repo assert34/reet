@@ -15220,7 +15220,7 @@
    "username": "jwcv",
    "display_name": "directing director santeezy",
    "avatar_url": "https://cdn.discordapp.com/avatars/1105714414969180261/bb11adcc772e6bc9edda77688ccbf159.png?size=1024",
-   "pfp": null,
+   "pfp": "assets\\people\\jwcv\\pfp.png",
    "reports": 1,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:50:52",
@@ -15244,7 +15244,7 @@
    "username": "petiette",
    "display_name": "petiette",
    "avatar_url": "https://cdn.discordapp.com/avatars/1577628359267983370/f00c698eaef3e975fcfe4add83ac8633.png?size=1024",
-   "pfp": null,
+   "pfp": "assets\\people\\petiette\\pfp.png",
    "reports": 1,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:55:42",
@@ -15263,8 +15263,44 @@
      "responded_at": "2026-12-07 01:58:39"
     }
    ]
+  },
+  "1499703574429569116": {
+   "username": "touchurself",
+   "display_name": "yana",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1499703574429569116/a0c702349b37382cc436f8a8dba699c6.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 02:01:32",
+   "last_report": "2026-12-07 02:01:39",
+   "messages": [
+    {
+     "report_id": "1579286703053733938",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "shooting what now r u retarded",
+     "message_id": "1579286556617736306",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579286556617736306",
+     "filed_at": "2026-12-07 02:01:32",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579286732254478447",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "dumbass",
+     "message_id": "1579286698767028255",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579286698767028255",
+     "filed_at": "2026-12-07 02:01:39",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 56,
- "updated_at": "2026-12-07 02:00:33"
+ "count": 57,
+ "updated_at": "2026-12-07 02:02:19"
 }

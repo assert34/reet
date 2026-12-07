@@ -15149,10 +15149,10 @@
    "display_name": "awake",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": "assets\\people\\79784773733792\\pfp.png",
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:09:22",
-   "last_report": "2026-12-07 08:36:17",
+   "last_report": "2026-12-07 08:38:14",
    "messages": [
     {
      "report_id": "1579273578153779270",
@@ -15211,8 +15211,20 @@
      "message_id": "1579416164482818140",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416164482818140",
      "filed_at": "2026-12-07 08:36:17",
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:38:35"
+    },
+    {
+     "report_id": "1579416734778138645",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "okay zyklon cucked you tho",
+     "message_id": "1579416730420256799",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416730420256799",
+     "filed_at": "2026-12-07 08:38:14",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 08:36:31"
+     "responded_at": "2026-12-07 08:38:34"
     }
    ]
   },
@@ -26755,8 +26767,8 @@
      "message_id": "1579415925080326155",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579415925080326155",
      "filed_at": "2026-12-07 08:36:13",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:38:36"
     },
     {
      "report_id": "1579416232782856263",
@@ -26767,8 +26779,8 @@
      "message_id": "1579416088880480287",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416088880480287",
      "filed_at": "2026-12-07 08:36:14",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:36:32"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:38:35"
     },
     {
      "report_id": "1579416237921013760",
@@ -26779,8 +26791,8 @@
      "message_id": "1579416102029762634",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416102029762634",
      "filed_at": "2026-12-07 08:36:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:36:32"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:38:35"
     }
    ]
   },
@@ -29030,5 +29042,5 @@
   }
  },
  "count": 272,
- "updated_at": "2026-12-07 08:37:02"
+ "updated_at": "2026-12-07 08:38:38"
 }

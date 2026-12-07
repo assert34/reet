@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:39:43",
+ "updated_at": "2026-12-07 02:41:19",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -971,7 +971,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41371,
+   "member_count": 41370,
    "reports": 215,
    "channels": {
     "1391711444860407929": {
@@ -1172,11 +1172,6 @@
     "1391710391800692828": {
      "name": "Announcements",
      "type": "category",
-     "reports": 0
-    },
-    "1579307559028916315": {
-     "name": ".mb's channel",
-     "type": "voice",
      "reports": 0
     },
     "1391713985283493961": {
@@ -2099,7 +2094,7 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1334,
+   "member_count": 1335,
    "reports": 3,
    "channels": {
     "1569405604487897108": {
@@ -2645,7 +2640,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1101,
+   "member_count": 1102,
    "reports": 23,
    "channels": {
     "1577784791624061040": {
@@ -2805,6 +2800,11 @@
     },
     "1579323585279959190": {
      "name": "wrong's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579326707863658638": {
+     "name": "Limefnr's channel",
      "type": "voice",
      "reports": 0
     }

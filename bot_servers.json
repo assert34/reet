@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 05:13:10",
+ "updated_at": "2026-12-07 05:14:46",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -583,7 +583,7 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
-   "member_count": 52044,
+   "member_count": 52043,
    "reports": 35,
    "channels": {
     "1543342679377838110": {
@@ -982,6 +982,11 @@
      "reports": 0
     },
     "1579364964467216466": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
+    },
+    "1579365268302336072": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
@@ -3402,11 +3407,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579335583443062857": {
-     "name": "x._____.x's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1579337312419053631": {
      "name": "star's channel",
      "type": "voice",
@@ -3424,6 +3424,11 @@
     },
     "1579362138277937274": {
      "name": "ambxsh's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579365202556756029": {
+     "name": "x._____.x's channel",
      "type": "voice",
      "reports": 0
     }

@@ -3,30 +3,30 @@
   "1265805611908730931": {
    "name": "✯  𝙍𝘿𝙉𝘼",
    "icon": "assets/server/pfp.png",
-   "reports": 34,
+   "reports": 36,
    "statuses": {
-    "pending": 3,
+    "pending": 1,
     "actioned": 0,
-    "closed": 24,
-    "received": 31
+    "closed": 31,
+    "received": 34
    },
    "channels": {
     "1526313291645718608": {
      "name": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
-     "reports": 32,
+     "reports": 34,
      "statuses": {
-      "pending": 3,
+      "pending": 1,
       "actioned": 0,
-      "closed": 22,
-      "received": 29
+      "closed": 29,
+      "received": 32
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 15,
-      "sub_other_threats": 13,
+      "sub_other_threats": 15,
       "threatening_behavior": 3,
       "sub_glorifying_violence": 1
      },
-     "last_report": "2026-12-07 03:54:10"
+     "last_report": "2026-12-07 03:54:59"
     },
     "1526313358972948542": {
      "name": "✧「𝑴𝒆𝒅𝒊𝒂」⌑",
@@ -50,20 +50,20 @@
    "icon": "assets/hood_customs/pfp.png",
    "reports": 270,
    "statuses": {
-    "pending": 3,
+    "pending": 0,
     "actioned": 3,
     "closed": 241,
-    "received": 262
+    "received": 265
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
      "reports": 270,
      "statuses": {
-      "pending": 3,
+      "pending": 0,
       "actioned": 3,
       "closed": 241,
-      "received": 262
+      "received": 265
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 165,
@@ -730,20 +730,20 @@
    "icon": "assets/oh/pfp.png",
    "reports": 2,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 0,
-    "closed": 1,
-    "received": 1
+    "closed": 2,
+    "received": 2
    },
    "channels": {
     "1541229547280666665": {
      "name": "┃gen",
      "reports": 2,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
-      "closed": 1,
-      "received": 1
+      "closed": 2,
+      "received": 2
      },
      "reasons": {
       "threatening_behavior": 1,
@@ -811,30 +811,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579211781958533211",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 21:03:49",
-   "status": "received",
-   "responded_at": "2026-12-06 21:06:15"
-  },
-  {
-   "id": "1579211792096432290",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 21:03:51",
-   "status": "received",
-   "responded_at": "2026-12-06 21:06:15"
-  },
   {
    "id": "1579211802783387809",
    "server_id": "dm",
@@ -12664,8 +12640,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:52:03",
-   "status": "received",
-   "responded_at": "2026-12-07 03:52:33"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:54:38"
   },
   {
    "id": "1579344719857844284",
@@ -12676,8 +12652,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:52:04",
-   "status": "received",
-   "responded_at": "2026-12-07 03:52:33"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:54:38"
   },
   {
    "id": "1579344725423693924",
@@ -12688,8 +12664,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:52:05",
-   "status": "received",
-   "responded_at": "2026-12-07 03:52:32"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:54:38"
   },
   {
    "id": "1579344731278676039",
@@ -12700,8 +12676,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 03:52:07",
-   "status": "received",
-   "responded_at": "2026-12-07 03:52:32"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:54:37"
   },
   {
    "id": "1579344738132172821",
@@ -12712,8 +12688,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:52:08",
-   "status": "received",
-   "responded_at": "2026-12-07 03:52:31"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:54:37"
   },
   {
    "id": "1579344743526039663",
@@ -12724,8 +12700,8 @@
    "reason": "sub_ncp",
    "confidence": 0.88,
    "filed_at": "2026-12-07 03:52:10",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:34"
   },
   {
    "id": "1579344749780009031",
@@ -12736,8 +12712,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:52:11",
-   "status": "received",
-   "responded_at": "2026-12-07 03:52:31"
+   "status": "closed",
+   "responded_at": "2026-12-07 03:54:37"
   },
   {
    "id": "1579344983935287471",
@@ -12748,8 +12724,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:53:07",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:39"
   },
   {
    "id": "1579345035684614205",
@@ -12760,8 +12736,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 03:53:19",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:35"
   },
   {
    "id": "1579345109613543628",
@@ -12772,8 +12748,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:53:37",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:36"
   },
   {
    "id": "1579345126457737256",
@@ -12784,8 +12760,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 03:53:41",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:35"
   },
   {
    "id": "1579345248877023376",
@@ -12796,8 +12772,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 03:54:10",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:36"
   },
   {
    "id": "1579345311556571240",
@@ -12808,28 +12784,52 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 03:54:25",
+   "status": "received",
+   "responded_at": "2026-12-07 03:54:34"
+  },
+  {
+   "id": "1579345367559053354",
+   "server_id": "1265805611908730931",
+   "server": "✯  𝙍𝘿𝙉𝘼",
+   "channel_id": "1526313291645718608",
+   "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 03:54:39",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579345454280212620",
+   "server_id": "1265805611908730931",
+   "server": "✯  𝙍𝘿𝙉𝘼",
+   "channel_id": "1526313291645718608",
+   "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 03:54:59",
    "status": "pending",
    "responded_at": null
   }
  ],
- "messages_analyzed": 154818,
- "violations_found": 6954,
- "reports_queued": 6954,
- "reports_filed": 4190,
+ "messages_analyzed": 154950,
+ "violations_found": 6957,
+ "reports_queued": 6957,
+ "reports_filed": 4192,
  "reports_failed": 40,
- "last_report_time": "2026-12-07 03:54:25",
+ "last_report_time": "2026-12-07 03:54:59",
  "outcome_actioned": 303,
- "outcome_closed": 1716,
- "outcome_received": 2361,
+ "outcome_closed": 1724,
+ "outcome_received": 2368,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 03:54:32",
+ "saved_at": "2026-12-07 03:56:08",
  "summary": {
-  "filed": 4190,
+  "filed": 4192,
   "accepted": 303,
-  "denied": 1716,
+  "denied": 1724,
   "failed": 40,
-  "pending": 2131,
+  "pending": 2125,
   "accept_rate": 7.23,
-  "markdown": "## Reporter\n4,190 filed\n303 accepted · 1,716 denied · 40 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,192 filed\n303 accepted · 1,724 denied · 40 failed\n-# 7% accepted"
  }
 }

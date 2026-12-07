@@ -23215,8 +23215,8 @@
      "message_id": "1579372714223992955",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579372714223992955",
      "filed_at": "2026-12-07 05:43:20",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:44:18"
     }
    ]
   },
@@ -23682,7 +23682,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1302843581756870678/396d3e755b0b25efd86a6ee011bb780e.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 05:41:40",
    "last_report": "2026-12-07 05:41:40",
    "messages": [
@@ -23695,8 +23695,8 @@
      "message_id": "1579372293921046683",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579372293921046683",
      "filed_at": "2026-12-07 05:41:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:42:11"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:44:18"
     }
    ]
   },
@@ -23706,7 +23706,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/300299312938745857/6d2a591cce1ef24205ec27181940b963.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 05:42:27",
    "last_report": "2026-12-07 05:42:27",
    "messages": [
@@ -23719,8 +23719,8 @@
      "message_id": "1579372490868920381",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579372490868920381",
      "filed_at": "2026-12-07 05:42:27",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:44:18"
     }
    ]
   },
@@ -23730,7 +23730,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1567664875864457387/cbc28f3787c1a28145d28990aaf1eaf3.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 05:43:27",
    "last_report": "2026-12-07 05:43:27",
    "messages": [
@@ -23743,12 +23743,60 @@
      "message_id": "1579372738106097685",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579372738106097685",
      "filed_at": "2026-12-07 05:43:27",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:44:17"
+    }
+   ]
+  },
+  "1560129618483224606": {
+   "username": "cs1.",
+   "display_name": "stretch",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1560129618483224606/f33192953e1d071285a7148b04b103eb.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 05:44:22",
+   "last_report": "2026-12-07 05:44:22",
+   "messages": [
+    {
+     "report_id": "1579372982118129775",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "You cuck",
+     "message_id": "1579372967517757581",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579372967517757581",
+     "filed_at": "2026-12-07 05:44:22",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "434423480583323650": {
+   "username": "xdxdxdddxxxdxdd",
+   "display_name": "xd",
+   "avatar_url": "https://cdn.discordapp.com/avatars/434423480583323650/839efb334482cd39af7e7c2c1df94464.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 05:44:30",
+   "last_report": "2026-12-07 05:44:30",
+   "messages": [
+    {
+     "report_id": "1579373013017821307",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "30k more like 30 octillion this shit got opal in 2 years fuck nigga",
+     "message_id": "1579373007208456275",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373007208456275",
+     "filed_at": "2026-12-07 05:44:30",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 207,
- "updated_at": "2026-12-07 05:43:35"
+ "count": 209,
+ "updated_at": "2026-12-07 05:45:12"
 }

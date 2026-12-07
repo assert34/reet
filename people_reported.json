@@ -16062,7 +16062,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/167591983374794752/b68556feb7e1fa7e4ea5e2dc80e22bb3.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:34:20",
    "last_report": "2026-12-07 01:34:57",
    "messages": [
@@ -16075,8 +16075,8 @@
      "message_id": "1579310031025872987",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579304149177213118/1579310031025872987",
      "filed_at": "2026-12-07 01:34:20",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:36:17"
     },
     {
      "report_id": "1579310214039998464",
@@ -16087,8 +16087,8 @@
      "message_id": "1579310184327553178",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579310184327553178",
      "filed_at": "2026-12-07 01:34:57",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:36:17"
     }
    ]
   },
@@ -16098,7 +16098,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:34:56",
    "last_report": "2026-12-07 01:34:56",
    "messages": [
@@ -16111,12 +16111,36 @@
      "message_id": "1579310179357302886",
      "jump_url": "https://discord.com/channels/1551200149248671824/1579254705597583451/1579310179357302886",
      "filed_at": "2026-12-07 01:34:56",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:36:15"
+    }
+   ]
+  },
+  "163644632452825088": {
+   "username": "u.____u",
+   "display_name": "u.____u",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 01:35:53",
+   "last_report": "2026-12-07 01:35:53",
+   "messages": [
+    {
+     "report_id": "1579310448321372225",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot newfag burger",
+     "message_id": "1579310315445948610",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579310315445948610",
+     "filed_at": "2026-12-07 01:35:53",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:36:15"
     }
    ]
   }
  },
- "count": 74,
- "updated_at": "2026-12-07 01:35:40"
+ "count": 75,
+ "updated_at": "2026-12-07 01:37:16"
 }

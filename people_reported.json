@@ -14585,10 +14585,10 @@
    "display_name": "Bosh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": "assets\\people\\b0sh\\pfp.png",
-   "reports": 5,
-   "status": "filed",
+   "reports": 6,
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:07:47",
-   "last_report": "2026-12-07 05:37:05",
+   "last_report": "2026-12-07 05:37:46",
    "messages": [
     {
      "report_id": "1579273177111208007",
@@ -14647,8 +14647,20 @@
      "message_id": "1579371133374038026",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579371133374038026",
      "filed_at": "2026-12-07 05:37:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:38:02"
+    },
+    {
+     "report_id": "1579371320523751426",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga fuck u",
+     "message_id": "1579371309178032220",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579371309178032220",
+     "filed_at": "2026-12-07 05:37:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:38:01"
     }
    ]
   },
@@ -23298,7 +23310,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1555203456946671626/e566491a09d6fd28193c800b3cccf183.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 05:33:06",
    "last_report": "2026-12-07 05:34:48",
    "messages": [
@@ -23323,8 +23335,8 @@
      "message_id": "1579370534993531045",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370534993531045",
      "filed_at": "2026-12-07 05:34:48",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:35:59"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:38:03"
     }
    ]
   },
@@ -23333,10 +23345,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 05:36:33",
+   "last_report": "2026-12-07 05:38:38",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23371,6 +23383,42 @@
      "message_id": "1579371004529217598",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371004529217598",
      "filed_at": "2026-12-07 05:36:33",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:38:03"
+    },
+    {
+     "report_id": "1579371245697372273",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "European aristocrat tuberculosis survivor looking ass nigga",
+     "message_id": "1579371240811012188",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371240811012188",
+     "filed_at": "2026-12-07 05:37:29",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:38:03"
+    },
+    {
+     "report_id": "1579371351054229536",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nocturnal organisms looking ass nigga",
+     "message_id": "1579371344624230435",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371344624230435",
+     "filed_at": "2026-12-07 05:37:54",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:38:02"
+    },
+    {
+     "report_id": "1579371536014381119",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Ghost w nicotine addiction looking ass nigga",
+     "message_id": "1579371527781220454",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371527781220454",
+     "filed_at": "2026-12-07 05:38:38",
      "status": "filed",
      "responded_at": null
     }
@@ -23381,10 +23429,10 @@
    "display_name": "b",
    "avatar_url": "https://cdn.discordapp.com/guilds/1337095566550896663/users/1555006606767431715/avatars/213d0255cf9ca4272bfeb4623f13d246.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:34:04",
-   "last_report": "2026-12-07 05:35:51",
+   "last_report": "2026-12-07 05:38:21",
    "messages": [
     {
      "report_id": "1579370388587024487",
@@ -23407,8 +23455,20 @@
      "message_id": "1579370831275106336",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579370831275106336",
      "filed_at": "2026-12-07 05:35:51",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:35:57"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:38:01"
+    },
+    {
+     "report_id": "1579371464535314454",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_coppa",
+     "content": "<@1499952680670593064> there's a 7 year old talking like u",
+     "message_id": "1579371458377810062",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579371458377810062",
+     "filed_at": "2026-12-07 05:38:21",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23418,7 +23478,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1545086111414493347/928bf20b79f3cd45868f64d22f2f1e4d.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 05:34:44",
    "last_report": "2026-12-07 05:34:44",
    "messages": [
@@ -23431,12 +23491,36 @@
      "message_id": "1579370530056970284",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579370530056970284",
      "filed_at": "2026-12-07 05:34:44",
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:38:03"
+    }
+   ]
+  },
+  "1484345626601721952": {
+   "username": "1o1o1o1o1o1o1o",
+   "display_name": "Foot massage",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1484345626601721952/7fe5faec11c0fcbc336861637efc550c.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:37:48",
+   "last_report": "2026-12-07 05:37:48",
+   "messages": [
+    {
+     "report_id": "1579371328652189809",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga",
+     "message_id": "1579371323358969948",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371323358969948",
+     "filed_at": "2026-12-07 05:37:48",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 05:35:59"
+     "responded_at": "2026-12-07 05:38:02"
     }
    ]
   }
  },
- "count": 201,
- "updated_at": "2026-12-07 05:37:10"
+ "count": 202,
+ "updated_at": "2026-12-07 05:38:47"
 }

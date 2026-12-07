@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 14:06:28",
+ "updated_at": "2026-12-07 14:08:05",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -584,7 +584,7 @@
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
    "member_count": 52042,
-   "reports": 91,
+   "reports": 92,
    "channels": {
     "1543342679377838110": {
      "name": "applications",
@@ -864,7 +864,7 @@
     "1513347498708701206": {
      "name": "﹕chat",
      "type": "text",
-     "reports": 91
+     "reports": 92
     },
     "1446581419710218471": {
      "name": "﹕levels",
@@ -936,27 +936,12 @@
      "type": "category",
      "reports": 0
     },
-    "1579365268302336072": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1579394886589747290": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
     },
-    "1579395145500065832": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1579397771125981205": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579397984356016210": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
@@ -967,11 +952,6 @@
      "reports": 0
     },
     "1579487680348029048": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
-    "1579490776658747443": {
      "name": "___hidden___",
      "type": "text",
      "reports": 0
@@ -2084,7 +2064,7 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1349,
+   "member_count": 1350,
    "reports": 23,
    "channels": {
     "1569405604487897108": {
@@ -2766,6 +2746,11 @@
     "1579497770925170720": {
      "name": "・news",
      "type": "text",
+     "reports": 0
+    },
+    "1579499574530150472": {
+     "name": "bite me's channel",
+     "type": "voice",
      "reports": 0
     }
    }

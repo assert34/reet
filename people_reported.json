@@ -32789,10 +32789,10 @@
    "display_name": "¿",
    "avatar_url": "https://cdn.discordapp.com/avatars/1566548598790033478/a0ee364316a99012b34ba85bb68044cf.png?size=1024",
    "pfp": null,
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:36:43",
-   "last_report": "2026-12-07 14:13:41",
+   "last_report": "2026-12-07 14:17:25",
    "messages": [
     {
      "report_id": "1579476752873431111",
@@ -32853,6 +32853,18 @@
      "filed_at": "2026-12-07 14:13:41",
      "status": "rejected",
      "responded_at": "2026-12-07 14:15:48"
+    },
+    {
+     "report_id": "1579502095046934650",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ILL SPIT ON GREECE NIGGA",
+     "message_id": "1579502059814780961",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579502059814780961",
+     "filed_at": "2026-12-07 14:17:25",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -34847,8 +34859,56 @@
      "responded_at": "2026-12-07 14:15:49"
     }
    ]
+  },
+  "1578922432369004647": {
+   "username": "makinmattersworse",
+   "display_name": "heroin",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578922432369004647/024ef55ecf40dcc6336c790b97a31f42.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 14:16:11",
+   "last_report": "2026-12-07 14:16:11",
+   "messages": [
+    {
+     "report_id": "1579501784202870937",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "makes u look like more of a loser",
+     "message_id": "1579501778720788656",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579501778720788656",
+     "filed_at": "2026-12-07 14:16:11",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1506366098055102676": {
+   "username": "sizzurpdeal",
+   "display_name": "dubai toilet paper",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1506366098055102676/daa787d9213377130181d47225d9d293.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 14:17:02",
+   "last_report": "2026-12-07 14:17:02",
+   "messages": [
+    {
+     "report_id": "1579501996304633976",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "because blah blah cuck",
+     "message_id": "1579501983386312858",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579501983386312858",
+     "filed_at": "2026-12-07 14:17:02",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 367,
- "updated_at": "2026-12-07 14:16:06"
+ "count": 369,
+ "updated_at": "2026-12-07 14:17:43"
 }

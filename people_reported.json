@@ -21737,10 +21737,10 @@
    "display_name": "how things used to be",
    "avatar_url": "https://cdn.discordapp.com/avatars/917935821984792617/55a145ebe510ae92a0fe739d2e9b50e2.png?size=1024",
    "pfp": null,
-   "reports": 5,
-   "status": "acknowledged",
+   "reports": 6,
+   "status": "filed",
    "first_report": "2026-12-07 03:32:48",
-   "last_report": "2026-12-07 08:06:39",
+   "last_report": "2026-12-07 08:10:15",
    "messages": [
     {
      "report_id": "1579339868004163686",
@@ -21799,8 +21799,20 @@
      "message_id": "1579408778779037832",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579408778779037832",
      "filed_at": "2026-12-07 08:06:39",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:07:44"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:09:48"
+    },
+    {
+     "report_id": "1579409692327678095",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "why this nigga so mad i dont want himm omfg",
+     "message_id": "1579409685331845262",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579409685331845262",
+     "filed_at": "2026-12-07 08:10:15",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28397,10 +28409,10 @@
    "display_name": "1ax",
    "avatar_url": "https://cdn.discordapp.com/avatars/1550201409973002359/21867d748c4621ca96c446686a97678b.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 08:04:40",
-   "last_report": "2026-12-07 08:04:40",
+   "last_report": "2026-12-07 08:09:58",
    "messages": [
     {
      "report_id": "1579408286074282026",
@@ -28413,6 +28425,18 @@
      "filed_at": "2026-12-07 08:04:40",
      "status": "rejected",
      "responded_at": "2026-12-07 08:07:45"
+    },
+    {
+     "report_id": "1579409620374651004",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "shut the fuck up you hideous slut",
+     "message_id": "1579409614007439452",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579409614007439452",
+     "filed_at": "2026-12-07 08:09:58",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28422,7 +28446,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1123229867501174845/c358bba14a8725f449fcc5a5bb5c0d02.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 08:07:37",
    "last_report": "2026-12-07 08:07:37",
    "messages": [
@@ -28435,8 +28459,8 @@
      "message_id": "1579409023030136834",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579409023030136834",
      "filed_at": "2026-12-07 08:07:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:07:43"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:09:48"
     }
    ]
   },
@@ -28446,7 +28470,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/987468290127429632/8893b607b2597735cc1d5188fddf6d68.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 08:09:22",
    "last_report": "2026-12-07 08:09:22",
    "messages": [
@@ -28459,12 +28483,12 @@
      "message_id": "1579409463343980646",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579409463343980646",
      "filed_at": "2026-12-07 08:09:22",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:09:47"
     }
    ]
   }
  },
  "count": 263,
- "updated_at": "2026-12-07 08:09:40"
+ "updated_at": "2026-12-07 08:11:17"
 }

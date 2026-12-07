@@ -15389,10 +15389,10 @@
    "display_name": "awake",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": "assets\\people\\79784773733792\\pfp.png",
-   "reports": 10,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:09:22",
-   "last_report": "2026-12-07 08:43:34",
+   "last_report": "2026-12-07 11:47:01",
    "messages": [
     {
      "report_id": "1579273578153779270",
@@ -15513,6 +15513,18 @@
      "filed_at": "2026-12-07 08:43:34",
      "status": "rejected",
      "responded_at": "2026-12-07 08:46:55"
+    },
+    {
+     "report_id": "1579464244062326824",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Faggot",
+     "message_id": "1579464239566037048",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579464239566037048",
+     "filed_at": "2026-12-07 11:47:01",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -18390,7 +18402,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1525408281881743384/c5270897c033c4520de655e20e70e1f6.png?size=1024",
    "pfp": "assets/people/bite14/pfp.png",
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:39:32",
    "last_report": "2026-12-07 11:45:04",
    "messages": [
@@ -18415,8 +18427,8 @@
      "message_id": "1579463745124573226",
      "jump_url": "https://discord.com/channels/1551200149248671824/1579389755328692284/1579463745124573226",
      "filed_at": "2026-12-07 11:45:04",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:46:56"
     }
    ]
   },
@@ -31598,5 +31610,5 @@
   }
  },
  "count": 317,
- "updated_at": "2026-12-07 11:46:27"
+ "updated_at": "2026-12-07 11:48:03"
 }

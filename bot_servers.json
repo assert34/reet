@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 08:25:51",
+ "updated_at": "2026-12-07 08:27:27",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -1026,8 +1026,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41379,
-   "reports": 548,
+   "member_count": 41380,
+   "reports": 551,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1182,7 +1182,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 548
+     "reports": 551
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1476,6 +1476,11 @@
     },
     "1579339077403283496": {
      "name": "antlbrow's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579414008232943726": {
+     "name": "fantas1zee's channel",
      "type": "voice",
      "reports": 0
     }
@@ -2656,7 +2661,7 @@
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
    "member_count": 1102,
-   "reports": 95,
+   "reports": 96,
    "channels": {
     "1566579501494837258": {
      "name": "___hidden___",
@@ -2783,11 +2788,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579351463598096486": {
-     "name": "・msg",
-     "type": "text",
-     "reports": 57
-    },
     "1579383347644342324": {
      "name": ";'s channel",
      "type": "voice",
@@ -2796,6 +2796,11 @@
     "1579391879064064070": {
      "name": "waoaow's channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1579413889043664906": {
+     "name": "・msg",
+     "type": "text",
      "reports": 0
     }
    }

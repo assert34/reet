@@ -13241,10 +13241,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 87,
+   "reports": 88,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 10:40:13",
+   "last_report": "2026-12-07 11:29:59",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14289,6 +14289,18 @@
      "filed_at": "2026-12-07 10:40:13",
      "status": "rejected",
      "responded_at": "2026-12-07 10:43:08"
+    },
+    {
+     "report_id": "1579459955965304913",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "threatening_behavior",
+     "content": "i will rape ur mother",
+     "message_id": "1579459931038552068",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579459931038552068",
+     "filed_at": "2026-12-07 11:29:59",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -31430,5 +31442,5 @@
   }
  },
  "count": 313,
- "updated_at": "2026-12-07 11:28:49"
+ "updated_at": "2026-12-07 11:30:25"
 }

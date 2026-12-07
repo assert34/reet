@@ -18319,8 +18319,8 @@
      "message_id": "1579333252697825331",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579333252697825331",
      "filed_at": "2026-12-07 03:06:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:07:20"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:09:33"
     }
    ]
   },
@@ -18582,7 +18582,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1562941834571812937/dff46d4b7d989d93e72bb97cb2a40083.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 03:06:18",
    "last_report": "2026-12-07 03:06:18",
    "messages": [
@@ -18595,8 +18595,8 @@
      "message_id": "1579333196019929220",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579333196019929220",
      "filed_at": "2026-12-07 03:06:18",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:07:20"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:09:33"
     }
    ]
   },
@@ -18606,7 +18606,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1197463508225380415/7e88b4f90107a8ff97d50c89fc83575b.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 03:06:42",
    "last_report": "2026-12-07 03:06:42",
    "messages": [
@@ -18619,8 +18619,8 @@
      "message_id": "1579333295634653328",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579333295634653328",
      "filed_at": "2026-12-07 03:06:42",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:07:22"
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:09:33"
     }
    ]
   },
@@ -18630,7 +18630,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 03:08:10",
    "last_report": "2026-12-07 03:08:10",
    "messages": [
@@ -18643,12 +18643,12 @@
      "message_id": "1579333664406249603",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579333664406249603",
      "filed_at": "2026-12-07 03:08:10",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:09:33"
     }
    ]
   }
  },
  "count": 127,
- "updated_at": "2026-12-07 03:08:31"
+ "updated_at": "2026-12-07 03:10:08"
 }

@@ -3857,10 +3857,10 @@
    "display_name": "hellure",
    "avatar_url": "https://cdn.discordapp.com/avatars/1569000408762814656/51cf76e95200b9e5cbbc662aa371004b.png?size=1024",
    "pfp": "assets\\people\\qwfsu\\pfp.png",
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-06 19:11:52",
-   "last_report": "2026-12-06 19:11:52",
+   "last_report": "2026-12-07 11:09:01",
    "messages": [
     {
      "report_id": "1579183609368027177",
@@ -3873,6 +3873,18 @@
      "filed_at": "2026-12-06 19:11:52",
      "status": "rejected",
      "responded_at": "2026-12-06 19:14:06"
+    },
+    {
+     "report_id": "1579454684198871201",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Spazzing",
+     "message_id": "1579454679065169921",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454679065169921",
+     "filed_at": "2026-12-07 11:09:01",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30485,10 +30497,10 @@
    "display_name": "Fkn Up A Check",
    "avatar_url": "https://cdn.discordapp.com/avatars/1551033499903852657/bb6c13388dba5b7ce2115a87f8a724ae.png?size=1024",
    "pfp": null,
-   "reports": 9,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:45:30",
-   "last_report": "2026-12-07 11:04:21",
+   "last_report": "2026-12-07 11:08:44",
    "messages": [
     {
      "report_id": "1579448765906165831",
@@ -30597,6 +30609,30 @@
      "filed_at": "2026-12-07 11:04:21",
      "status": "acknowledged",
      "responded_at": "2026-12-07 11:05:51"
+    },
+    {
+     "report_id": "1579454491667857438",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "lowtier com ass nigga",
+     "message_id": "1579454486273986665",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454486273986665",
+     "filed_at": "2026-12-07 11:08:16",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579454608164659234",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "lana u sound retarded",
+     "message_id": "1579454602997399573",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454602997399573",
+     "filed_at": "2026-12-07 11:08:44",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30914,5 +30950,5 @@
   }
  },
  "count": 304,
- "updated_at": "2026-12-07 11:07:54"
+ "updated_at": "2026-12-07 11:09:30"
 }

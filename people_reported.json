@@ -14585,10 +14585,10 @@
    "display_name": "Bosh",
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": "assets\\people\\b0sh\\pfp.png",
-   "reports": 18,
+   "reports": 19,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:47",
-   "last_report": "2026-12-07 06:58:41",
+   "last_report": "2026-12-07 07:05:19",
    "messages": [
     {
      "report_id": "1579273177111208007",
@@ -14805,6 +14805,18 @@
      "filed_at": "2026-12-07 06:58:41",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:00:45"
+    },
+    {
+     "report_id": "1579393351399252039",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga i didn’t mention ur name i just sent ur ugly ass fave",
+     "message_id": "1579393341219545111",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393341219545111",
+     "filed_at": "2026-12-07 07:05:19",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16831,8 +16843,8 @@
      "message_id": "1579392634168803499",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579392634168803499",
      "filed_at": "2026-12-07 07:02:31",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:02:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:04:55"
     },
     {
      "report_id": "1579392753241030748",
@@ -16843,8 +16855,8 @@
      "message_id": "1579392743132762194",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579392743132762194",
      "filed_at": "2026-12-07 07:02:56",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:04:57"
     },
     {
      "report_id": "1579392838121033738",
@@ -16855,8 +16867,8 @@
      "message_id": "1579392828503498765",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579392828503498765",
      "filed_at": "2026-12-07 07:03:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:04:56"
     }
    ]
   },
@@ -18377,10 +18389,10 @@
    "display_name": "huge",
    "avatar_url": "https://cdn.discordapp.com/avatars/419082723504947200/baa8187f57979991d38812e415d41191.png?size=1024",
    "pfp": "assets/people/kurayei/pfp.png",
-   "reports": 21,
+   "reports": 24,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:03:37",
-   "last_report": "2026-12-07 07:03:26",
+   "last_report": "2026-12-07 07:04:59",
    "messages": [
     {
      "report_id": "1579317425197944892",
@@ -18631,6 +18643,42 @@
      "message_id": "1579392873227620413",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579392873227620413",
      "filed_at": "2026-12-07 07:03:26",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579393202178363515",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga shes tired of you stop talking about her",
+     "message_id": "1579393190585172108",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393190585172108",
+     "filed_at": "2026-12-07 07:04:43",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:04:54"
+    },
+    {
+     "report_id": "1579393219022815373",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga she said shes tired of you",
+     "message_id": "1579393209463869510",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393209463869510",
+     "filed_at": "2026-12-07 07:04:47",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:04:54"
+    },
+    {
+     "report_id": "1579393269299675259",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga im supportive",
+     "message_id": "1579393259543728269",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393259543728269",
+     "filed_at": "2026-12-07 07:04:59",
      "status": "filed",
      "responded_at": null
     }
@@ -19279,8 +19327,8 @@
      "message_id": "1579392772249493526",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579392772249493526",
      "filed_at": "2026-12-07 07:03:02",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:04:58"
     }
    ]
   },
@@ -25999,8 +26047,8 @@
      "message_id": "1579392423463878686",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579392423463878686",
      "filed_at": "2026-12-07 07:01:53",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:02:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:04:56"
     }
    ]
   },
@@ -26034,7 +26082,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1163436988293193788/ebb070f0bb6fe77d2549810c9a2ed0a2.png?size=1024",
    "pfp": null,
    "reports": 3,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 07:00:00",
    "last_report": "2026-12-07 07:02:43",
    "messages": [
@@ -26071,8 +26119,8 @@
      "message_id": "1579392668889518231",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579392668889518231",
      "filed_at": "2026-12-07 07:02:43",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:02:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:04:57"
     }
    ]
   },
@@ -26123,8 +26171,80 @@
      "responded_at": "2026-12-07 07:02:50"
     }
    ]
+  },
+  "1530324925653717104": {
+   "username": "rape5",
+   "display_name": "rape5",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1530324925653717104/a9ad3c8028a18a9f7825fc7f68fe97fe.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 07:04:06",
+   "last_report": "2026-12-07 07:04:06",
+   "messages": [
+    {
+     "report_id": "1579393046838116372",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "threatening_behavior",
+     "content": "come suck my dick",
+     "message_id": "1579393042287304819",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579393042287304819",
+     "filed_at": "2026-12-07 07:04:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:04:55"
+    }
+   ]
+  },
+  "208290287431188480": {
+   "username": "lifflest",
+   "display_name": "ٴٴ",
+   "avatar_url": "https://cdn.discordapp.com/avatars/208290287431188480/a4686a35e8d6ac470510266e5cd5472e.png?size=1024",
+   "pfp": null,
+   "reports": 3,
+   "status": "filed",
+   "first_report": "2026-12-07 07:04:16",
+   "last_report": "2026-12-07 07:05:32",
+   "messages": [
+    {
+     "report_id": "1579393086780477510",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "like nigga im tired of you",
+     "message_id": "1579393082619600999",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393082619600999",
+     "filed_at": "2026-12-07 07:04:16",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579393378322489447",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga why",
+     "message_id": "1579393369979883561",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393369979883561",
+     "filed_at": "2026-12-07 07:05:25",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579393405077688332",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "whats your goddamn problem fag",
+     "message_id": "1579393395934232688",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393395934232688",
+     "filed_at": "2026-12-07 07:05:32",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 237,
- "updated_at": "2026-12-07 07:03:57"
+ "count": 239,
+ "updated_at": "2026-12-07 07:05:33"
 }

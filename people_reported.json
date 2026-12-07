@@ -19579,8 +19579,8 @@
      "message_id": "1579415565137616917",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579415565137616917",
      "filed_at": "2026-12-07 08:33:40",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:34:30"
     }
    ]
   },
@@ -28943,8 +28943,32 @@
      "responded_at": "2026-12-07 08:30:26"
     }
    ]
+  },
+  "1352601364815155281": {
+   "username": "ulsblakk",
+   "display_name": "uls",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1352601364815155281/64226d87a01b08afa147aec4e4e584e8.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 08:33:52",
+   "last_report": "2026-12-07 08:33:52",
+   "messages": [
+    {
+     "report_id": "1579415630963277844",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_icaam",
+     "content": "tell him to ageplay with me pls",
+     "message_id": "1579415619114115093",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579415619114115093",
+     "filed_at": "2026-12-07 08:33:52",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:34:30"
+    }
+   ]
   }
  },
- "count": 271,
- "updated_at": "2026-12-07 08:33:49"
+ "count": 272,
+ "updated_at": "2026-12-07 08:35:26"
 }

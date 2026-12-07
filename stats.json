@@ -47,9 +47,9 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "assets/hood_customs/pfp.png",
-   "reports": 203,
+   "reports": 204,
    "statuses": {
-    "pending": 2,
+    "pending": 3,
     "actioned": 3,
     "closed": 169,
     "received": 193
@@ -57,22 +57,22 @@
    "channels": {
     "1572699396192210995": {
      "name": "text",
-     "reports": 203,
+     "reports": 204,
      "statuses": {
-      "pending": 2,
+      "pending": 3,
       "actioned": 3,
       "closed": 169,
       "received": 193
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 125,
-      "sub_other_threats": 32,
+      "sub_other_threats": 33,
       "threatening_behavior": 32,
       "sub_csam": 10,
       "sub_illicit_goods": 2,
       "sub_coppa": 2
      },
-     "last_report": "2026-12-07 02:12:11"
+     "last_report": "2026-12-07 02:12:28"
     }
    }
   },
@@ -162,14 +162,29 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "assets/strongest/pfp.png",
-   "reports": 0,
+   "reports": 1,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 0,
     "received": 0
    },
-   "channels": {}
+   "channels": {
+    "1579268931657539749": {
+     "name": "・txt",
+     "reports": 1,
+     "statuses": {
+      "pending": 1,
+      "actioned": 0,
+      "closed": 0,
+      "received": 0
+     },
+     "reasons": {
+      "sub_other_threats": 1
+     },
+     "last_report": "2026-12-07 02:13:55"
+    }
+   }
   },
   "1565841598405939303": {
    "name": "/ways 1k",
@@ -731,30 +746,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579208700495925286",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:51:35",
-   "status": "received",
-   "responded_at": "2026-12-06 20:53:58"
-  },
-  {
-   "id": "1579208713078702141",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:51:38",
-   "status": "closed",
-   "responded_at": "2026-12-06 21:15:39"
-  },
   {
    "id": "1579208728098377879",
    "server_id": "dm",
@@ -12730,26 +12721,50 @@
    "filed_at": "2026-12-07 02:12:11",
    "status": "pending",
    "responded_at": null
+  },
+  {
+   "id": "1579319653422080091",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 02:12:28",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579320017101525133",
+   "server_id": "1563563840619286610",
+   "server": "/strongest",
+   "channel_id": "1579268931657539749",
+   "channel": "・txt",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 02:13:55",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 142798,
- "violations_found": 6789,
- "reports_queued": 6789,
- "reports_filed": 4046,
+ "messages_analyzed": 142953,
+ "violations_found": 6790,
+ "reports_queued": 6790,
+ "reports_filed": 4048,
  "reports_failed": 18,
- "last_report_time": "2026-12-07 02:12:11",
+ "last_report_time": "2026-12-07 02:13:55",
  "outcome_actioned": 303,
  "outcome_closed": 1584,
  "outcome_received": 2221,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 02:12:26",
+ "saved_at": "2026-12-07 02:14:02",
  "summary": {
-  "filed": 4046,
+  "filed": 4048,
   "accepted": 303,
   "denied": 1584,
   "failed": 18,
-  "pending": 2141,
+  "pending": 2143,
   "accept_rate": 7.49,
-  "markdown": "## Reporter\n4,046 filed\n303 accepted · 1,584 denied · 18 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,048 filed\n303 accepted · 1,584 denied · 18 failed\n-# 7% accepted"
  }
 }

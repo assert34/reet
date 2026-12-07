@@ -15941,10 +15941,10 @@
    "display_name": "GeoSINT",
    "avatar_url": "https://cdn.discordapp.com/avatars/1578943394187837553/6db704f55a70cc3fcbfaea2bd21b1146.png?size=1024",
    "pfp": "assets/people/imaproinroblox/pfp.png",
-   "reports": 4,
+   "reports": 5,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:19:32",
-   "last_report": "2026-12-07 01:45:07",
+   "last_report": "2026-12-07 01:53:14",
    "messages": [
     {
      "report_id": "1579291236890575001",
@@ -15993,6 +15993,18 @@
      "filed_at": "2026-12-07 01:45:07",
      "status": "acknowledged",
      "responded_at": "2026-12-07 01:47:12"
+    },
+    {
+     "report_id": "1579314814097035284",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_other_threats",
+     "content": "yo cuck boy",
+     "message_id": "1579314784267145226",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579314784267145226",
+     "filed_at": "2026-12-07 01:53:14",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16205,10 +16217,10 @@
    "display_name": "traces",
    "avatar_url": "https://cdn.discordapp.com/avatars/1112123543849812029/50f8c83f0790ea6ffadf54b474045f5e.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:37:44",
-   "last_report": "2026-12-07 01:51:21",
+   "last_report": "2026-12-07 01:52:29",
    "messages": [
     {
      "report_id": "1579310912895197294",
@@ -16293,6 +16305,18 @@
      "filed_at": "2026-12-07 01:51:21",
      "status": "acknowledged",
      "responded_at": "2026-12-07 01:51:37"
+    },
+    {
+     "report_id": "1579314623956525086",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Iangl u retarded",
+     "message_id": "1579314615496478884",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579314615496478884",
+     "filed_at": "2026-12-07 01:52:29",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16646,5 +16670,5 @@
   }
  },
  "count": 86,
- "updated_at": "2026-12-07 01:51:40"
+ "updated_at": "2026-12-07 01:53:16"
 }

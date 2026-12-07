@@ -15546,7 +15546,7 @@
    "avatar_url": "https://cdn.discordapp.com/guilds/1391707789830918154/users/1507862307328491682/avatars/e1a40ffb27140efe109713ae3f4834f1.png?size=1024",
    "pfp": "assets/people/loverzay/pfp.png",
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:05:15",
    "last_report": "2026-12-07 02:31:38",
    "messages": [
@@ -15571,8 +15571,8 @@
      "message_id": "1579324467253870603",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324467253870603",
      "filed_at": "2026-12-07 02:31:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:31:54"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:34:07"
     }
    ]
   },
@@ -17971,8 +17971,8 @@
      "message_id": "1579324311724888175",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324311724888175",
      "filed_at": "2026-12-07 02:31:02",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:31:54"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:34:07"
     }
    ]
   },
@@ -18006,7 +18006,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1484256832464617752/8bb1b615045740586d12abec272a413b.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:32:10",
    "last_report": "2026-12-07 02:32:11",
    "messages": [
@@ -18019,8 +18019,8 @@
      "message_id": "1579324551026708514",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579324551026708514",
      "filed_at": "2026-12-07 02:32:10",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:34:11"
     },
     {
      "report_id": "1579324616801787995",
@@ -18031,12 +18031,36 @@
      "message_id": "1579324571318747247",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579324571318747247",
      "filed_at": "2026-12-07 02:32:11",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:34:09"
+    }
+   ]
+  },
+  "1535418463764615199": {
+   "username": "kariarae",
+   "display_name": "🈲",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1535418463764615199/f07c9abd2dba64e3ccc791efed8bbd70.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:33:37",
+   "last_report": "2026-12-07 02:33:37",
+   "messages": [
+    {
+     "report_id": "1579324976052436992",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "do i sound like a faggot",
+     "message_id": "1579324964820099135",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324964820099135",
+     "filed_at": "2026-12-07 02:33:37",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:34:07"
     }
    ]
   }
  },
- "count": 114,
- "updated_at": "2026-12-07 02:33:16"
+ "count": 115,
+ "updated_at": "2026-12-07 02:34:52"
 }

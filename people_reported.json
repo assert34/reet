@@ -15545,10 +15545,10 @@
    "display_name": "zay",
    "avatar_url": "https://cdn.discordapp.com/guilds/1391707789830918154/users/1507862307328491682/avatars/e1a40ffb27140efe109713ae3f4834f1.png?size=1024",
    "pfp": "assets/people/loverzay/pfp.png",
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 02:05:15",
-   "last_report": "2026-12-07 02:05:15",
+   "last_report": "2026-12-07 02:31:38",
    "messages": [
     {
      "report_id": "1579287640677548213",
@@ -15561,6 +15561,18 @@
      "filed_at": "2026-12-07 02:05:15",
      "status": "rejected",
      "responded_at": "2026-12-07 02:07:47"
+    },
+    {
+     "report_id": "1579324477630713989",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "send a vm or smth (not in a weird way) it be too many faggots here",
+     "message_id": "1579324467253870603",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324467253870603",
+     "filed_at": "2026-12-07 02:31:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -17921,10 +17933,10 @@
    "display_name": "chinoooooooooo",
    "avatar_url": "https://cdn.discordapp.com/avatars/1441380160728207532/6ea8f1434fff7075be061fe42dff16d5.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:29:16",
-   "last_report": "2026-12-07 02:30:03",
+   "last_report": "2026-12-07 02:31:02",
    "messages": [
     {
      "report_id": "1579323881079181395",
@@ -17947,6 +17959,18 @@
      "message_id": "1579324065863172250",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324065863172250",
      "filed_at": "2026-12-07 02:30:03",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579324324052074567",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "alr bro ignore this nigga",
+     "message_id": "1579324311724888175",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579324311724888175",
+     "filed_at": "2026-12-07 02:31:02",
      "status": "filed",
      "responded_at": null
     }
@@ -17978,5 +18002,5 @@
   }
  },
  "count": 113,
- "updated_at": "2026-12-07 02:30:04"
+ "updated_at": "2026-12-07 02:31:40"
 }

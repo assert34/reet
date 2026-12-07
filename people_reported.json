@@ -15509,10 +15509,10 @@
    "display_name": "awake",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": "assets\\people\\79784773733792\\pfp.png",
-   "reports": 11,
+   "reports": 13,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:09:22",
-   "last_report": "2026-12-07 11:47:01",
+   "last_report": "2026-12-07 15:24:54",
    "messages": [
     {
      "report_id": "1579273578153779270",
@@ -15645,6 +15645,30 @@
      "filed_at": "2026-12-07 11:47:01",
      "status": "acknowledged",
      "responded_at": "2026-12-07 11:48:58"
+    },
+    {
+     "report_id": "1579519065951707218",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga i am asking for my science question nigga",
+     "message_id": "1579519060729667595",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579519060729667595",
+     "filed_at": "2026-12-07 15:24:51",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579519076387004567",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_self_harm_encouragement",
+     "content": "kys",
+     "message_id": "1579519067998658734",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579519067998658734",
+     "filed_at": "2026-12-07 15:24:54",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -24797,10 +24821,10 @@
    "display_name": "crime",
    "avatar_url": "https://cdn.discordapp.com/avatars/1565474898275475688/0819af37ae8d76880443d1fbdd684ff3.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 8,
    "status": "suspended",
    "first_report": "2026-12-07 04:32:58",
-   "last_report": "2026-12-07 14:30:41",
+   "last_report": "2026-12-07 15:25:08",
    "messages": [
     {
      "report_id": "1579355012797308962",
@@ -24885,6 +24909,18 @@
      "filed_at": "2026-12-07 14:30:41",
      "status": "acknowledged",
      "responded_at": "2026-12-07 14:32:13"
+    },
+    {
+     "report_id": "1579519132888469524",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga said school",
+     "message_id": "1579519105097146463",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579519105097146463",
+     "filed_at": "2026-12-07 15:25:08",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -36110,5 +36146,5 @@
   }
  },
  "count": 390,
- "updated_at": "2026-12-07 15:23:50"
+ "updated_at": "2026-12-07 15:25:27"
 }

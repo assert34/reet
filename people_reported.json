@@ -3858,7 +3858,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1569000408762814656/51cf76e95200b9e5cbbc662aa371004b.png?size=1024",
    "pfp": "assets\\people\\qwfsu\\pfp.png",
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-06 19:11:52",
    "last_report": "2026-12-07 11:09:01",
    "messages": [
@@ -3883,8 +3883,8 @@
      "message_id": "1579454679065169921",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454679065169921",
      "filed_at": "2026-12-07 11:09:01",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:09:57"
     }
    ]
   },
@@ -27567,12 +27567,12 @@
   "1480249285483303045": {
    "username": "sdhjmzhmk",
    "display_name": "~_~",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1480249285483303045/0ce0d75d3e57ab3ee725ad4e6b950c46.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1480249285483303045/25b68f22e39b943b3435c2cea0ad19dc.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 06:37:52",
-   "last_report": "2026-12-07 06:37:52",
+   "last_report": "2026-12-07 11:09:32",
    "messages": [
     {
      "report_id": "1579386441564299274",
@@ -27585,6 +27585,18 @@
      "filed_at": "2026-12-07 06:37:52",
      "status": "rejected",
      "responded_at": "2026-12-07 06:40:10"
+    },
+    {
+     "report_id": "1579454809856024587",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "aisha doesnt know u retard",
+     "message_id": "1579454805217382521",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454805217382521",
+     "filed_at": "2026-12-07 11:09:32",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:09:56"
     }
    ]
   },
@@ -30619,8 +30631,8 @@
      "message_id": "1579454486273986665",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454486273986665",
      "filed_at": "2026-12-07 11:08:16",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:09:58"
     },
     {
      "report_id": "1579454608164659234",
@@ -30631,8 +30643,8 @@
      "message_id": "1579454602997399573",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454602997399573",
      "filed_at": "2026-12-07 11:08:44",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:09:57"
     }
    ]
   },
@@ -30947,8 +30959,56 @@
      "responded_at": "2026-12-07 10:57:38"
     }
    ]
+  },
+  "958087114489221140": {
+   "username": "whenitcouldjustbeustwo",
+   "display_name": "woke",
+   "avatar_url": "https://cdn.discordapp.com/avatars/958087114489221140/7e66299722445e8a517cfa9959bedaf6.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 11:09:51",
+   "last_report": "2026-12-07 11:09:51",
+   "messages": [
+    {
+     "report_id": "1579454890466607175",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas in this sever really be on my dick",
+     "message_id": "1579454880882495531",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579454880882495531",
+     "filed_at": "2026-12-07 11:09:51",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:09:55"
+    }
+   ]
+  },
+  "1533749853513846815": {
+   "username": "mrflim.flamg0aa.t",
+   "display_name": "EMOPRINCESS666",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 11:09:56",
+   "last_report": "2026-12-07 11:09:56",
+   "messages": [
+    {
+     "report_id": "1579454912079732798",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "idiot",
+     "message_id": "1579454887907958846",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579454887907958846",
+     "filed_at": "2026-12-07 11:09:56",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 304,
- "updated_at": "2026-12-07 11:09:30"
+ "count": 306,
+ "updated_at": "2026-12-07 11:11:06"
 }

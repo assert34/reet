@@ -15761,10 +15761,10 @@
    "display_name": "mariam",
    "avatar_url": "https://cdn.discordapp.com/guilds/1565841598405939303/users/1503073440993640670/avatars/fb497c60f87ebad3b50687ca15de8752.png?size=1024",
    "pfp": "assets/people/ppermanent/pfp.png",
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 02:14:43",
-   "last_report": "2026-12-07 02:14:43",
+   "last_report": "2026-12-07 01:46:25",
    "messages": [
     {
      "report_id": "1579290022199173180",
@@ -15777,6 +15777,18 @@
      "filed_at": "2026-12-07 02:14:43",
      "status": "rejected",
      "responded_at": "2026-12-07 02:17:27"
+    },
+    {
+     "report_id": "1579313095896207453",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_threats",
+     "content": "Idiot",
+     "message_id": "1579313090426830920",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579313090426830920",
+     "filed_at": "2026-12-07 01:46:25",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16445,10 +16457,10 @@
    "display_name": ";",
    "avatar_url": "https://cdn.discordapp.com/avatars/1539067459812986894/4f0b7aeae42dd5bc2525167e063c5bf4.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "filed",
    "first_report": "2026-12-07 01:41:46",
-   "last_report": "2026-12-07 01:45:14",
+   "last_report": "2026-12-07 01:45:37",
    "messages": [
     {
      "report_id": "1579311929342562415",
@@ -16471,6 +16483,18 @@
      "message_id": "1579312793616916534",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579312793616916534",
      "filed_at": "2026-12-07 01:45:14",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579312897044258929",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "this nigga bro",
+     "message_id": "1579312891088216195",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579312891088216195",
+     "filed_at": "2026-12-07 01:45:37",
      "status": "filed",
      "responded_at": null
     }
@@ -16526,5 +16550,5 @@
   }
  },
  "count": 85,
- "updated_at": "2026-12-07 01:45:16"
+ "updated_at": "2026-12-07 01:46:52"
 }

@@ -251,7 +251,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 10,
+    "closed": 11,
     "received": 11
    },
    "channels": {
@@ -261,7 +261,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 10,
+      "closed": 11,
       "received": 11
      },
      "reasons": {
@@ -276,10 +276,10 @@
    "icon": "assets/study_group/pfp.png",
    "reports": 111,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 0,
     "closed": 100,
-    "received": 107
+    "received": 108
    },
    "channels": {
     "1579252250084376707": {
@@ -364,10 +364,10 @@
      "name": "・msg",
      "reports": 15,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 13,
-      "received": 14
+      "received": 15
      },
      "reasons": {
       "sub_other_threats": 11,
@@ -12902,8 +12902,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:51:38",
-   "status": "received",
-   "responded_at": "2026-12-07 08:53:00"
+   "status": "closed",
+   "responded_at": "2026-12-07 08:55:06"
   },
   {
    "id": "1579420709812183050",
@@ -12914,28 +12914,28 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 08:54:01",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 08:55:06"
   }
  ],
- "messages_analyzed": 184067,
+ "messages_analyzed": 184155,
  "violations_found": 7632,
  "reports_queued": 7632,
  "reports_filed": 4944,
  "reports_failed": 54,
  "last_report_time": "2026-12-07 08:54:01",
  "outcome_actioned": 310,
- "outcome_closed": 2294,
- "outcome_received": 3065,
+ "outcome_closed": 2295,
+ "outcome_received": 3066,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 08:54:39",
+ "saved_at": "2026-12-07 08:56:15",
  "summary": {
   "filed": 4944,
   "accepted": 310,
-  "denied": 2294,
+  "denied": 2295,
   "failed": 54,
-  "pending": 2286,
+  "pending": 2285,
   "accept_rate": 6.27,
-  "markdown": "## Reporter\n4,944 filed\n310 accepted · 2,294 denied · 54 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n4,944 filed\n310 accepted · 2,295 denied · 54 failed\n-# 6% accepted"
  }
 }

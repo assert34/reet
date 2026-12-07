@@ -24571,8 +24571,8 @@
      "message_id": "1579520505881436181",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579520505881436181",
      "filed_at": "2026-12-07 15:30:41",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 15:31:54"
     }
    ]
   },
@@ -33269,10 +33269,10 @@
    "display_name": "i bully void on aba",
    "avatar_url": "https://cdn.discordapp.com/avatars/1546596388442210354/a1d2a5e83dfaaf5d3a4773c7856f1aaa.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:45:39",
-   "last_report": "2026-12-07 12:45:39",
+   "last_report": "2026-12-07 15:32:29",
    "messages": [
     {
      "report_id": "1579479000185831545",
@@ -33285,6 +33285,30 @@
      "filed_at": "2026-12-07 12:45:39",
      "status": "acknowledged",
      "responded_at": "2026-12-07 12:46:16"
+    },
+    {
+     "report_id": "1579520892818559166",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "bro ru really comparing that fodder eren to a god nigga",
+     "message_id": "1579520888234184857",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579520888234184857",
+     "filed_at": "2026-12-07 15:32:07",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579520986246684854",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "he sits on joints nigga",
+     "message_id": "1579520975505199136",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579516572509147167/1579520975505199136",
+     "filed_at": "2026-12-07 15:32:29",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -36269,10 +36293,10 @@
    "display_name": "⃟⃟⃟⃟⃟⃟⃟⃟⃟",
    "avatar_url": "https://cdn.discordapp.com/avatars/1198603244507775170/a9659425351ac008b5da8c5c88c9be1b.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 15:23:33",
-   "last_report": "2026-12-07 15:31:20",
+   "last_report": "2026-12-07 15:32:27",
    "messages": [
     {
      "report_id": "1579518736975794307",
@@ -36297,6 +36321,18 @@
      "filed_at": "2026-12-07 15:31:20",
      "status": "acknowledged",
      "responded_at": "2026-12-07 15:31:54"
+    },
+    {
+     "report_id": "1579520977233256590",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga",
+     "message_id": "1579520970597736600",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579520970597736600",
+     "filed_at": "2026-12-07 15:32:27",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -36371,8 +36407,32 @@
      "responded_at": "2026-12-07 15:31:49"
     }
    ]
+  },
+  "1398799120164196352": {
+   "username": "sippyycups.",
+   "display_name": "angel",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1398799120164196352/9587f5f85df8a24cb4b224d2c8faea8e.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 15:32:57",
+   "last_report": "2026-12-07 15:32:57",
+   "messages": [
+    {
+     "report_id": "1579521104173867098",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "She got taken to the hospital from how bad I beat her",
+     "message_id": "1579521076856102923",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579416030437179453/1579521076856102923",
+     "filed_at": "2026-12-07 15:32:57",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 393,
- "updated_at": "2026-12-07 15:31:54"
+ "count": 394,
+ "updated_at": "2026-12-07 15:33:31"
 }

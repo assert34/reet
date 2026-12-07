@@ -31445,10 +31445,10 @@
    "display_name": "a world too busy burning",
    "avatar_url": "https://cdn.discordapp.com/avatars/1523800422962167888/7b2bc055c275dc8aee60d5a2ad686c77.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 11:12:47",
-   "last_report": "2026-12-07 11:12:47",
+   "last_report": "2026-12-07 12:18:11",
    "messages": [
     {
      "report_id": "1579455628311531531",
@@ -31461,6 +31461,18 @@
      "filed_at": "2026-12-07 11:12:47",
      "status": "acknowledged",
      "responded_at": "2026-12-07 11:14:06"
+    },
+    {
+     "report_id": "1579472088383885373",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "random nigga",
+     "message_id": "1579472058495012968",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472058495012968",
+     "filed_at": "2026-12-07 12:18:11",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32054,5 +32066,5 @@
   }
  },
  "count": 327,
- "updated_at": "2026-12-07 12:16:57"
+ "updated_at": "2026-12-07 12:18:33"
 }

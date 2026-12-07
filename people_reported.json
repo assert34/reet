@@ -16121,10 +16121,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 19,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 05:33:48",
+   "last_report": "2026-12-07 05:40:40",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -16353,6 +16353,18 @@
      "filed_at": "2026-12-07 05:33:48",
      "status": "rejected",
      "responded_at": "2026-12-07 05:35:58"
+    },
+    {
+     "report_id": "1579372047182856256",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "- \"Dork nigga shit\"",
+     "message_id": "1579372040702525514",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579372040702525514",
+     "filed_at": "2026-12-07 05:40:40",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -17462,13 +17474,13 @@
   },
   "1539067459812986894": {
    "username": "intizarr",
-   "display_name": "Nisalocal",
+   "display_name": ";",
    "avatar_url": "https://cdn.discordapp.com/avatars/1539067459812986894/4f0b7aeae42dd5bc2525167e063c5bf4.png?size=1024",
    "pfp": "assets/people/intizarr/pfp.png",
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:41:46",
-   "last_report": "2026-12-07 04:45:14",
+   "last_report": "2026-12-07 05:40:32",
    "messages": [
     {
      "report_id": "1579311929342562415",
@@ -17529,6 +17541,18 @@
      "filed_at": "2026-12-07 04:45:14",
      "status": "acknowledged",
      "responded_at": "2026-12-07 04:46:41"
+    },
+    {
+     "report_id": "1579372015448621198",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "That nigga fell asleep",
+     "message_id": "1579372004115746947",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579372004115746947",
+     "filed_at": "2026-12-07 05:40:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23639,8 +23663,32 @@
      "responded_at": "2026-12-07 05:40:05"
     }
    ]
+  },
+  "1302843581756870678": {
+   "username": "00xvc",
+   "display_name": "esex demon",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1302843581756870678/396d3e755b0b25efd86a6ee011bb780e.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 05:41:40",
+   "last_report": "2026-12-07 05:41:40",
+   "messages": [
+    {
+     "report_id": "1579372301080854620",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "this loser",
+     "message_id": "1579372293921046683",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579372293921046683",
+     "filed_at": "2026-12-07 05:41:40",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 204,
- "updated_at": "2026-12-07 05:40:23"
+ "count": 205,
+ "updated_at": "2026-12-07 05:41:59"
 }

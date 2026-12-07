@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 13:27:48",
+ "updated_at": "2026-12-07 13:29:25",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -977,7 +977,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41404,
-   "reports": 701,
+   "reports": 705,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1132,7 +1132,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 701
+     "reports": 705
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -2337,7 +2337,7 @@
   "1565841598405939303": {
    "name": "/ways 1k",
    "icon": "https://cdn.discordapp.com/icons/1565841598405939303/a_38aef7a07f10852b7e63767a2e0f745c.gif?size=1024",
-   "member_count": 1292,
+   "member_count": 1293,
    "reports": 25,
    "channels": {
     "1577740715134558288": {
@@ -2630,7 +2630,7 @@
   "1566579500710371340": {
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
-   "member_count": 1106,
+   "member_count": 1108,
    "reports": 252,
    "channels": {
     "1566579501494837258": {
@@ -2728,11 +2728,6 @@
      "type": "text",
      "reports": 0
     },
-    "1579232141043040326": {
-     "name": "・gift",
-     "type": "text",
-     "reports": 0
-    },
     "1579241020317503653": {
      "name": "___hidden___",
      "type": "text",
@@ -2763,11 +2758,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579474390054346793": {
-     "name": "👻's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1579486741444956331": {
      "name": "0_o's channel",
      "type": "voice",
@@ -2776,6 +2766,11 @@
     "1579488697974521866": {
      "name": "hellure's channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1579490005259386912": {
+     "name": "・gift",
+     "type": "text",
      "reports": 0
     }
    }

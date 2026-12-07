@@ -235,10 +235,10 @@
    "icon": "assets/strongest/pfp.png",
    "reports": 23,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 6,
     "closed": 14,
-    "received": 21
+    "received": 22
    },
    "channels": {
     "1579268931657539749": {
@@ -306,10 +306,10 @@
      "name": "・txt",
      "reports": 6,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 2,
       "closed": 3,
-      "received": 5
+      "received": 6
      },
      "reasons": {
       "threatening_behavior": 3,
@@ -992,20 +992,20 @@
    "icon": "assets/der_hood_entertainment/pfp.png",
    "reports": 91,
    "statuses": {
-    "pending": 6,
+    "pending": 0,
     "actioned": 1,
-    "closed": 71,
-    "received": 84
+    "closed": 73,
+    "received": 90
    },
    "channels": {
     "1513347498708701206": {
      "name": "﹕chat",
      "reports": 91,
      "statuses": {
-      "pending": 6,
+      "pending": 0,
       "actioned": 1,
-      "closed": 71,
-      "received": 84
+      "closed": 73,
+      "received": 90
      },
      "reasons": {
       "threatening_behavior": 5,
@@ -12979,8 +12979,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:01:16",
-   "status": "received",
-   "responded_at": "2026-12-07 14:01:26"
+   "status": "closed",
+   "responded_at": "2026-12-07 14:03:33"
   },
   {
    "id": "1579498114828730461",
@@ -12991,8 +12991,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:01:38",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:34"
   },
   {
    "id": "1579498342801612900",
@@ -13003,8 +13003,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:02:31",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:33"
   },
   {
    "id": "1579498355418206271",
@@ -13015,8 +13015,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:02:34",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:32"
   },
   {
    "id": "1579498369691160659",
@@ -13027,8 +13027,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:02:38",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:32"
   },
   {
    "id": "1579498423080722552",
@@ -13039,8 +13039,8 @@
    "reason": "sub_illicit_goods",
    "confidence": 0.82,
    "filed_at": "2026-12-07 14:02:50",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:28"
   },
   {
    "id": "1579498439195107338",
@@ -13051,8 +13051,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:02:54",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:32"
   },
   {
    "id": "1579498489946046575",
@@ -13063,28 +13063,28 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:03:06",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:03:30"
   }
  ],
- "messages_analyzed": 206113,
+ "messages_analyzed": 206217,
  "violations_found": 8066,
  "reports_queued": 8066,
  "reports_filed": 5467,
  "reports_failed": 76,
  "last_report_time": "2026-12-07 14:03:06",
  "outcome_actioned": 314,
- "outcome_closed": 2657,
- "outcome_received": 3528,
+ "outcome_closed": 2660,
+ "outcome_received": 3536,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 14:03:10",
+ "saved_at": "2026-12-07 14:04:46",
  "summary": {
   "filed": 5467,
   "accepted": 314,
-  "denied": 2657,
+  "denied": 2660,
   "failed": 76,
-  "pending": 2420,
+  "pending": 2417,
   "accept_rate": 5.74,
-  "markdown": "## Reporter\n5,467 filed\n314 accepted · 2,657 denied · 76 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,467 filed\n314 accepted · 2,660 denied · 76 failed\n-# 6% accepted"
  }
 }

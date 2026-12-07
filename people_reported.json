@@ -17369,10 +17369,10 @@
    "display_name": "alycia",
    "avatar_url": "https://cdn.discordapp.com/avatars/1565203658227060832/9f6cb0571390df84222955f726de39ec.png?size=1024",
    "pfp": "assets/people/almostxdead/pfp.png",
-   "reports": 3,
-   "status": "filed",
+   "reports": 5,
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:15:15",
-   "last_report": "2026-12-07 09:33:51",
+   "last_report": "2026-12-07 09:35:51",
    "messages": [
     {
      "report_id": "1579290156198797384",
@@ -17407,6 +17407,30 @@
      "message_id": "1579430701248282727",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579430701248282727",
      "filed_at": "2026-12-07 09:33:51",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:35:53"
+    },
+    {
+     "report_id": "1579431127423262741",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "shut up nigga",
+     "message_id": "1579431115658240042",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579431115658240042",
+     "filed_at": "2026-12-07 09:35:25",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:35:52"
+    },
+    {
+     "report_id": "1579431235116335164",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga okay 😭",
+     "message_id": "1579431225121181827",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579431225121181827",
+     "filed_at": "2026-12-07 09:35:51",
      "status": "filed",
      "responded_at": null
     }
@@ -29441,10 +29465,10 @@
    "display_name": "aira",
    "avatar_url": "https://cdn.discordapp.com/guilds/1565841598405939303/users/1473327879868780785/avatars/ae6aed27d181f5a81bf89b681149a674.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 08:51:38",
-   "last_report": "2026-12-07 09:07:58",
+   "last_report": "2026-12-07 09:36:20",
    "messages": [
     {
      "report_id": "1579420108089200661",
@@ -29469,6 +29493,18 @@
      "filed_at": "2026-12-07 09:07:58",
      "status": "acknowledged",
      "responded_at": "2026-12-07 09:09:28"
+    },
+    {
+     "report_id": "1579431357979955282",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_threats",
+     "content": "loser",
+     "message_id": "1579431295480504422",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579431295480504422",
+     "filed_at": "2026-12-07 09:36:20",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -29754,7 +29790,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1495445699314323547/733595c8dd0425d4446ea68e83efd0e0.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 09:34:10",
    "last_report": "2026-12-07 09:34:10",
    "messages": [
@@ -29767,12 +29803,12 @@
      "message_id": "1579430804386226259",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579430804386226259",
      "filed_at": "2026-12-07 09:34:10",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:35:53"
     }
    ]
   }
  },
  "count": 290,
- "updated_at": "2026-12-07 09:34:46"
+ "updated_at": "2026-12-07 09:36:22"
 }

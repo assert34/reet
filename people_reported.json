@@ -30139,8 +30139,8 @@
      "message_id": "1579475494548807751",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579475494548807751",
      "filed_at": "2026-12-07 12:34:06",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:36:00"
     }
    ]
   },
@@ -30329,10 +30329,10 @@
    "display_name": "asd",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 09:04:13",
-   "last_report": "2026-12-07 09:04:13",
+   "last_report": "2026-12-07 12:35:15",
    "messages": [
     {
      "report_id": "1579423275757338645",
@@ -30345,6 +30345,18 @@
      "filed_at": "2026-12-07 09:04:13",
      "status": "rejected",
      "responded_at": "2026-12-07 09:07:24"
+    },
+    {
+     "report_id": "1579476382885347398",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_other_threats",
+     "content": "bro idiot u gotta gatekeep",
+     "message_id": "1579476358248145038",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579476358248145038",
+     "filed_at": "2026-12-07 12:35:15",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:35:57"
     }
    ]
   },
@@ -32237,10 +32249,10 @@
    "display_name": "T e a r",
    "avatar_url": "https://cdn.discordapp.com/avatars/924083929072406598/f086595774e6b545c68bce5d0bd431fe.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "filed",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:34:03",
-   "last_report": "2026-12-07 12:34:03",
+   "last_report": "2026-12-07 12:34:40",
    "messages": [
     {
      "report_id": "1579476077347217531",
@@ -32251,12 +32263,24 @@
      "message_id": "1579475413648801924",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579475413648801924",
      "filed_at": "2026-12-07 12:34:03",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:36:00"
+    },
+    {
+     "report_id": "1579476233585164420",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "well no ur just retarded",
+     "message_id": "1579476224307109972",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579476224307109972",
+     "filed_at": "2026-12-07 12:34:40",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:35:59"
     }
    ]
   }
  },
  "count": 329,
- "updated_at": "2026-12-07 12:34:35"
+ "updated_at": "2026-12-07 12:36:11"
 }

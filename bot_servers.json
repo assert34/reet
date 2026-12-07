@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 14:00:00",
+ "updated_at": "2026-12-07 14:01:38",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -584,7 +584,7 @@
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
    "member_count": 52042,
-   "reports": 84,
+   "reports": 85,
    "channels": {
     "1543342679377838110": {
      "name": "applications",
@@ -864,7 +864,7 @@
     "1513347498708701206": {
      "name": "﹕chat",
      "type": "text",
-     "reports": 84
+     "reports": 85
     },
     "1446581419710218471": {
      "name": "﹕levels",
@@ -2609,6 +2609,11 @@
      "name": "ㆍmsg",
      "type": "text",
      "reports": 3
+    },
+    "1579498027083763815": {
+     "name": "c.131's channel",
+     "type": "voice",
+     "reports": 0
     }
    }
   },
@@ -2708,11 +2713,6 @@
      "type": "text",
      "reports": 0
     },
-    "1578936935752138765": {
-     "name": "・news",
-     "type": "text",
-     "reports": 0
-    },
     "1579241020317503653": {
      "name": "___hidden___",
      "type": "text",
@@ -2761,6 +2761,11 @@
     "1579495632060678174": {
      "name": "Disappear's channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1579497770925170720": {
+     "name": "・news",
+     "type": "text",
      "reports": 0
     }
    }

@@ -190,10 +190,10 @@
    "icon": "assets/strongest/pfp.png",
    "reports": 20,
    "statuses": {
-    "pending": 2,
+    "pending": 0,
     "actioned": 4,
-    "closed": 11,
-    "received": 17
+    "closed": 12,
+    "received": 19
    },
    "channels": {
     "1579268931657539749": {
@@ -261,10 +261,10 @@
      "name": "・txt",
      "reports": 3,
      "statuses": {
-      "pending": 2,
+      "pending": 0,
       "actioned": 0,
-      "closed": 0,
-      "received": 1
+      "closed": 1,
+      "received": 3
      },
      "reasons": {
       "threatening_behavior": 3
@@ -12950,8 +12950,8 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-07 10:30:28",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 10:32:54"
   },
   {
    "id": "1579444988545073182",
@@ -12974,28 +12974,28 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-07 10:31:28",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 10:32:54"
   }
  ],
- "messages_analyzed": 188428,
+ "messages_analyzed": 188480,
  "violations_found": 7694,
  "reports_queued": 7694,
  "reports_filed": 5020,
  "reports_failed": 57,
  "last_report_time": "2026-12-07 10:31:28",
  "outcome_actioned": 310,
- "outcome_closed": 2359,
- "outcome_received": 3137,
+ "outcome_closed": 2360,
+ "outcome_received": 3139,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 10:32:30",
+ "saved_at": "2026-12-07 10:34:06",
  "summary": {
   "filed": 5020,
   "accepted": 310,
-  "denied": 2359,
+  "denied": 2360,
   "failed": 57,
-  "pending": 2294,
+  "pending": 2293,
   "accept_rate": 6.18,
-  "markdown": "## Reporter\n5,020 filed\n310 accepted · 2,359 denied · 57 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,020 filed\n310 accepted · 2,360 denied · 57 failed\n-# 6% accepted"
  }
 }

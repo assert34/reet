@@ -13229,10 +13229,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 83,
+   "reports": 85,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 09:55:30",
+   "last_report": "2026-12-07 09:57:04",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14203,8 +14203,8 @@
      "message_id": "1579435740222464056",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579435740222464056",
      "filed_at": "2026-12-07 09:53:48",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 09:54:30"
+     "status": "rejected",
+     "responded_at": "2026-12-07 09:56:33"
     },
     {
      "report_id": "1579436149590597764",
@@ -14215,8 +14215,8 @@
      "message_id": "1579436140195217439",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579436140195217439",
      "filed_at": "2026-12-07 09:55:23",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:56:33"
     },
     {
      "report_id": "1579436179093200908",
@@ -14227,6 +14227,30 @@
      "message_id": "1579436170730016829",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579436170730016829",
      "filed_at": "2026-12-07 09:55:30",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:56:33"
+    },
+    {
+     "report_id": "1579436545084231680",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i used to ragebait that nigga rivals",
+     "message_id": "1579436535835795477",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579436535835795477",
+     "filed_at": "2026-12-07 09:56:57",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579436575245467779",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga whos that",
+     "message_id": "1579436566969843773",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579436566969843773",
+     "filed_at": "2026-12-07 09:57:04",
      "status": "filed",
      "responded_at": null
     }
@@ -30101,10 +30125,10 @@
    "display_name": "x",
    "avatar_url": "https://cdn.discordapp.com/avatars/1273891217674993674/a67a8ba2f7032ecd3d879acfa7c24369.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "filed",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 09:51:07",
-   "last_report": "2026-12-07 09:51:07",
+   "last_report": "2026-12-07 09:56:17",
    "messages": [
     {
      "report_id": "1579435074821300234",
@@ -30117,6 +30141,18 @@
      "filed_at": "2026-12-07 09:51:07",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579436378091950091",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "thats loser shit",
+     "message_id": "1579436368696836097",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579436368696836097",
+     "filed_at": "2026-12-07 09:56:17",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:56:32"
     }
    ]
   },
@@ -30146,5 +30182,5 @@
   }
  },
  "count": 293,
- "updated_at": "2026-12-07 09:55:37"
+ "updated_at": "2026-12-07 09:57:14"
 }

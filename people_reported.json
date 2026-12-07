@@ -15259,8 +15259,8 @@
      "message_id": "1579291061581250611",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291061581250611",
      "filed_at": "2026-12-07 02:18:53",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:19:53"
     }
    ]
   },
@@ -15521,10 +15521,10 @@
    "display_name": "#",
    "avatar_url": "https://cdn.discordapp.com/avatars/1360055274894790677/b7e003b9ea8fc8724a2a9a65be8ea72b.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:05:38",
-   "last_report": "2026-12-07 02:10:58",
+   "last_report": "2026-12-07 02:19:24",
    "messages": [
     {
      "report_id": "1579287738249773249",
@@ -15549,6 +15549,18 @@
      "filed_at": "2026-12-07 02:10:58",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:12:46"
+    },
+    {
+     "report_id": "1579291202820247643",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_other_threats",
+     "content": "cucks her boyfriend",
+     "message_id": "1579291145585037423",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579291145585037423",
+     "filed_at": "2026-12-07 02:19:24",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -15667,8 +15679,8 @@
      "message_id": "1579291085606355066",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291085606355066",
      "filed_at": "2026-12-07 02:18:58",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:19:52"
     }
    ]
   },
@@ -15726,7 +15738,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:16:22",
    "last_report": "2026-12-07 02:16:22",
    "messages": [
@@ -15739,12 +15751,156 @@
      "message_id": "1579290426052182128",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579252250084376707/1579290426052182128",
      "filed_at": "2026-12-07 02:16:22",
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:19:47"
+    }
+   ]
+  },
+  "1089533421669339166": {
+   "username": "5ey8",
+   "display_name": "homicide",
+   "avatar_url": "https://cdn.discordapp.com/guilds/1391707789830918154/users/1089533421669339166/avatars/78e6cc9fe6f468103bef811496287d7a.png?size=1024",
+   "pfp": null,
+   "reports": 6,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 02:19:27",
+   "last_report": "2026-12-07 02:20:03",
+   "messages": [
+    {
+     "report_id": "1579291215323725905",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "NIGGA",
+     "message_id": "1579291172189511693",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291172189511693",
+     "filed_at": "2026-12-07 02:19:27",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 02:17:29"
+     "responded_at": "2026-12-07 02:19:51"
+    },
+    {
+     "report_id": "1579291278221508613",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@318579620926586880>NIGGA THINKS THAT ROLE IS SAVING HIM LMAO",
+     "message_id": "1579291270608584877",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291270608584877",
+     "filed_at": "2026-12-07 02:19:43",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:19:49"
+    },
+    {
+     "report_id": "1579291319883538556",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@318579620926586880>NIGGA THINKS THAT ROLE IS SAVING HIM LMAO",
+     "message_id": "1579291291332775937",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291291332775937",
+     "filed_at": "2026-12-07 02:19:53",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579291334835970228",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@318579620926586880>NIGGA THINKS THAT ROLE IS SAVING HIM LMAO",
+     "message_id": "1579291292788203613",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291292788203613",
+     "filed_at": "2026-12-07 02:19:56",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579291348459069522",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@318579620926586880>NIGGA THINKS THAT ROLE IS SAVING HIM LMAO",
+     "message_id": "1579291294130503852",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291294130503852",
+     "filed_at": "2026-12-07 02:19:59",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579291361377783828",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@318579620926586880>NIGGA THINKS THAT ROLE IS SAVING HIM LMAO",
+     "message_id": "1579291295258775614",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579291295258775614",
+     "filed_at": "2026-12-07 02:20:03",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1578943394187837553": {
+   "username": "imaproinroblox",
+   "display_name": "GeoSINT",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578943394187837553/6db704f55a70cc3fcbfaea2bd21b1146.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 02:19:32",
+   "last_report": "2026-12-07 02:19:38",
+   "messages": [
+    {
+     "report_id": "1579291236890575001",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_other_threats",
+     "content": "ong every single egirl on that telegram channel is a loser",
+     "message_id": "1579291210504212661",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579291210504212661",
+     "filed_at": "2026-12-07 02:19:32",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579291259497877608",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_other_threats",
+     "content": "genuine cucks",
+     "message_id": "1579291214518292621",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579291214518292621",
+     "filed_at": "2026-12-07 02:19:38",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1500498587405258805": {
+   "username": "rcies",
+   "display_name": "richi!!",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1500498587405258805/1f0641a0065097b28eab4132196e3b7f.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:19:47",
+   "last_report": "2026-12-07 02:19:47",
+   "messages": [
+    {
+     "report_id": "1579291295191408780",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_other_threats",
+     "content": "every girl on tele is a loser",
+     "message_id": "1579291289541804174",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579291289541804174",
+     "filed_at": "2026-12-07 02:19:47",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 66,
- "updated_at": "2026-12-07 02:19:00"
+ "count": 69,
+ "updated_at": "2026-12-07 02:20:52"
 }

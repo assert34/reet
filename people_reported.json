@@ -19463,8 +19463,56 @@
      "responded_at": "2026-12-07 03:36:10"
     }
    ]
+  },
+  "825564762380959755": {
+   "username": "samslayer32",
+   "display_name": "Samslayer32",
+   "avatar_url": "https://cdn.discordapp.com/avatars/825564762380959755/fc93a0dd2a5b9202ac4b5dd1fbad6f74.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 03:37:09",
+   "last_report": "2026-12-07 03:37:09",
+   "messages": [
+    {
+     "report_id": "1579340967486554123",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "weak subhuman",
+     "message_id": "1579340960381411419",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579268931657539749/1579340960381411419",
+     "filed_at": "2026-12-07 03:37:09",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:38:13"
+    }
+   ]
+  },
+  "1479682764784537630": {
+   "username": "siphonme",
+   "display_name": "mila",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1479682764784537630/10edc9be6f1ad600184521903b7bfaba.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 03:38:16",
+   "last_report": "2026-12-07 03:38:16",
+   "messages": [
+    {
+     "report_id": "1579341243958173826",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "I will kill you if you use that word near me",
+     "message_id": "1579341023283519534",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579341023283519534",
+     "filed_at": "2026-12-07 03:38:16",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 147,
- "updated_at": "2026-12-07 03:36:58"
+ "count": 149,
+ "updated_at": "2026-12-07 03:38:34"
 }

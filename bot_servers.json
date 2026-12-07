@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 09:39:36",
+ "updated_at": "2026-12-07 09:41:12",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -1461,6 +1461,11 @@
     },
     "1579430513498783876": {
      "name": "1loc's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579432421273632838": {
+     "name": "lalav_x's channel",
      "type": "voice",
      "reports": 0
     }

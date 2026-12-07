@@ -31842,7 +31842,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1373136247559688226/dc495a1198a00a6a283c01911816894e.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 11:57:17",
    "last_report": "2026-12-07 11:57:17",
    "messages": [
@@ -31855,8 +31855,8 @@
      "message_id": "1579466777874931733",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579466777874931733",
      "filed_at": "2026-12-07 11:57:17",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 11:59:16"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:03:20"
     }
    ]
   },
@@ -31866,7 +31866,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1575816455436640310/435d72e694fba69868e6f4d8fe4db6cc.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 12:00:17",
    "last_report": "2026-12-07 12:00:17",
    "messages": [
@@ -31879,8 +31879,8 @@
      "message_id": "1579467573223755841",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579467573223755841",
      "filed_at": "2026-12-07 12:00:17",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:01:18"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:03:19"
     }
    ]
   },
@@ -31890,7 +31890,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1354539439312998673/46e7faaa909fd48d41685497d6d08163.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:01:41",
    "last_report": "2026-12-07 12:01:41",
    "messages": [
@@ -31903,12 +31903,36 @@
      "message_id": "1579467928368320604",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579467928368320604",
      "filed_at": "2026-12-07 12:01:41",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:03:20"
+    }
+   ]
+  },
+  "1579295206631809054": {
+   "username": "kimch0597",
+   "display_name": "kimch",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 12:03:20",
+   "last_report": "2026-12-07 12:03:20",
+   "messages": [
+    {
+     "report_id": "1579468351611342870",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_illicit_goods",
+     "content": "Which addy",
+     "message_id": "1579468323593261117",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579468323593261117",
+     "filed_at": "2026-12-07 12:03:20",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 324,
- "updated_at": "2026-12-07 12:02:31"
+ "count": 325,
+ "updated_at": "2026-12-07 12:04:07"
 }

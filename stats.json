@@ -48,9 +48,9 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "assets/hood_customs/pfp.png",
-   "reports": 231,
+   "reports": 233,
    "statuses": {
-    "pending": 0,
+    "pending": 2,
     "actioned": 3,
     "closed": 214,
     "received": 226
@@ -58,15 +58,15 @@
    "channels": {
     "1572699396192210995": {
      "name": "text",
-     "reports": 231,
+     "reports": 233,
      "statuses": {
-      "pending": 0,
+      "pending": 2,
       "actioned": 3,
       "closed": 214,
       "received": 226
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 144,
+      "sub_racist_or_discriminatory_language_or_imagery": 146,
       "sub_other_threats": 37,
       "threatening_behavior": 35,
       "sub_csam": 10,
@@ -74,7 +74,7 @@
       "sub_coppa": 2,
       "sub_self_harm_encouragement": 1
      },
-     "last_report": "2026-12-07 03:13:48"
+     "last_report": "2026-12-07 03:18:05"
     }
    }
   },
@@ -781,9 +781,9 @@
   "1574897410688294914": {
    "name": "stab part 2",
    "icon": null,
-   "reports": 1,
+   "reports": 2,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 0,
     "closed": 1,
     "received": 1
@@ -791,58 +791,22 @@
    "channels": {
     "1579312170477551679": {
      "name": "chat",
-     "reports": 1,
+     "reports": 2,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 0,
       "closed": 1,
       "received": 1
      },
      "reasons": {
-      "sub_other_threats": 1
+      "sub_other_threats": 2
      },
-     "last_report": "2026-12-07 03:10:27"
+     "last_report": "2026-12-07 03:16:44"
     }
    }
   }
  },
  "reports": [
-  {
-   "id": "1579210494559125654",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:58:43",
-   "status": "received",
-   "responded_at": "2026-12-06 21:01:26"
-  },
-  {
-   "id": "1579210517288059074",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:58:48",
-   "status": "received",
-   "responded_at": "2026-12-06 21:01:26"
-  },
-  {
-   "id": "1579210534643834930",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-06 20:58:52",
-   "status": "actioned",
-   "responded_at": "2026-12-06 21:05:59"
-  },
   {
    "id": "1579210550708150353",
    "server_id": "dm",
@@ -12806,26 +12770,62 @@
    "filed_at": "2026-12-07 03:16:09",
    "status": "received",
    "responded_at": "2026-12-07 03:16:13"
+  },
+  {
+   "id": "1579335825689149542",
+   "server_id": "1574897410688294914",
+   "server": "stab part 2",
+   "channel_id": "1579312170477551679",
+   "channel": "chat",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 03:16:44",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579336158415167603",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 03:18:03",
+   "status": "pending",
+   "responded_at": null
+  },
+  {
+   "id": "1579336166560505970",
+   "server_id": "1391707789830918154",
+   "server": "Hood Customs",
+   "channel_id": "1572699396192210995",
+   "channel": "text",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 03:18:05",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 151694,
- "violations_found": 6882,
- "reports_queued": 6882,
- "reports_filed": 4130,
+ "messages_analyzed": 151860,
+ "violations_found": 6885,
+ "reports_queued": 6885,
+ "reports_filed": 4133,
  "reports_failed": 28,
- "last_report_time": "2026-12-07 03:16:09",
+ "last_report_time": "2026-12-07 03:18:05",
  "outcome_actioned": 303,
  "outcome_closed": 1677,
  "outcome_received": 2308,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 03:16:31",
+ "saved_at": "2026-12-07 03:18:07",
  "summary": {
-  "filed": 4130,
+  "filed": 4133,
   "accepted": 303,
   "denied": 1677,
   "failed": 28,
-  "pending": 2122,
-  "accept_rate": 7.34,
-  "markdown": "## Reporter\n4,130 filed\n303 accepted · 1,677 denied · 28 failed\n-# 7% accepted"
+  "pending": 2125,
+  "accept_rate": 7.33,
+  "markdown": "## Reporter\n4,133 filed\n303 accepted · 1,677 denied · 28 failed\n-# 7% accepted"
  }
 }

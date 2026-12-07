@@ -31481,10 +31481,10 @@
    "display_name": "sweetmirage",
    "avatar_url": "https://cdn.discordapp.com/avatars/1574174193992343642/a7f4078536faf8564544f90c1132e153.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 11:34:01",
-   "last_report": "2026-12-07 11:34:01",
+   "last_report": "2026-12-07 11:40:57",
    "messages": [
     {
      "report_id": "1579460973188751512",
@@ -31497,6 +31497,18 @@
      "filed_at": "2026-12-07 11:34:01",
      "status": "rejected",
      "responded_at": "2026-12-07 11:36:41"
+    },
+    {
+     "report_id": "1579462716622503969",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "retarded moron",
+     "message_id": "1579462691372929128",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579462691372929128",
+     "filed_at": "2026-12-07 11:40:57",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -31506,7 +31518,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1576270185407586530/232863123a01c7771b66ae2d9a3f4559.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 11:39:51",
    "last_report": "2026-12-07 11:39:51",
    "messages": [
@@ -31519,12 +31531,60 @@
      "message_id": "1579462437063630901",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579462437063630901",
      "filed_at": "2026-12-07 11:39:51",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:40:44"
+    }
+   ]
+  },
+  "1560377729403068462": {
+   "username": "sfdgfs",
+   "display_name": "ne",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1560377729403068462/929bc3bbd77be4b5251e7cfac1d78982.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 11:41:08",
+   "last_report": "2026-12-07 11:41:08",
+   "messages": [
+    {
+     "report_id": "1579462764395503627",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "??? KIKE",
+     "message_id": "1579462760742387733",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579462760742387733",
+     "filed_at": "2026-12-07 11:41:08",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "872214227761369148": {
+   "username": "skinwalker91",
+   "display_name": "SHENNUMBA9",
+   "avatar_url": "https://cdn.discordapp.com/avatars/872214227761369148/9f7889237ef8963b8d28d3dcbbaa94aa.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 11:41:11",
+   "last_report": "2026-12-07 11:41:11",
+   "messages": [
+    {
+     "report_id": "1579462775078522890",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "zat mn pij en niggas praten nogsteeds maar kwamen me niet checken😡😡",
+     "message_id": "1579462768933732493",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579462768933732493",
+     "filed_at": "2026-12-07 11:41:11",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 315,
- "updated_at": "2026-12-07 11:40:02"
+ "count": 317,
+ "updated_at": "2026-12-07 11:41:38"
 }

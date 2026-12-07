@@ -30461,10 +30461,10 @@
    "display_name": "Fkn Up A Check",
    "avatar_url": "https://cdn.discordapp.com/avatars/1551033499903852657/bb6c13388dba5b7ce2115a87f8a724ae.png?size=1024",
    "pfp": null,
-   "reports": 4,
+   "reports": 5,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:45:30",
-   "last_report": "2026-12-07 10:53:08",
+   "last_report": "2026-12-07 10:53:57",
    "messages": [
     {
      "report_id": "1579448765906165831",
@@ -30513,6 +30513,18 @@
      "filed_at": "2026-12-07 10:53:08",
      "status": "acknowledged",
      "responded_at": "2026-12-07 10:53:24"
+    },
+    {
+     "report_id": "1579450888789958827",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "<@435898787018440704> this nigga name is pubert",
+     "message_id": "1579450884734197791",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579450884734197791",
+     "filed_at": "2026-12-07 10:53:57",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30545,10 +30557,10 @@
    "display_name": "waeww",
    "avatar_url": "https://cdn.discordapp.com/avatars/1472939303163396307/2955c5b53ba73a4666fe68b2922e8f45.png?size=1024",
    "pfp": null,
-   "reports": 8,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:48:39",
-   "last_report": "2026-12-07 10:53:27",
+   "last_report": "2026-12-07 10:54:13",
    "messages": [
     {
      "report_id": "1579449558226964623",
@@ -30645,6 +30657,42 @@
      "filed_at": "2026-12-07 10:53:27",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579450841788588102",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga",
+     "message_id": "1579450832632414311",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579450832632414311",
+     "filed_at": "2026-12-07 10:53:46",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579450915684089997",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Pinging a nigga",
+     "message_id": "1579450911984459819",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579450911984459819",
+     "filed_at": "2026-12-07 10:54:03",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579450956947652698",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Thats some random ass nigga",
+     "message_id": "1579450953189560403",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579450953189560403",
+     "filed_at": "2026-12-07 10:54:13",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30695,8 +30743,56 @@
      "responded_at": null
     }
    ]
+  },
+  "1578107080244596768": {
+   "username": "shdjfjkajakfgh",
+   "display_name": "shdjfjkajakfgh",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1578107080244596768/5eed62d872f25d7a587f630e78966724.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 10:53:43",
+   "last_report": "2026-12-07 10:53:43",
+   "messages": [
+    {
+     "report_id": "1579450832317980852",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "it isnt broke retard",
+     "message_id": "1579450828320669810",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579450828320669810",
+     "filed_at": "2026-12-07 10:53:43",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1410235148611485726": {
+   "username": "sianna",
+   "display_name": "sianna",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1410235148611485726/4bb3d7d52b055902441eb50bdffe2bba.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 10:54:10",
+   "last_report": "2026-12-07 10:54:10",
+   "messages": [
+    {
+     "report_id": "1579450944817463326",
+     "server": "stab part 2",
+     "channel": "chat",
+     "reason": "sub_other_threats",
+     "content": "This is why yulissa from love island cucked you",
+     "message_id": "1579450915759587379",
+     "jump_url": "https://discord.com/channels/1574897410688294914/1579355660951494706/1579450915759587379",
+     "filed_at": "2026-12-07 10:54:10",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 302,
- "updated_at": "2026-12-07 10:53:30"
+ "count": 304,
+ "updated_at": "2026-12-07 10:55:06"
 }

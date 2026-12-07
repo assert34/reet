@@ -276,10 +276,10 @@
    "icon": "assets/study_group/pfp.png",
    "reports": 105,
    "statuses": {
-    "pending": 4,
+    "pending": 0,
     "actioned": 0,
-    "closed": 90,
-    "received": 98
+    "closed": 93,
+    "received": 102
    },
    "channels": {
     "1579252250084376707": {
@@ -364,10 +364,10 @@
      "name": "・msg",
      "reports": 9,
      "statuses": {
-      "pending": 4,
+      "pending": 0,
       "actioned": 0,
-      "closed": 3,
-      "received": 5
+      "closed": 6,
+      "received": 9
      },
      "reasons": {
       "sub_other_threats": 7,
@@ -12878,8 +12878,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:39:00",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 08:40:41"
   },
   {
    "id": "1579416940127199233",
@@ -12890,8 +12890,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:39:03",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 08:40:40"
   },
   {
    "id": "1579416947173359687",
@@ -12902,8 +12902,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:39:04",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 08:40:40"
   },
   {
    "id": "1579416986361004154",
@@ -12914,28 +12914,28 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 08:39:14",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 08:40:40"
   }
  ],
- "messages_analyzed": 182846,
+ "messages_analyzed": 182949,
  "violations_found": 7613,
  "reports_queued": 7613,
  "reports_filed": 4921,
  "reports_failed": 50,
  "last_report_time": "2026-12-07 08:39:14",
  "outcome_actioned": 310,
- "outcome_closed": 2270,
- "outcome_received": 3038,
+ "outcome_closed": 2273,
+ "outcome_received": 3043,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 08:40:12",
+ "saved_at": "2026-12-07 08:41:48",
  "summary": {
   "filed": 4921,
   "accepted": 310,
-  "denied": 2270,
+  "denied": 2273,
   "failed": 50,
-  "pending": 2291,
+  "pending": 2288,
   "accept_rate": 6.3,
-  "markdown": "## Reporter\n4,921 filed\n310 accepted · 2,270 denied · 50 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n4,921 filed\n310 accepted · 2,273 denied · 50 failed\n-# 6% accepted"
  }
 }

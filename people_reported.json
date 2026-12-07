@@ -34181,10 +34181,10 @@
    "display_name": "dark",
    "avatar_url": "https://cdn.discordapp.com/avatars/836256090173079552/1a19ad8d483ce97f04bda26e714440ec.png?size=1024",
    "pfp": null,
-   "reports": 8,
+   "reports": 12,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:47:28",
-   "last_report": "2026-12-07 13:51:45",
+   "last_report": "2026-12-07 13:53:18",
    "messages": [
     {
      "report_id": "1579494557177880706",
@@ -34243,8 +34243,8 @@
      "message_id": "1579495308948148309",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495308948148309",
      "filed_at": "2026-12-07 13:50:30",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:51:05"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:53:15"
     },
     {
      "report_id": "1579495364631990434",
@@ -34255,8 +34255,8 @@
      "message_id": "1579495355546996857",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495355546996857",
      "filed_at": "2026-12-07 13:50:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:51:05"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:53:14"
     },
     {
      "report_id": "1579495435054219377",
@@ -34267,8 +34267,8 @@
      "message_id": "1579495425503662101",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495425503662101",
      "filed_at": "2026-12-07 13:50:59",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:51:04"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:53:13"
     },
     {
      "report_id": "1579495634707423345",
@@ -34279,6 +34279,54 @@
      "message_id": "1579495622724030545",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495622724030545",
      "filed_at": "2026-12-07 13:51:45",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:15"
+    },
+    {
+     "report_id": "1579495694878646356",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "youre poor as fuck nigga",
+     "message_id": "1579495684523036744",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495684523036744",
+     "filed_at": "2026-12-07 13:52:00",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:14"
+    },
+    {
+     "report_id": "1579495827464917172",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "retard",
+     "message_id": "1579495805281239161",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495805281239161",
+     "filed_at": "2026-12-07 13:52:31",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:12"
+    },
+    {
+     "report_id": "1579496011402055801",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "shut the fuck up nigga",
+     "message_id": "1579495971107377223",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495971107377223",
+     "filed_at": "2026-12-07 13:53:15",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579496024190230591",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "fucking retard",
+     "message_id": "1579495977373663243",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495977373663243",
+     "filed_at": "2026-12-07 13:53:18",
      "status": "filed",
      "responded_at": null
     }
@@ -34289,10 +34337,10 @@
    "display_name": "beta orbiter",
    "avatar_url": "https://cdn.discordapp.com/avatars/1509041971736608858/67cdeb76a0a0852bce5b2ae0c100f5e1.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "filed",
+   "reports": 8,
+   "status": "acknowledged",
    "first_report": "2026-12-07 13:47:43",
-   "last_report": "2026-12-07 13:48:40",
+   "last_report": "2026-12-07 13:53:21",
    "messages": [
     {
      "report_id": "1579494620675571877",
@@ -34317,6 +34365,78 @@
      "filed_at": "2026-12-07 13:48:40",
      "status": "rejected",
      "responded_at": "2026-12-07 13:51:06"
+    },
+    {
+     "report_id": "1579495722083160187",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "sloth bro hes deadass putting his cock in your mouth and making you suck it",
+     "message_id": "1579495709479276757",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495709479276757",
+     "filed_at": "2026-12-07 13:52:06",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:14"
+    },
+    {
+     "report_id": "1579495797890744434",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "FIGHT BACK NIGGA",
+     "message_id": "1579495787077828870",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495787077828870",
+     "filed_at": "2026-12-07 13:52:24",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:13"
+    },
+    {
+     "report_id": "1579495814412370004",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "SLOTH HES RAPING YOU",
+     "message_id": "1579495801430741003",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495801430741003",
+     "filed_at": "2026-12-07 13:52:28",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:13"
+    },
+    {
+     "report_id": "1579495903465840711",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga u cant even afford a real user",
+     "message_id": "1579495892925550604",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495892925550604",
+     "filed_at": "2026-12-07 13:52:49",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:12"
+    },
+    {
+     "report_id": "1579495964576587867",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga  im in vc",
+     "message_id": "1579495950752424179",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579495950752424179",
+     "filed_at": "2026-12-07 13:53:04",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:53:11"
+    },
+    {
+     "report_id": "1579496037289033818",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "idek this nigga",
+     "message_id": "1579496020897693759",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579496020897693759",
+     "filed_at": "2026-12-07 13:53:21",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -34343,8 +34463,32 @@
      "responded_at": null
     }
    ]
+  },
+  "1454890142912348241": {
+   "username": "healhim",
+   "display_name": "serenity",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1454890142912348241/80ed7453e46380243f1b8a6fffc7825e.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:53:10",
+   "last_report": "2026-12-07 13:53:10",
+   "messages": [
+    {
+     "report_id": "1579495989713313792",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "<@1454890142912348241> said you are a stupid ass botch",
+     "message_id": "1579495965994262722",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579495965994262722",
+     "filed_at": "2026-12-07 13:53:10",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 362,
- "updated_at": "2026-12-07 13:51:55"
+ "count": 363,
+ "updated_at": "2026-12-07 13:53:31"
 }

@@ -13241,23 +13241,11 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 105,
+   "reports": 106,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 13:10:05",
+   "last_report": "2026-12-07 13:12:38",
    "messages": [
-    {
-     "report_id": "1579219416850108487",
-     "server": "DM",
-     "channel": "gc link?",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "faggot",
-     "message_id": "1577917446055141387",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1577917446055141387",
-     "filed_at": "2026-12-06 21:34:09",
-     "status": "rejected",
-     "responded_at": "2026-12-06 21:37:35"
-    },
     {
      "report_id": "1579219437817430117",
      "server": "DM",
@@ -14445,6 +14433,18 @@
      "filed_at": "2026-12-07 13:10:05",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:11:19"
+    },
+    {
+     "report_id": "1579485788717064293",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga u wear sketchers",
+     "message_id": "1579485768148324452",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579485768148324452",
+     "filed_at": "2026-12-07 13:12:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32945,10 +32945,10 @@
    "display_name": "root",
    "avatar_url": "https://cdn.discordapp.com/avatars/759211239560839208/1f3b243400f1f267c2cdb8e9634e8156.png?size=1024",
    "pfp": null,
-   "reports": 6,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:56:00",
-   "last_report": "2026-12-07 13:09:33",
+   "last_report": "2026-12-07 13:12:27",
    "messages": [
     {
      "report_id": "1579481606719012945",
@@ -33021,6 +33021,18 @@
      "filed_at": "2026-12-07 13:09:33",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:11:20"
+    },
+    {
+     "report_id": "1579485744765079745",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Bro this nigga was unironically the troll in the gc",
+     "message_id": "1579485647645708300",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579485647645708300",
+     "filed_at": "2026-12-07 13:12:27",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -33203,8 +33215,56 @@
      "responded_at": "2026-12-07 13:11:14"
     }
    ]
+  },
+  "1160265563583565934": {
+   "username": "stacyslayer",
+   "display_name": "flowerloving_ogre",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1160265563583565934/550c7e214314cbc60ea67b0f0ff01752.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:12:32",
+   "last_report": "2026-12-07 13:12:32",
+   "messages": [
+    {
+     "report_id": "1579485763668676763",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "i know that moron",
+     "message_id": "1579485751542812737",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579485751542812737",
+     "filed_at": "2026-12-07 13:12:32",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1576514911503126719": {
+   "username": "boosie095921052",
+   "display_name": "Carti Milk Man #1",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1576514911503126719/e39f9210fa75461126e2b7db894ea95a.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:12:41",
+   "last_report": "2026-12-07 13:12:41",
+   "messages": [
+    {
+     "report_id": "1579485802428239935",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "befriending niggas u",
+     "message_id": "1579485795939651767",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579485795939651767",
+     "filed_at": "2026-12-07 13:12:41",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 344,
- "updated_at": "2026-12-07 13:11:40"
+ "count": 346,
+ "updated_at": "2026-12-07 13:13:17"
 }

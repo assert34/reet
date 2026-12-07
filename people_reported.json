@@ -28061,10 +28061,10 @@
    "display_name": "G_G",
    "avatar_url": "https://cdn.discordapp.com/avatars/1499074022078677094/83a7c78f96456661716d5da322e95fbd.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 07:06:04",
-   "last_report": "2026-12-07 07:06:04",
+   "last_report": "2026-12-07 10:38:31",
    "messages": [
     {
      "report_id": "1579393538997616642",
@@ -28077,6 +28077,18 @@
      "filed_at": "2026-12-07 07:06:04",
      "status": "rejected",
      "responded_at": "2026-12-07 07:09:06"
+    },
+    {
+     "report_id": "1579447007804915713",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "this nigga #6 msgs talking bout having a life",
+     "message_id": "1579446981183406153",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579446981183406153",
+     "filed_at": "2026-12-07 10:38:31",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30287,8 +30299,32 @@
      "responded_at": "2026-12-07 10:28:51"
     }
    ]
+  },
+  "1436861453717082112": {
+   "username": "vxzvxzvxzvxx",
+   "display_name": "sin",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1436861453717082112/11915699b96a143616d8afec9b971499.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 10:38:33",
+   "last_report": "2026-12-07 10:38:33",
+   "messages": [
+    {
+     "report_id": "1579447014154834034",
+     "server": "oh",
+     "channel": "┃gen",
+     "reason": "sub_other_threats",
+     "content": "sup you fatass bitches",
+     "message_id": "1579446981393125377",
+     "jump_url": "https://discord.com/channels/1527925090661175316/1541229547280666665/1579446981393125377",
+     "filed_at": "2026-12-07 10:38:33",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 295,
- "updated_at": "2026-12-07 10:37:20"
+ "count": 296,
+ "updated_at": "2026-12-07 10:38:58"
 }

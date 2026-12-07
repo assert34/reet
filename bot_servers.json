@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 02:10:54",
+ "updated_at": "2026-12-07 02:12:30",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -573,8 +573,8 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
-   "member_count": 52038,
-   "reports": 3,
+   "member_count": 52039,
+   "reports": 4,
    "channels": {
     "1543342679377838110": {
      "name": "applications",
@@ -874,7 +874,7 @@
     "1513347498708701206": {
      "name": "﹕chat",
      "type": "text",
-     "reports": 3
+     "reports": 4
     },
     "1446581419710218471": {
      "name": "﹕levels",
@@ -957,7 +957,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41372,
-   "reports": 192,
+   "reports": 204,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1112,7 +1112,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 192
+     "reports": 204
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1414,18 +1414,8 @@
      "type": "text",
      "reports": 0
     },
-    "1579308796109389895": {
-     "name": "antlbrow's channel",
-     "type": "voice",
-     "reports": 0
-    },
     "1579310713804161094": {
      "name": "0gz's channel",
-     "type": "voice",
-     "reports": 0
-    },
-    "1579315828438990858": {
-     "name": "nvrx_xx's channel",
      "type": "voice",
      "reports": 0
     },
@@ -1436,6 +1426,11 @@
     },
     "1579318805421621420": {
      "name": "bondritual's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579319503399952514": {
+     "name": "raspberryspongecake's channel",
      "type": "voice",
      "reports": 0
     }
@@ -1645,7 +1640,7 @@
   "1561110406955794502": {
    "name": "ChatPacking",
    "icon": "https://cdn.discordapp.com/icons/1561110406955794502/673a57a6785a113dfb56f54f80ace322.png?size=1024",
-   "member_count": 41643,
+   "member_count": 41644,
    "reports": 0,
    "channels": {
     "1567207037987987560": {
@@ -2792,6 +2787,11 @@
      "name": "・msg",
      "type": "text",
      "reports": 12
+    },
+    "1579319383375876126": {
+     "name": "Joseph Wilson 3372's channel",
+     "type": "voice",
+     "reports": 0
     }
    }
   },

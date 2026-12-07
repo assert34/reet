@@ -13229,10 +13229,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 71,
+   "reports": 74,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-06 21:45:43",
+   "last_report": "2026-12-07 09:42:38",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14085,6 +14085,42 @@
      "filed_at": "2026-12-06 21:45:43",
      "status": "rejected",
      "responded_at": "2026-12-06 22:02:26"
+    },
+    {
+     "report_id": "1579432818042347540",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "shut the fuck up faggot",
+     "message_id": "1579432813290070071",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432813290070071",
+     "filed_at": "2026-12-07 09:42:08",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579432894823403522",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "retard",
+     "message_id": "1579432890909855745",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432890909855745",
+     "filed_at": "2026-12-07 09:42:27",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579432941744947240",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1579432937667956877",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432937667956877",
+     "filed_at": "2026-12-07 09:42:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -29831,8 +29867,44 @@
      "responded_at": "2026-12-07 09:35:53"
     }
    ]
+  },
+  "1498064524530421840": {
+   "username": "dayumsonwheredyoufindthis",
+   "display_name": "dd",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1498064524530421840/3797bae365ca85961f32109055e180f0.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 09:42:19",
+   "last_report": "2026-12-07 09:42:45",
+   "messages": [
+    {
+     "report_id": "1579432864095674389",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "white faggot",
+     "message_id": "1579432859184275588",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432859184275588",
+     "filed_at": "2026-12-07 09:42:19",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579432970182467686",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "oh ibs is a faggot chat packer",
+     "message_id": "1579432966084624496",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432966084624496",
+     "filed_at": "2026-12-07 09:42:45",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 290,
- "updated_at": "2026-12-07 09:41:10"
+ "count": 291,
+ "updated_at": "2026-12-07 09:42:46"
 }

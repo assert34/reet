@@ -16205,10 +16205,10 @@
    "display_name": "traces",
    "avatar_url": "https://cdn.discordapp.com/avatars/1112123543849812029/50f8c83f0790ea6ffadf54b474045f5e.png?size=1024",
    "pfp": null,
-   "reports": 6,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:37:44",
-   "last_report": "2026-12-07 01:42:38",
+   "last_report": "2026-12-07 01:51:21",
    "messages": [
     {
      "report_id": "1579310912895197294",
@@ -16281,6 +16281,18 @@
      "filed_at": "2026-12-07 01:42:38",
      "status": "rejected",
      "responded_at": "2026-12-07 01:45:02"
+    },
+    {
+     "report_id": "1579314338005782538",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga what",
+     "message_id": "1579314333106573383",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579314333106573383",
+     "filed_at": "2026-12-07 01:51:21",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:51:37"
     }
    ]
   },
@@ -16471,8 +16483,8 @@
      "message_id": "1579313732046037093",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579313732046037093",
      "filed_at": "2026-12-07 01:49:03",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 01:49:27"
+     "status": "rejected",
+     "responded_at": "2026-12-07 01:51:37"
     },
     {
      "report_id": "1579313885125545994",
@@ -16483,8 +16495,8 @@
      "message_id": "1579313879152861266",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579313879152861266",
      "filed_at": "2026-12-07 01:49:33",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:51:37"
     }
    ]
   },
@@ -16538,13 +16550,13 @@
   },
   "424263409924702241": {
    "username": "te637387",
-   "display_name": "💣",
+   "display_name": "-",
    "avatar_url": "https://cdn.discordapp.com/avatars/424263409924702241/3b690e698b0be26b6c5e16f58708ad1b.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 01:43:46",
-   "last_report": "2026-12-07 01:43:46",
+   "last_report": "2026-12-07 01:51:39",
    "messages": [
     {
      "report_id": "1579312429672833147",
@@ -16557,6 +16569,18 @@
      "filed_at": "2026-12-07 01:43:46",
      "status": "rejected",
      "responded_at": "2026-12-07 01:47:15"
+    },
+    {
+     "report_id": "1579314415227113525",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga lost 50% of his eyesight",
+     "message_id": "1579314408470089779",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579314408470089779",
+     "filed_at": "2026-12-07 01:51:39",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16586,13 +16610,13 @@
   },
   "1578151422044799104": {
    "username": "obsceneprophet",
-   "display_name": "revana",
+   "display_name": "bulimic",
    "avatar_url": "https://cdn.discordapp.com/avatars/1578151422044799104/6b4de51fbaec9c089f45ff5fc31c836d.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "filed",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 01:49:59",
-   "last_report": "2026-12-07 01:49:59",
+   "last_report": "2026-12-07 01:50:57",
    "messages": [
     {
      "report_id": "1579313996899557516",
@@ -16605,10 +16629,22 @@
      "filed_at": "2026-12-07 01:49:59",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579314240521642185",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "hey chink",
+     "message_id": "1579314234838360075",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579314234838360075",
+     "filed_at": "2026-12-07 01:50:57",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 01:51:37"
     }
    ]
   }
  },
  "count": 86,
- "updated_at": "2026-12-07 01:50:04"
+ "updated_at": "2026-12-07 01:51:40"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 13:42:17",
+ "updated_at": "2026-12-07 13:43:54",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -987,7 +987,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41405,
-   "reports": 727,
+   "reports": 730,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1142,7 +1142,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 727
+     "reports": 730
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1891,7 +1891,7 @@
   "1563281124468330638": {
    "name": "..",
    "icon": "https://cdn.discordapp.com/icons/1563281124468330638/e7a127021ea9fbe2ef283790ef678554.png?size=1024",
-   "member_count": 413,
+   "member_count": 414,
    "reports": 85,
    "channels": {
     "1573501729864024235": {
@@ -2748,11 +2748,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579490005259386912": {
-     "name": "・gift",
-     "type": "text",
-     "reports": 0
-    },
     "1579490172922372177": {
      "name": "hellure's channel",
      "type": "voice",
@@ -2766,6 +2761,11 @@
     "1579491705273712841": {
      "name": "Ado's channel",
      "type": "voice",
+     "reports": 0
+    },
+    "1579493257472253953": {
+     "name": "・gift",
+     "type": "text",
      "reports": 0
     }
    }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 14:22:35",
+ "updated_at": "2026-12-07 14:24:12",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -972,7 +972,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41399,
-   "reports": 764,
+   "reports": 765,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1127,7 +1127,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 764
+     "reports": 765
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -2302,11 +2302,6 @@
      "type": "voice",
      "reports": 0
     },
-    "1579371126390399038": {
-     "name": "VØ stalk's room",
-     "type": "voice",
-     "reports": 0
-    },
     "1579416030437179453": {
      "name": "・txt",
      "type": "text",
@@ -2765,6 +2760,11 @@
     },
     "1579502009495588974": {
      "name": "nina's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579503799041663088": {
+     "name": "sly fox's channel",
      "type": "voice",
      "reports": 0
     }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 03:48:12",
+ "updated_at": "2026-12-07 03:49:48",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -972,7 +972,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41375,
-   "reports": 261,
+   "reports": 267,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1127,7 +1127,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 261
+     "reports": 267
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -2315,6 +2315,11 @@
     "1572136878554091592": {
      "name": "$",
      "type": "category",
+     "reports": 0
+    },
+    "1579343963163336854": {
+     "name": "正  Korilakkuma  正",
+     "type": "voice",
      "reports": 0
     }
    }

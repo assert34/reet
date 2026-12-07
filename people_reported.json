@@ -27101,10 +27101,10 @@
    "display_name": "esi",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
-   "reports": 3,
-   "status": "rejected",
+   "reports": 4,
+   "status": "acknowledged",
    "first_report": "2026-12-07 06:18:56",
-   "last_report": "2026-12-07 11:58:26",
+   "last_report": "2026-12-07 12:04:49",
    "messages": [
     {
      "report_id": "1579381681444491357",
@@ -27141,6 +27141,18 @@
      "filed_at": "2026-12-07 11:58:26",
      "status": "rejected",
      "responded_at": "2026-12-07 12:01:17"
+    },
+    {
+     "report_id": "1579468725696864287",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_icaam",
+     "content": "Nisa got limited for talking to underage kids",
+     "message_id": "1579468641341280280",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579468641341280280",
+     "filed_at": "2026-12-07 12:04:49",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:05:21"
     }
    ]
   },
@@ -31914,7 +31926,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:03:20",
    "last_report": "2026-12-07 12:03:20",
    "messages": [
@@ -31927,12 +31939,36 @@
      "message_id": "1579468323593261117",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579468323593261117",
      "filed_at": "2026-12-07 12:03:20",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:05:24"
+    }
+   ]
+  },
+  "1163437099932979201": {
+   "username": "9hoursago",
+   "display_name": "9h",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1163437099932979201/b437d362d42f9fe84f11822c4819a246.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 12:04:41",
+   "last_report": "2026-12-07 12:04:41",
+   "messages": [
+    {
+     "report_id": "1579468690334679232",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "gay cuck",
+     "message_id": "1579468632457740381",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579468632457740381",
+     "filed_at": "2026-12-07 12:04:41",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:05:23"
     }
    ]
   }
  },
- "count": 325,
- "updated_at": "2026-12-07 12:04:07"
+ "count": 326,
+ "updated_at": "2026-12-07 12:05:43"
 }

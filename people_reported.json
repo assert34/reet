@@ -18593,10 +18593,10 @@
    "display_name": ";",
    "avatar_url": "https://cdn.discordapp.com/avatars/1539067459812986894/4f0b7aeae42dd5bc2525167e063c5bf4.png?size=1024",
    "pfp": "assets/people/intizarr/pfp.png",
-   "reports": 6,
+   "reports": 7,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:41:46",
-   "last_report": "2026-12-07 05:40:32",
+   "last_report": "2026-12-07 11:55:43",
    "messages": [
     {
      "report_id": "1579311929342562415",
@@ -18669,6 +18669,18 @@
      "filed_at": "2026-12-07 05:40:32",
      "status": "acknowledged",
      "responded_at": "2026-12-07 05:42:12"
+    },
+    {
+     "report_id": "1579466431622545511",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "that nigger",
+     "message_id": "1579466427377655841",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579466427377655841",
+     "filed_at": "2026-12-07 11:55:43",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -27089,10 +27101,10 @@
    "display_name": "esi",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 06:18:56",
-   "last_report": "2026-12-07 06:18:56",
+   "last_report": "2026-12-07 11:55:51",
    "messages": [
     {
      "report_id": "1579381681444491357",
@@ -27105,6 +27117,18 @@
      "filed_at": "2026-12-07 06:18:56",
      "status": "rejected",
      "responded_at": "2026-12-07 06:21:32"
+    },
+    {
+     "report_id": "1579466466489663489",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "loser",
+     "message_id": "1579466461884321863",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579466461884321863",
+     "filed_at": "2026-12-07 11:55:51",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -30919,8 +30943,8 @@
      "message_id": "1579465401400561685",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579465401400561685",
      "filed_at": "2026-12-07 11:51:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 11:53:04"
+     "status": "rejected",
+     "responded_at": "2026-12-07 11:55:07"
     },
     {
      "report_id": "1579465642610790461",
@@ -30931,8 +30955,8 @@
      "message_id": "1579465638894768224",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579465638894768224",
      "filed_at": "2026-12-07 11:52:34",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 11:53:03"
+     "status": "rejected",
+     "responded_at": "2026-12-07 11:55:07"
     }
    ]
   },
@@ -31758,7 +31782,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1122877410468180108/335399752ac279a28e47d2fdde13a6ee.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 11:52:21",
    "last_report": "2026-12-07 11:52:21",
    "messages": [
@@ -31771,12 +31795,36 @@
      "message_id": "1579465553532293173",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579465553532293173",
      "filed_at": "2026-12-07 11:52:21",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 11:53:04"
+     "status": "rejected",
+     "responded_at": "2026-12-07 11:55:08"
+    }
+   ]
+  },
+  "1568035799935750254": {
+   "username": "tard4",
+   "display_name": "retard",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1568035799935750254/82e5d41344d107cc55e83646f20b51fc.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 11:55:13",
+   "last_report": "2026-12-07 11:55:13",
+   "messages": [
+    {
+     "report_id": "1579466307215167630",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_self_harm_encouragement",
+     "content": "GO DIE",
+     "message_id": "1579466302928588842",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579466302928588842",
+     "filed_at": "2026-12-07 11:55:13",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 320,
- "updated_at": "2026-12-07 11:54:29"
+ "count": 321,
+ "updated_at": "2026-12-07 11:56:05"
 }

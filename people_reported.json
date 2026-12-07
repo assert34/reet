@@ -14586,7 +14586,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1189763204860084234/6c3bf1accd8bd90036bac02c11edc8c4.png?size=1024",
    "pfp": "assets\\people\\b0sh\\pfp.png",
    "reports": 6,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 01:07:47",
    "last_report": "2026-12-07 05:37:46",
    "messages": [
@@ -14647,8 +14647,8 @@
      "message_id": "1579371133374038026",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579371133374038026",
      "filed_at": "2026-12-07 05:37:05",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:38:02"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:40:10"
     },
     {
      "report_id": "1579371320523751426",
@@ -14659,8 +14659,8 @@
      "message_id": "1579371309178032220",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579371309178032220",
      "filed_at": "2026-12-07 05:37:46",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:38:01"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:40:06"
     }
    ]
   },
@@ -23345,10 +23345,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 6,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 05:38:38",
+   "last_report": "2026-12-07 05:40:22",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23395,8 +23395,8 @@
      "message_id": "1579371240811012188",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371240811012188",
      "filed_at": "2026-12-07 05:37:29",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:38:03"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:40:08"
     },
     {
      "report_id": "1579371351054229536",
@@ -23407,8 +23407,8 @@
      "message_id": "1579371344624230435",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371344624230435",
      "filed_at": "2026-12-07 05:37:54",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:38:02"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:40:06"
     },
     {
      "report_id": "1579371536014381119",
@@ -23419,6 +23419,54 @@
      "message_id": "1579371527781220454",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371527781220454",
      "filed_at": "2026-12-07 05:38:38",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:09"
+    },
+    {
+     "report_id": "1579371613529313302",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Freshly embalmed looking ass nigga",
+     "message_id": "1579371608684892313",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371608684892313",
+     "filed_at": "2026-12-07 05:38:56",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:07"
+    },
+    {
+     "report_id": "1579371796325466162",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Prehistoric dragonfly looking ass nigga",
+     "message_id": "1579371791141568533",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371791141568533",
+     "filed_at": "2026-12-07 05:39:40",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:06"
+    },
+    {
+     "report_id": "1579371906698575977",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Transgender superman looking ass nigga",
+     "message_id": "1579371901246251189",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371901246251189",
+     "filed_at": "2026-12-07 05:40:06",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579371972578770995",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Dork nigga shit",
+     "message_id": "1579371964840288297",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371964840288297",
+     "filed_at": "2026-12-07 05:40:22",
      "status": "filed",
      "responded_at": null
     }
@@ -23467,8 +23515,8 @@
      "message_id": "1579371458377810062",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579371458377810062",
      "filed_at": "2026-12-07 05:38:21",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:05"
     }
    ]
   },
@@ -23502,7 +23550,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1484345626601721952/7fe5faec11c0fcbc336861637efc550c.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 05:37:48",
    "last_report": "2026-12-07 05:37:48",
    "messages": [
@@ -23515,12 +23563,84 @@
      "message_id": "1579371323358969948",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579371323358969948",
      "filed_at": "2026-12-07 05:37:48",
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:40:07"
+    }
+   ]
+  },
+  "1574607368761909386": {
+   "username": "gballer999",
+   "display_name": "?",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1574607368761909386/8a6b147bbef61557a6204a03e5c2cee4.png?size=1024",
+   "pfp": null,
+   "reports": 3,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:39:00",
+   "last_report": "2026-12-07 05:39:07",
+   "messages": [
+    {
+     "report_id": "1579371629664800940",
+     "server": "stab part 2",
+     "channel": "chat",
+     "reason": "sub_csam",
+     "content": "LOL!",
+     "message_id": "1579371617606176779",
+     "jump_url": "https://discord.com/channels/1574897410688294914/1579355660951494706/1579371617606176779",
+     "filed_at": "2026-12-07 05:39:00",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 05:38:02"
+     "responded_at": "2026-12-07 05:40:06"
+    },
+    {
+     "report_id": "1579371643090767905",
+     "server": "stab part 2",
+     "channel": "chat",
+     "reason": "sub_csam",
+     "content": "LOL!",
+     "message_id": "1579371630268911668",
+     "jump_url": "https://discord.com/channels/1574897410688294914/1579355660951494706/1579371630268911668",
+     "filed_at": "2026-12-07 05:39:03",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:05"
+    },
+    {
+     "report_id": "1579371656512807034",
+     "server": "stab part 2",
+     "channel": "chat",
+     "reason": "sub_csam",
+     "content": "LOL!",
+     "message_id": "1579371632538034187",
+     "jump_url": "https://discord.com/channels/1574897410688294914/1579355660951494706/1579371632538034187",
+     "filed_at": "2026-12-07 05:39:07",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:05"
+    }
+   ]
+  },
+  "1433793606124310662": {
+   "username": "fantasy2018",
+   "display_name": "fantasy2018",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1433793606124310662/c903e3c7358eb03fd3be0e9e45dfe9e1.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:39:59",
+   "last_report": "2026-12-07 05:39:59",
+   "messages": [
+    {
+     "report_id": "1579371876319494194",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "this savage nigga shit sucks",
+     "message_id": "1579371825849303221",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579371825849303221",
+     "filed_at": "2026-12-07 05:39:59",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:40:05"
     }
    ]
   }
  },
- "count": 202,
- "updated_at": "2026-12-07 05:38:47"
+ "count": 204,
+ "updated_at": "2026-12-07 05:40:23"
 }

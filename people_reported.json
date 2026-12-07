@@ -15103,8 +15103,8 @@
      "message_id": "1579395881533181954",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579395881533181954",
      "filed_at": "2026-12-07 07:15:33",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:28"
     }
    ]
   },
@@ -18703,8 +18703,8 @@
      "message_id": "1579395804836405269",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579395804836405269",
      "filed_at": "2026-12-07 07:15:06",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:15:23"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:17:27"
     },
     {
      "report_id": "1579395939087425567",
@@ -18715,8 +18715,8 @@
      "message_id": "1579395920854782055",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579395920854782055",
      "filed_at": "2026-12-07 07:15:36",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:28"
     },
     {
      "report_id": "1579396160249012235",
@@ -18727,8 +18727,8 @@
      "message_id": "1579396151042510959",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579396151042510959",
      "filed_at": "2026-12-07 07:16:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:28"
     }
    ]
   },
@@ -21211,8 +21211,8 @@
      "message_id": "1579396101281292373",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579396101281292373",
      "filed_at": "2026-12-07 07:16:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:30"
     }
    ]
   },
@@ -25721,10 +25721,10 @@
    "display_name": "filip",
    "avatar_url": "https://cdn.discordapp.com/avatars/1358005456047706232/15048428b5712d9197eee4a98b7a8f4b.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:30:11",
-   "last_report": "2026-12-07 07:14:10",
+   "last_report": "2026-12-07 07:17:10",
    "messages": [
     {
      "report_id": "1579384511895183450",
@@ -25759,8 +25759,20 @@
      "message_id": "1579395576695365644",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579395576695365644",
      "filed_at": "2026-12-07 07:14:10",
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:17:25"
+    },
+    {
+     "report_id": "1579396334220214313",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "this nigga plat 2",
+     "message_id": "1579396329313144964",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579396329313144964",
+     "filed_at": "2026-12-07 07:17:10",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 07:15:23"
+     "responded_at": "2026-12-07 07:17:25"
     }
    ]
   },
@@ -25839,12 +25851,12 @@
   "1579141830660984912": {
    "username": "c_m_x_u_p_r_q_z_m",
    "display_name": "leap",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1579141830660984912/e66eb954822d8a97bc668dc95fb3fe82.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1579141830660984912/fbda3f142520fe682fbad1d498ec4d6f.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:34:02",
-   "last_report": "2026-12-07 07:10:46",
+   "last_report": "2026-12-07 07:17:22",
    "messages": [
     {
      "report_id": "1579385477776277568",
@@ -25929,6 +25941,30 @@
      "filed_at": "2026-12-07 07:10:46",
      "status": "rejected",
      "responded_at": "2026-12-07 07:13:16"
+    },
+    {
+     "report_id": "1579396241480093708",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "so you’re a whore on discord and you want to be white",
+     "message_id": "1579396231568957582",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579396231568957582",
+     "filed_at": "2026-12-07 07:16:48",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:29"
+    },
+    {
+     "report_id": "1579396385378402306",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga u can’t even tell the difference between than and then",
+     "message_id": "1579396375676723281",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579396375676723281",
+     "filed_at": "2026-12-07 07:17:22",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:28"
     }
    ]
   },
@@ -26562,7 +26598,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1182919886809337917/187fd164e620f6c046d960998c1f9705.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 07:15:28",
    "last_report": "2026-12-07 07:15:28",
    "messages": [
@@ -26575,12 +26611,12 @@
      "message_id": "1579395855432024147",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579395855432024147",
      "filed_at": "2026-12-07 07:15:28",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:17:30"
     }
    ]
   }
  },
  "count": 245,
- "updated_at": "2026-12-07 07:16:48"
+ "updated_at": "2026-12-07 07:18:24"
 }

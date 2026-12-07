@@ -55,7 +55,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 3,
-    "closed": 282,
+    "closed": 284,
     "received": 307
    },
    "channels": {
@@ -65,7 +65,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 3,
-      "closed": 282,
+      "closed": 284,
       "received": 307
      },
      "reasons": {
@@ -232,7 +232,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 51,
+    "closed": 52,
     "received": 55
    },
    "channels": {
@@ -302,7 +302,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 17,
+      "closed": 18,
       "received": 19
      },
      "reasons": {
@@ -12821,8 +12821,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 05:24:36",
-   "status": "received",
-   "responded_at": "2026-12-07 05:25:50"
+   "status": "closed",
+   "responded_at": "2026-12-07 05:27:51"
   },
   {
    "id": "1579368083154272378",
@@ -12833,28 +12833,28 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 05:24:54",
-   "status": "received",
-   "responded_at": "2026-12-07 05:25:49"
+   "status": "closed",
+   "responded_at": "2026-12-07 05:27:51"
   }
  ],
- "messages_analyzed": 165131,
+ "messages_analyzed": 165247,
  "violations_found": 7195,
  "reports_queued": 7195,
  "reports_filed": 4430,
  "reports_failed": 41,
  "last_report_time": "2026-12-07 05:24:54",
  "outcome_actioned": 305,
- "outcome_closed": 1922,
+ "outcome_closed": 1925,
  "outcome_received": 2596,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 05:27:32",
+ "saved_at": "2026-12-07 05:29:07",
  "summary": {
   "filed": 4430,
   "accepted": 305,
-  "denied": 1922,
+  "denied": 1925,
   "failed": 41,
-  "pending": 2162,
+  "pending": 2159,
   "accept_rate": 6.88,
-  "markdown": "## Reporter\n4,430 filed\n305 accepted · 1,922 denied · 41 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,430 filed\n305 accepted · 1,925 denied · 41 failed\n-# 7% accepted"
  }
 }

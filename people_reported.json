@@ -18818,13 +18818,13 @@
   },
   "1557844291953369270": {
    "username": "crazyvjsagasf2451",
-   "display_name": "crazy",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1557844291953369270/586388ce696f7b61e7a68f562988df69.png?size=1024",
+   "display_name": "i’m going crazy",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1557844291953369270/1f3363bd7175121ed20baed716e511b1.png?size=1024",
    "pfp": "assets/people/crazyvjsagasf2451/pfp.png",
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:03:04",
-   "last_report": "2026-12-07 02:42:55",
+   "last_report": "2026-12-07 11:05:13",
    "messages": [
     {
      "report_id": "1579317288362971340",
@@ -18885,6 +18885,18 @@
      "filed_at": "2026-12-07 02:42:55",
      "status": "rejected",
      "responded_at": "2026-12-07 02:45:12"
+    },
+    {
+     "report_id": "1579453725058269205",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Niggas smiling too much",
+     "message_id": "1579453719521530021",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579453719521530021",
+     "filed_at": "2026-12-07 11:05:13",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:05:50"
     }
    ]
   },
@@ -30559,8 +30571,8 @@
      "message_id": "1579452903448649729",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579452903448649729",
      "filed_at": "2026-12-07 11:04:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:05:52"
     },
     {
      "report_id": "1579453482723708989",
@@ -30571,8 +30583,8 @@
      "message_id": "1579453119094460479",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579453119094460479",
      "filed_at": "2026-12-07 11:04:19",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:05:51"
     },
     {
      "report_id": "1579453507533017148",
@@ -30583,8 +30595,8 @@
      "message_id": "1579453270202646579",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579453270202646579",
      "filed_at": "2026-12-07 11:04:21",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:05:51"
     }
    ]
   },
@@ -30787,8 +30799,8 @@
      "message_id": "1579452916446531657",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579452916446531657",
      "filed_at": "2026-12-07 11:04:13",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 11:05:51"
     }
    ]
   },
@@ -30902,5 +30914,5 @@
   }
  },
  "count": 304,
- "updated_at": "2026-12-07 11:04:42"
+ "updated_at": "2026-12-07 11:06:18"
 }

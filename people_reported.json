@@ -17369,10 +17369,10 @@
    "display_name": "alycia",
    "avatar_url": "https://cdn.discordapp.com/avatars/1565203658227060832/9f6cb0571390df84222955f726de39ec.png?size=1024",
    "pfp": "assets/people/almostxdead/pfp.png",
-   "reports": 2,
+   "reports": 3,
    "status": "filed",
    "first_report": "2026-12-07 02:15:15",
-   "last_report": "2026-12-07 02:18:33",
+   "last_report": "2026-12-07 09:33:51",
    "messages": [
     {
      "report_id": "1579290156198797384",
@@ -17397,6 +17397,18 @@
      "filed_at": "2026-12-07 02:18:33",
      "status": "rejected",
      "responded_at": "2026-12-07 02:20:52"
+    },
+    {
+     "report_id": "1579430730386382849",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "LMAO U FAMOUS NIGGA",
+     "message_id": "1579430701248282727",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579430701248282727",
+     "filed_at": "2026-12-07 09:33:51",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -29695,8 +29707,8 @@
      "message_id": "1579430035310379059",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579430035310379059",
      "filed_at": "2026-12-07 09:31:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:33:50"
     },
     {
      "report_id": "1579430153006882816",
@@ -29707,8 +29719,8 @@
      "message_id": "1579430146941784115",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579430146941784115",
      "filed_at": "2026-12-07 09:31:33",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 09:31:48"
+     "status": "rejected",
+     "responded_at": "2026-12-07 09:33:50"
     }
    ]
   },
@@ -29735,8 +29747,32 @@
      "responded_at": "2026-12-07 09:27:44"
     }
    ]
+  },
+  "1495445699314323547": {
+   "username": "zachary9656_24111",
+   "display_name": "davids cat",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1495445699314323547/733595c8dd0425d4446ea68e83efd0e0.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 09:34:10",
+   "last_report": "2026-12-07 09:34:10",
+   "messages": [
+    {
+     "report_id": "1579430810455375945",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas been cheatin",
+     "message_id": "1579430804386226259",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579429780712067072/1579430804386226259",
+     "filed_at": "2026-12-07 09:34:10",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 289,
- "updated_at": "2026-12-07 09:33:09"
+ "count": 290,
+ "updated_at": "2026-12-07 09:34:46"
 }

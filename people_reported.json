@@ -32550,7 +32550,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/777216774608519248/cc27a9f707377280e56020f6212cff40.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:45:56",
    "last_report": "2026-12-07 12:55:00",
    "messages": [
@@ -32575,8 +32575,8 @@
      "message_id": "1579480941129371709",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579480941129371709",
      "filed_at": "2026-12-07 12:55:00",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:56:29"
     }
    ]
   },
@@ -32585,10 +32585,10 @@
    "display_name": "Pheona",
    "avatar_url": "https://cdn.discordapp.com/avatars/1554247533600055299/50fa70058214d2347c27b9a1ee84ab6c.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "filed",
+   "reports": 3,
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:47:55",
-   "last_report": "2026-12-07 12:55:12",
+   "last_report": "2026-12-07 12:56:20",
    "messages": [
     {
      "report_id": "1579479569474392154",
@@ -32611,8 +32611,20 @@
      "message_id": "1579481399965261976",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579481399965261976",
      "filed_at": "2026-12-07 12:55:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:56:29"
+    },
+    {
+     "report_id": "1579481690068222023",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga left colle to get home schooled",
+     "message_id": "1579481682476540080",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579481682476540080",
+     "filed_at": "2026-12-07 12:56:20",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:56:29"
     }
    ]
   },
@@ -32622,7 +32634,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 12:55:02",
    "last_report": "2026-12-07 12:55:02",
    "messages": [
@@ -32635,12 +32647,48 @@
      "message_id": "1579481314912899174",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579481314912899174",
      "filed_at": "2026-12-07 12:55:02",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:56:31"
+    }
+   ]
+  },
+  "759211239560839208": {
+   "username": "p0k3monl3gend",
+   "display_name": "root",
+   "avatar_url": "https://cdn.discordapp.com/avatars/759211239560839208/1f3b243400f1f267c2cdb8e9634e8156.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 12:56:00",
+   "last_report": "2026-12-07 12:56:44",
+   "messages": [
+    {
+     "report_id": "1579481606719012945",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga thought he was a Viking",
+     "message_id": "1579481602650804245",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579481602650804245",
+     "filed_at": "2026-12-07 12:56:00",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:56:31"
+    },
+    {
+     "report_id": "1579481789809041518",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "this nigga still slaves hc",
+     "message_id": "1579481783513125017",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579481783513125017",
+     "filed_at": "2026-12-07 12:56:44",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 337,
- "updated_at": "2026-12-07 12:55:31"
+ "count": 338,
+ "updated_at": "2026-12-07 12:57:08"
 }

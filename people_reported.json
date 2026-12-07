@@ -31049,10 +31049,10 @@
    "display_name": "waeww",
    "avatar_url": "https://cdn.discordapp.com/avatars/1472939303163396307/2955c5b53ba73a4666fe68b2922e8f45.png?size=1024",
    "pfp": null,
-   "reports": 15,
+   "reports": 17,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:48:39",
-   "last_report": "2026-12-07 11:24:57",
+   "last_report": "2026-12-07 12:14:12",
    "messages": [
     {
      "report_id": "1579449558226964623",
@@ -31233,6 +31233,30 @@
      "filed_at": "2026-12-07 11:24:57",
      "status": "rejected",
      "responded_at": "2026-12-07 11:28:29"
+    },
+    {
+     "report_id": "1579471080362614826",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579470529553895475",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579470529553895475",
+     "filed_at": "2026-12-07 12:14:11",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579471087593455679",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579470651998081238",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579470651998081238",
+     "filed_at": "2026-12-07 12:14:12",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32030,5 +32054,5 @@
   }
  },
  "count": 327,
- "updated_at": "2026-12-07 12:13:45"
+ "updated_at": "2026-12-07 12:15:21"
 }

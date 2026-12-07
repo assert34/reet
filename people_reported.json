@@ -22433,10 +22433,10 @@
    "display_name": "akii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1315159331087585301/cd078b146e1117bf1681520d11c69aee.png?size=1024",
    "pfp": null,
-   "reports": 29,
+   "reports": 31,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:05:23",
-   "last_report": "2026-12-07 07:47:34",
+   "last_report": "2026-12-07 07:51:29",
    "messages": [
     {
      "report_id": "1579348070393446410",
@@ -22785,6 +22785,30 @@
      "filed_at": "2026-12-07 07:47:34",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:48:58"
+    },
+    {
+     "report_id": "1579404805946740849",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga snuck in there",
+     "message_id": "1579404769766674523",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579404769766674523",
+     "filed_at": "2026-12-07 07:50:50",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:51:02"
+    },
+    {
+     "report_id": "1579404968811569296",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "pedo nigga",
+     "message_id": "1579404963359096904",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579404963359096904",
+     "filed_at": "2026-12-07 07:51:29",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -27617,10 +27641,10 @@
    "display_name": "wjsq",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
-   "reports": 18,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:37:57",
-   "last_report": "2026-12-07 07:49:02",
+   "last_report": "2026-12-07 07:51:59",
    "messages": [
     {
      "report_id": "1579401563288633344",
@@ -27835,6 +27859,30 @@
      "message_id": "1579404344133025823",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579404344133025823",
      "filed_at": "2026-12-07 07:49:02",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:51:02"
+    },
+    {
+     "report_id": "1579404835776626718",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "sitting on ur shitty user",
+     "message_id": "1579404828906496075",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579404828906496075",
+     "filed_at": "2026-12-07 07:50:57",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:51:01"
+    },
+    {
+     "report_id": "1579405096976916592",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "she made a pedo joke to me btw",
+     "message_id": "1579405090371141643",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405090371141643",
+     "filed_at": "2026-12-07 07:51:59",
      "status": "filed",
      "responded_at": null
     }
@@ -27911,8 +27959,32 @@
      "responded_at": "2026-12-07 07:48:57"
     }
    ]
+  },
+  "1504387264606900355": {
+   "username": "ruinedarms",
+   "display_name": "Holy World Babymuzan™ 正",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1504387264606900355/374dbae7e75c03b9b9122f3fdc9897c4.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 07:51:50",
+   "last_report": "2026-12-07 07:51:50",
+   "messages": [
+    {
+     "report_id": "1579405058116947978",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "I'll break your jaw",
+     "message_id": "1579405052135608436",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579401702765756496/1579405052135608436",
+     "filed_at": "2026-12-07 07:51:50",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 258,
- "updated_at": "2026-12-07 07:50:25"
+ "count": 259,
+ "updated_at": "2026-12-07 07:52:01"
 }

@@ -15149,10 +15149,10 @@
    "display_name": "awake",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": "assets\\people\\79784773733792\\pfp.png",
-   "reports": 6,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:09:22",
-   "last_report": "2026-12-07 08:38:14",
+   "last_report": "2026-12-07 08:39:04",
    "messages": [
     {
      "report_id": "1579273578153779270",
@@ -15225,6 +15225,42 @@
      "filed_at": "2026-12-07 08:38:14",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:38:34"
+    },
+    {
+     "report_id": "1579416928454180865",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "stupid kelvin cuck",
+     "message_id": "1579416924499083275",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416924499083275",
+     "filed_at": "2026-12-07 08:39:00",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579416940127199233",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Cuck",
+     "message_id": "1579416935894880287",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416935894880287",
+     "filed_at": "2026-12-07 08:39:03",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579416947173359687",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Cuck",
+     "message_id": "1579416943306477599",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416943306477599",
+     "filed_at": "2026-12-07 08:39:04",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -29039,8 +29075,32 @@
      "responded_at": "2026-12-07 08:36:31"
     }
    ]
+  },
+  "805667937960329246": {
+   "username": "sadmodel",
+   "display_name": "apr",
+   "avatar_url": "https://cdn.discordapp.com/avatars/805667937960329246/5d448820ce856bb25a9b54fa78a18981.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 08:39:14",
+   "last_report": "2026-12-07 08:39:14",
+   "messages": [
+    {
+     "report_id": "1579416986361004154",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "dumb cuck bro",
+     "message_id": "1579416982262911118",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579416982262911118",
+     "filed_at": "2026-12-07 08:39:14",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 272,
- "updated_at": "2026-12-07 08:38:38"
+ "count": 273,
+ "updated_at": "2026-12-07 08:40:14"
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 01:38:54",
+ "updated_at": "2026-12-07 01:40:30",
  "count": 15,
  "servers": {
   "1265805611908730931": {
@@ -574,7 +574,7 @@
    "name": "Der Hood Entertainment",
    "icon": "https://cdn.discordapp.com/icons/1337095566550896663/82246938311ad32742051eb1b997fe50.png?size=1024",
    "member_count": 52036,
-   "reports": 0,
+   "reports": 2,
    "channels": {
     "1543342679377838110": {
      "name": "applications",
@@ -836,11 +836,6 @@
      "type": "news",
      "reports": 0
     },
-    "1579193406435893289": {
-     "name": "___hidden___",
-     "type": "text",
-     "reports": 0
-    },
     "1517954360825483384": {
      "name": "___hidden___",
      "type": "text",
@@ -919,7 +914,7 @@
     "1513347498708701206": {
      "name": "﹕chat",
      "type": "text",
-     "reports": 0
+     "reports": 2
     },
     "1578949235611537408": {
      "name": "___hidden___",
@@ -934,11 +929,6 @@
     "1524720124152512544": {
      "name": "___hidden___",
      "type": "text",
-     "reports": 0
-    },
-    "1579309878663446628": {
-     "name": "go_ax's channel",
-     "type": "voice",
      "reports": 0
     },
     "1356323415933456416": {
@@ -1005,14 +995,19 @@
      "name": "📊 // GAME STATS",
      "type": "category",
      "reports": 0
+    },
+    "1579311493726601286": {
+     "name": "go_ax's channel",
+     "type": "voice",
+     "reports": 0
     }
    }
   },
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41371,
-   "reports": 144,
+   "member_count": 41373,
+   "reports": 146,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1167,7 +1162,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 144
+     "reports": 146
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -1588,7 +1583,7 @@
    "name": "Chatpacks #2026",
    "icon": "https://cdn.discordapp.com/icons/1551200149248671824/a_b96677c1de44bafe4b7b2c7385bd533e.gif?size=1024",
    "member_count": 470,
-   "reports": 1,
+   "reports": 3,
    "channels": {
     "1551206848407801927": {
      "name": "___hidden___",
@@ -1663,7 +1658,7 @@
     "1579254705597583451": {
      "name": "txt",
      "type": "text",
-     "reports": 1
+     "reports": 3
     },
     "1579258273872224358": {
      "name": "___hidden___",
@@ -2676,7 +2671,7 @@
    "name": "study group",
    "icon": "https://cdn.discordapp.com/icons/1566579500710371340/20500fc5cfec606619f6c1e019e76767.png?size=1024",
    "member_count": 1097,
-   "reports": 6,
+   "reports": 7,
    "channels": {
     "1577784791624061040": {
      "name": "___hidden___",
@@ -2841,7 +2836,7 @@
     "1579310156079038534": {
      "name": "・msg",
      "type": "text",
-     "reports": 1
+     "reports": 2
     }
    }
   },

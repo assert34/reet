@@ -54,20 +54,20 @@
    "icon": "assets/hood_customs/pfp.png",
    "reports": 810,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 3,
-    "closed": 624,
-    "received": 723
+    "closed": 627,
+    "received": 724
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
      "reports": 810,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 3,
-      "closed": 624,
-      "received": 723
+      "closed": 627,
+      "received": 724
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 474,
@@ -236,10 +236,10 @@
    "icon": "assets/strongest/pfp.png",
    "reports": 26,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 6,
     "closed": 17,
-    "received": 24
+    "received": 25
    },
    "channels": {
     "1579268931657539749": {
@@ -307,10 +307,10 @@
      "name": "・txt",
      "reports": 9,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 2,
       "closed": 6,
-      "received": 8
+      "received": 9
      },
      "reasons": {
       "threatening_behavior": 4,
@@ -373,10 +373,10 @@
    "icon": "assets/study_group/pfp.png",
    "reports": 290,
    "statuses": {
-    "pending": 2,
+    "pending": 0,
     "actioned": 0,
-    "closed": 248,
-    "received": 282
+    "closed": 249,
+    "received": 283
    },
    "channels": {
     "1579252250084376707": {
@@ -528,10 +528,10 @@
      "name": "・msg",
      "reports": 15,
      "statuses": {
-      "pending": 2,
+      "pending": 0,
       "actioned": 0,
-      "closed": 12,
-      "received": 13
+      "closed": 13,
+      "received": 14
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 10,
@@ -13036,8 +13036,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 15:30:41",
-   "status": "received",
-   "responded_at": "2026-12-07 15:31:54"
+   "status": "closed",
+   "responded_at": "2026-12-07 15:34:00"
   },
   {
    "id": "1579520696999092364",
@@ -13048,8 +13048,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 15:31:20",
-   "status": "received",
-   "responded_at": "2026-12-07 15:31:54"
+   "status": "closed",
+   "responded_at": "2026-12-07 15:33:57"
   },
   {
    "id": "1579520892818559166",
@@ -13072,8 +13072,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 15:32:27",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 15:33:57"
   },
   {
    "id": "1579520986246684854",
@@ -13084,8 +13084,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 15:32:29",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 15:33:56"
   },
   {
    "id": "1579521104173867098",
@@ -13096,28 +13096,28 @@
    "reason": "threatening_behavior",
    "confidence": 0.9,
    "filed_at": "2026-12-07 15:32:57",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 15:33:57"
   }
  ],
- "messages_analyzed": 212311,
+ "messages_analyzed": 212328,
  "violations_found": 8183,
  "reports_queued": 8183,
  "reports_filed": 5619,
  "reports_failed": 80,
  "last_report_time": "2026-12-07 15:32:57",
  "outcome_actioned": 314,
- "outcome_closed": 2770,
- "outcome_received": 3674,
+ "outcome_closed": 2775,
+ "outcome_received": 3679,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 15:33:28",
+ "saved_at": "2026-12-07 15:35:05",
  "summary": {
   "filed": 5619,
   "accepted": 314,
-  "denied": 2770,
+  "denied": 2775,
   "failed": 80,
-  "pending": 2455,
+  "pending": 2450,
   "accept_rate": 5.59,
-  "markdown": "## Reporter\n5,619 filed\n314 accepted · 2,770 denied · 80 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,619 filed\n314 accepted · 2,775 denied · 80 failed\n-# 6% accepted"
  }
 }

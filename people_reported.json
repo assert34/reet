@@ -26657,10 +26657,10 @@
    "display_name": "filip",
    "avatar_url": "https://cdn.discordapp.com/avatars/1358005456047706232/15048428b5712d9197eee4a98b7a8f4b.png?size=1024",
    "pfp": null,
-   "reports": 18,
+   "reports": 19,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:30:11",
-   "last_report": "2026-12-07 08:54:01",
+   "last_report": "2026-12-07 09:13:11",
    "messages": [
     {
      "report_id": "1579384511895183450",
@@ -26877,6 +26877,18 @@
      "filed_at": "2026-12-07 08:54:01",
      "status": "rejected",
      "responded_at": "2026-12-07 08:57:07"
+    },
+    {
+     "report_id": "1579425528971002008",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "yo nigga stop saying ew ya daft cunt",
+     "message_id": "1579425519127232523",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579425519127232523",
+     "filed_at": "2026-12-07 09:13:11",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:13:31"
     }
    ]
   },
@@ -29129,10 +29141,10 @@
    "display_name": "apr",
    "avatar_url": "https://cdn.discordapp.com/avatars/805667937960329246/5d448820ce856bb25a9b54fa78a18981.png?size=1024",
    "pfp": null,
-   "reports": 4,
-   "status": "filed",
+   "reports": 5,
+   "status": "acknowledged",
    "first_report": "2026-12-07 08:39:14",
-   "last_report": "2026-12-07 09:11:52",
+   "last_report": "2026-12-07 09:13:26",
    "messages": [
     {
      "report_id": "1579416986361004154",
@@ -29179,8 +29191,20 @@
      "message_id": "1579424904586207264",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579424904586207264",
      "filed_at": "2026-12-07 09:11:52",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:13:32"
+    },
+    {
+     "report_id": "1579425593991106612",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "u spastic",
+     "message_id": "1579425586064007199",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579425586064007199",
+     "filed_at": "2026-12-07 09:13:26",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:13:30"
     }
    ]
   },
@@ -29555,8 +29579,32 @@
      "responded_at": "2026-12-07 09:07:26"
     }
    ]
+  },
+  "1126552633944064111": {
+   "username": "croydonsavior",
+   "display_name": "$in",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1126552633944064111/25d5573df27d4e3f46b04db66b350f11.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 09:12:53",
+   "last_report": "2026-12-07 09:12:53",
+   "messages": [
+    {
+     "report_id": "1579425454367182889",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "threatening_behavior",
+     "content": "jus showed my freind its not him its just the beat hes tryna flow on and made him good ash",
+     "message_id": "1579425447639257119",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579425447639257119",
+     "filed_at": "2026-12-07 09:12:53",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:13:31"
+    }
+   ]
   }
  },
- "count": 286,
- "updated_at": "2026-12-07 09:12:18"
+ "count": 287,
+ "updated_at": "2026-12-07 09:13:54"
 }

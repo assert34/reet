@@ -54,20 +54,20 @@
    "icon": "assets/hood_customs/pfp.png",
    "reports": 768,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 3,
-    "closed": 598,
-    "received": 688
+    "closed": 599,
+    "received": 689
    },
    "channels": {
     "1572699396192210995": {
      "name": "text",
      "reports": 768,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 3,
-      "closed": 598,
-      "received": 688
+      "closed": 599,
+      "received": 689
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 453,
@@ -375,7 +375,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 224,
+    "closed": 225,
     "received": 258
    },
    "channels": {
@@ -510,7 +510,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 90,
+      "closed": 91,
       "received": 105
      },
      "reasons": {
@@ -13052,8 +13052,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 14:40:05",
-   "status": "received",
-   "responded_at": "2026-12-07 14:40:27"
+   "status": "closed",
+   "responded_at": "2026-12-07 14:42:28"
   },
   {
    "id": "1579507950811218032",
@@ -13064,28 +13064,28 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 14:40:42",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 14:42:29"
   }
  ],
- "messages_analyzed": 208555,
+ "messages_analyzed": 208630,
  "violations_found": 8103,
  "reports_queued": 8103,
  "reports_filed": 5516,
- "reports_failed": 77,
+ "reports_failed": 78,
  "last_report_time": "2026-12-07 14:40:42",
  "outcome_actioned": 314,
- "outcome_closed": 2703,
- "outcome_received": 3583,
+ "outcome_closed": 2705,
+ "outcome_received": 3585,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 14:41:50",
+ "saved_at": "2026-12-07 14:43:27",
  "summary": {
   "filed": 5516,
   "accepted": 314,
-  "denied": 2703,
-  "failed": 77,
-  "pending": 2422,
+  "denied": 2705,
+  "failed": 78,
+  "pending": 2419,
   "accept_rate": 5.69,
-  "markdown": "## Reporter\n5,516 filed\n314 accepted · 2,703 denied · 77 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,516 filed\n314 accepted · 2,705 denied · 78 failed\n-# 6% accepted"
  }
 }

@@ -15617,10 +15617,10 @@
    "display_name": "directing director santeezy",
    "avatar_url": "https://cdn.discordapp.com/guilds/1563281124468330638/users/1105714414969180261/avatars/bb11adcc772e6bc9edda77688ccbf159.png?size=1024",
    "pfp": "assets\\people\\jwcv\\pfp.png",
-   "reports": 23,
+   "reports": 24,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:50:52",
-   "last_report": "2026-12-07 04:37:22",
+   "last_report": "2026-12-07 05:47:26",
    "messages": [
     {
      "report_id": "1579284018149593089",
@@ -15897,6 +15897,18 @@
      "filed_at": "2026-12-07 04:37:22",
      "status": "rejected",
      "responded_at": "2026-12-07 04:40:25"
+    },
+    {
+     "report_id": "1579373753756819538",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "whats up you fuck faggot ass niggas",
+     "message_id": "1579373732747546815",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579373732747546815",
+     "filed_at": "2026-12-07 05:47:26",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -23381,10 +23393,10 @@
    "display_name": "qpot",
    "avatar_url": "https://cdn.discordapp.com/avatars/1030063783491674132/036332d64207bb1331ecffede7ca098b.png?size=1024",
    "pfp": null,
-   "reports": 13,
+   "reports": 14,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:33:24",
-   "last_report": "2026-12-07 05:46:36",
+   "last_report": "2026-12-07 05:48:08",
    "messages": [
     {
      "report_id": "1579370219728539721",
@@ -23527,8 +23539,8 @@
      "message_id": "1579373429000380498",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373429000380498",
      "filed_at": "2026-12-07 05:46:11",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:46:20"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:48:24"
     },
     {
      "report_id": "1579373541844066385",
@@ -23539,8 +23551,20 @@
      "message_id": "1579373536768819233",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373536768819233",
      "filed_at": "2026-12-07 05:46:36",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:48:24"
+    },
+    {
+     "report_id": "1579373928214827079",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Some niggas charge 45 mm 95 proxy",
+     "message_id": "1579373919163388016",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373919163388016",
+     "filed_at": "2026-12-07 05:48:08",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:48:24"
     }
    ]
   },
@@ -23790,7 +23814,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1560129618483224606/f33192953e1d071285a7148b04b103eb.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "filed",
    "first_report": "2026-12-07 05:44:22",
    "last_report": "2026-12-07 05:45:40",
    "messages": [
@@ -23815,8 +23839,8 @@
      "message_id": "1579373300323319851",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373300323319851",
      "filed_at": "2026-12-07 05:45:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:46:21"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:48:25"
     }
    ]
   },
@@ -23851,8 +23875,8 @@
      "message_id": "1579373461477007381",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579373461477007381",
      "filed_at": "2026-12-07 05:46:18",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:48:25"
     }
    ]
   },
@@ -23882,5 +23906,5 @@
   }
  },
  "count": 210,
- "updated_at": "2026-12-07 05:46:49"
+ "updated_at": "2026-12-07 05:48:25"
 }

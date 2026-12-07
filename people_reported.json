@@ -15197,10 +15197,10 @@
    "display_name": "🐍",
    "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/47605e4e9741006fbc67b401048af346.png?size=1024",
    "pfp": "assets\\people\\vv02489\\pfp.png",
-   "reports": 15,
+   "reports": 16,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:46:01",
-   "last_report": "2026-12-07 03:33:39",
+   "last_report": "2026-12-07 03:47:23",
    "messages": [
     {
      "report_id": "1579282798722813994",
@@ -15381,6 +15381,18 @@
      "filed_at": "2026-12-07 03:33:39",
      "status": "rejected",
      "responded_at": "2026-12-07 03:36:11"
+    },
+    {
+     "report_id": "1579343541417676956",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_ncp",
+     "content": "ngl she finna get extorted",
+     "message_id": "1579341746628989052",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579341746628989052",
+     "filed_at": "2026-12-07 03:47:23",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -15641,10 +15653,10 @@
    "display_name": "zay",
    "avatar_url": "https://cdn.discordapp.com/guilds/1391707789830918154/users/1507862307328491682/avatars/e1a40ffb27140efe109713ae3f4834f1.png?size=1024",
    "pfp": "assets/people/loverzay/pfp.png",
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "filed",
    "first_report": "2026-12-07 02:05:15",
-   "last_report": "2026-12-07 02:31:38",
+   "last_report": "2026-12-07 03:47:33",
    "messages": [
     {
      "report_id": "1579287640677548213",
@@ -15669,6 +15681,18 @@
      "filed_at": "2026-12-07 02:31:38",
      "status": "rejected",
      "responded_at": "2026-12-07 02:34:07"
+    },
+    {
+     "report_id": "1579343582299431010",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "mila been a slut",
+     "message_id": "1579342130063745095",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579342130063745095",
+     "filed_at": "2026-12-07 03:47:33",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -19469,10 +19493,10 @@
    "display_name": "Samslayer32",
    "avatar_url": "https://cdn.discordapp.com/avatars/825564762380959755/fc93a0dd2a5b9202ac4b5dd1fbad6f74.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 03:37:09",
-   "last_report": "2026-12-07 03:37:09",
+   "last_report": "2026-12-07 03:47:32",
    "messages": [
     {
      "report_id": "1579340967486554123",
@@ -19485,6 +19509,18 @@
      "filed_at": "2026-12-07 03:37:09",
      "status": "rejected",
      "responded_at": "2026-12-07 03:40:14"
+    },
+    {
+     "report_id": "1579343576167350272",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "sub_other_child_safety",
+     "content": "tylin a 30 year old with the mind of a 12 year old on a tablet he got for christmas 2 years ago",
+     "message_id": "1579341926392668404",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579268931657539749/1579341926392668404",
+     "filed_at": "2026-12-07 03:47:32",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -19511,8 +19547,32 @@
      "responded_at": "2026-12-07 03:40:15"
     }
    ]
+  },
+  "1528815695763083265": {
+   "username": "royal.sol",
+   "display_name": "zivexa",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 03:47:25",
+   "last_report": "2026-12-07 03:47:25",
+   "messages": [
+    {
+     "report_id": "1579343547042373662",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Mila acting like she wasn’t on cam for 5 niggas at once",
+     "message_id": "1579341835405500457",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579341835405500457",
+     "filed_at": "2026-12-07 03:47:25",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 149,
- "updated_at": "2026-12-07 03:46:34"
+ "count": 150,
+ "updated_at": "2026-12-07 03:48:10"
 }

@@ -31049,10 +31049,10 @@
    "display_name": "waeww",
    "avatar_url": "https://cdn.discordapp.com/avatars/1472939303163396307/2955c5b53ba73a4666fe68b2922e8f45.png?size=1024",
    "pfp": null,
-   "reports": 19,
+   "reports": 22,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:48:39",
-   "last_report": "2026-12-07 12:19:45",
+   "last_report": "2026-12-07 12:21:37",
    "messages": [
     {
      "report_id": "1579449558226964623",
@@ -31267,8 +31267,8 @@
      "message_id": "1579472216058499093",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472216058499093",
      "filed_at": "2026-12-07 12:18:43",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:19:38"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:21:43"
     },
     {
      "report_id": "1579472483273277451",
@@ -31279,8 +31279,44 @@
      "message_id": "1579472479267725375",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472479267725375",
      "filed_at": "2026-12-07 12:19:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:21:44"
+    },
+    {
+     "report_id": "1579472712244666508",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "on about im retarded",
+     "message_id": "1579472708004216924",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472708004216924",
+     "filed_at": "2026-12-07 12:20:40",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:21:43"
+    },
+    {
+     "report_id": "1579472900686086195",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "what normie shit nigga",
+     "message_id": "1579472895153938595",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472895153938595",
+     "filed_at": "2026-12-07 12:21:25",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:21:42"
+    },
+    {
+     "report_id": "1579472950258700340",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "you date niggas",
+     "message_id": "1579472943405211860",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472943405211860",
+     "filed_at": "2026-12-07 12:21:37",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 12:21:42"
     }
    ]
   },
@@ -31507,8 +31543,8 @@
      "message_id": "1579472181371346990",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579472181371346990",
      "filed_at": "2026-12-07 12:18:34",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 12:19:39"
+     "status": "rejected",
+     "responded_at": "2026-12-07 12:21:44"
     }
    ]
   },
@@ -32102,5 +32138,5 @@
   }
  },
  "count": 327,
- "updated_at": "2026-12-07 12:20:10"
+ "updated_at": "2026-12-07 12:21:46"
 }

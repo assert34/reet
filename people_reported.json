@@ -14621,10 +14621,10 @@
    "display_name": "xx",
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/70514f92f32bc9260b7f80d9610f474a.png?size=1024",
    "pfp": "assets\\people\\asfjahfhj\\pfp.png",
-   "reports": 11,
+   "reports": 12,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:07:52",
-   "last_report": "2026-12-07 04:05:43",
+   "last_report": "2026-12-07 04:11:29",
    "messages": [
     {
      "report_id": "1579273198568996965",
@@ -14757,6 +14757,18 @@
      "filed_at": "2026-12-07 04:05:43",
      "status": "rejected",
      "responded_at": "2026-12-07 04:09:08"
+    },
+    {
+     "report_id": "1579349607446614117",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579349602383954033",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579349602383954033",
+     "filed_at": "2026-12-07 04:11:29",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16015,8 +16027,8 @@
      "message_id": "1579349338763698208",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579349338763698208",
      "filed_at": "2026-12-07 04:10:28",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:16"
     }
    ]
   },
@@ -16111,8 +16123,8 @@
      "message_id": "1579349148359065681",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579349148359065681",
      "filed_at": "2026-12-07 04:09:47",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:14"
     }
    ]
   },
@@ -16579,8 +16591,8 @@
      "message_id": "1579348554500145245",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348554500145245",
      "filed_at": "2026-12-07 04:07:21",
-     "status": "rejected",
-     "responded_at": "2026-12-07 04:09:09"
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:21"
     },
     {
      "report_id": "1579348701653245965",
@@ -16591,8 +16603,8 @@
      "message_id": "1579348692543217717",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348692543217717",
      "filed_at": "2026-12-07 04:07:54",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:12"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:20"
     },
     {
      "report_id": "1579348771769163908",
@@ -16603,8 +16615,8 @@
      "message_id": "1579348762021597295",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348762021597295",
      "filed_at": "2026-12-07 04:08:10",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:11"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:19"
     },
     {
      "report_id": "1579348861049114716",
@@ -16615,8 +16627,8 @@
      "message_id": "1579348852966957057",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348852966957057",
      "filed_at": "2026-12-07 04:08:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:10"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:17"
     }
    ]
   },
@@ -18894,7 +18906,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1425243233470124157/f0690682c11e2d33a650f9d8e774b675.png?size=1024",
    "pfp": "assets/people/hzhd/pfp.png",
    "reports": 3,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:48:55",
    "last_report": "2026-12-07 04:10:05",
    "messages": [
@@ -18931,8 +18943,8 @@
      "message_id": "1579349238528090184",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579349238528090184",
      "filed_at": "2026-12-07 04:10:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:13"
     }
    ]
   },
@@ -19662,7 +19674,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1531742339197046802/649bfe648d25e157113440ca47ebb825.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 03:32:40",
    "last_report": "2026-12-07 04:08:16",
    "messages": [
@@ -19687,8 +19699,8 @@
      "message_id": "1579348783957942352",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348783957942352",
      "filed_at": "2026-12-07 04:08:16",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:06"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:16"
     }
    ]
   },
@@ -20107,8 +20119,8 @@
      "message_id": "1579348780824920116",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348780824920116",
      "filed_at": "2026-12-07 04:08:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:07"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:17"
     }
    ]
   },
@@ -20467,8 +20479,8 @@
      "message_id": "1579348595612712982",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348595612712982",
      "filed_at": "2026-12-07 04:07:31",
-     "status": "rejected",
-     "responded_at": "2026-12-07 04:09:09"
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:21"
     },
     {
      "report_id": "1579348619998527490",
@@ -20479,8 +20491,8 @@
      "message_id": "1579348610221478050",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348610221478050",
      "filed_at": "2026-12-07 04:07:34",
-     "status": "rejected",
-     "responded_at": "2026-12-07 04:09:09"
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:20"
     },
     {
      "report_id": "1579348722913906698",
@@ -20491,8 +20503,8 @@
      "message_id": "1579348713002893414",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348713002893414",
      "filed_at": "2026-12-07 04:07:59",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:11"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:20"
     },
     {
      "report_id": "1579348783744028734",
@@ -20503,8 +20515,8 @@
      "message_id": "1579348770100092941",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348770100092941",
      "filed_at": "2026-12-07 04:08:13",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:11"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:17"
     },
     {
      "report_id": "1579348872939970590",
@@ -20515,8 +20527,8 @@
      "message_id": "1579348862571647027",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579348862571647027",
      "filed_at": "2026-12-07 04:08:34",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:09"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:17"
     },
     {
      "report_id": "1579349116293488783",
@@ -20527,8 +20539,8 @@
      "message_id": "1579349106340663446",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579349106340663446",
      "filed_at": "2026-12-07 04:09:33",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:19"
     }
    ]
   },
@@ -20563,8 +20575,8 @@
      "message_id": "1579348730560389202",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348730560389202",
      "filed_at": "2026-12-07 04:08:01",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:07"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:17"
     },
     {
      "report_id": "1579348968490532988",
@@ -20575,8 +20587,8 @@
      "message_id": "1579348964187308166",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579348964187308166",
      "filed_at": "2026-12-07 04:08:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:09:06"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:11:15"
     },
     {
      "report_id": "1579349187793788979",
@@ -20587,8 +20599,8 @@
      "message_id": "1579349179518427227",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579349179518427227",
      "filed_at": "2026-12-07 04:09:49",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:16"
     },
     {
      "report_id": "1579349240868511815",
@@ -20599,8 +20611,8 @@
      "message_id": "1579349237152354446",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579349237152354446",
      "filed_at": "2026-12-07 04:10:02",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:15"
     },
     {
      "report_id": "1579349354408317069",
@@ -20611,8 +20623,8 @@
      "message_id": "1579349350243508307",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579349350243508307",
      "filed_at": "2026-12-07 04:10:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:15"
     }
    ]
   },
@@ -20622,7 +20634,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1322419182477906082/4d9b07313dd6ee30d62c6dad58599d31.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:09:48",
    "last_report": "2026-12-07 04:09:48",
    "messages": [
@@ -20635,8 +20647,8 @@
      "message_id": "1579349172644093993",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579349172644093993",
      "filed_at": "2026-12-07 04:09:48",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:16"
     }
    ]
   },
@@ -20646,7 +20658,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1456506948383150091/7dda732f39947558f5477cfd5b368a01.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:10:33",
    "last_report": "2026-12-07 04:10:33",
    "messages": [
@@ -20659,12 +20671,84 @@
      "message_id": "1579349367146549259",
      "jump_url": "https://discord.com/channels/1551200149248671824/1579254705597583451/1579349367146549259",
      "filed_at": "2026-12-07 04:10:33",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:11:13"
+    }
+   ]
+  },
+  "1084585653909586051": {
+   "username": "b2pj",
+   "display_name": "hi",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+   "pfp": null,
+   "reports": 3,
+   "status": "filed",
+   "first_report": "2026-12-07 04:11:41",
+   "last_report": "2026-12-07 04:11:54",
+   "messages": [
+    {
+     "report_id": "1579349652711677962",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "bro elijah the fucking cuck bro",
+     "message_id": "1579349642284367953",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579349642284367953",
+     "filed_at": "2026-12-07 04:11:41",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579349669077717034",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "ur an acc cuck",
+     "message_id": "1579349659502116885",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579349659502116885",
+     "filed_at": "2026-12-07 04:11:44",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579349710387286066",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "FUCKING STUPID ASS CUCK BRO",
+     "message_id": "1579349700274954301",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579349700274954301",
+     "filed_at": "2026-12-07 04:11:54",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "715212904567275610": {
+   "username": "nejnej.",
+   "display_name": "nejla",
+   "avatar_url": "https://cdn.discordapp.com/avatars/715212904567275610/66851b810229100259345393fd46bcaf.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:11:50",
+   "last_report": "2026-12-07 04:11:50",
+   "messages": [
+    {
+     "report_id": "1579349693547159644",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "wait my friend isnt a cuck",
+     "message_id": "1579349684466622545",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579349684466622545",
+     "filed_at": "2026-12-07 04:11:50",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 166,
- "updated_at": "2026-12-07 04:10:35"
+ "count": 168,
+ "updated_at": "2026-12-07 04:12:11"
 }

@@ -14621,10 +14621,10 @@
    "display_name": "xx",
    "avatar_url": "https://cdn.discordapp.com/avatars/1413366953631813642/70514f92f32bc9260b7f80d9610f474a.png?size=1024",
    "pfp": "assets\\people\\asfjahfhj\\pfp.png",
-   "reports": 7,
+   "reports": 8,
    "status": "filed",
    "first_report": "2026-12-07 01:07:52",
-   "last_report": "2026-12-07 02:47:25",
+   "last_report": "2026-12-07 02:49:08",
    "messages": [
     {
      "report_id": "1579273198568996965",
@@ -14707,6 +14707,18 @@
      "message_id": "1579328441965223937",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579328441965223937",
      "filed_at": "2026-12-07 02:47:25",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579328881369022524",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga joined a singapore server",
+     "message_id": "1579328875240886464",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579328875240886464",
+     "filed_at": "2026-12-07 02:49:08",
      "status": "filed",
      "responded_at": null
     }
@@ -18293,10 +18305,10 @@
    "display_name": "tohena",
    "avatar_url": "https://cdn.discordapp.com/avatars/1184324295472713779/c81433157c7ce33d3a9448d16c542619.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "filed",
    "first_report": "2026-12-07 02:47:30",
-   "last_report": "2026-12-07 02:47:30",
+   "last_report": "2026-12-07 02:49:02",
    "messages": [
     {
      "report_id": "1579328469635047529",
@@ -18309,10 +18321,46 @@
      "filed_at": "2026-12-07 02:47:30",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579328855255154779",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga smoothie",
+     "message_id": "1579328796199354410",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579328796199354410",
+     "filed_at": "2026-12-07 02:49:02",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1425243233470124157": {
+   "username": "hzhd",
+   "display_name": "exp",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1425243233470124157/f0690682c11e2d33a650f9d8e774b675.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:48:55",
+   "last_report": "2026-12-07 02:48:55",
+   "messages": [
+    {
+     "report_id": "1579328825056170175",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "stfu fatass",
+     "message_id": "1579328792768421978",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579328792768421978",
+     "filed_at": "2026-12-07 02:48:55",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 121,
- "updated_at": "2026-12-07 02:47:41"
+ "count": 122,
+ "updated_at": "2026-12-07 02:49:17"
 }

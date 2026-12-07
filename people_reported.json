@@ -15955,8 +15955,8 @@
      "message_id": "1579346450649845791",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579346450649845791",
      "filed_at": "2026-12-07 03:58:58",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:00:52"
     }
    ]
   },
@@ -19793,10 +19793,10 @@
    "display_name": "reflectivediary",
    "avatar_url": "https://cdn.discordapp.com/avatars/1397627075418132680/daf78fb8c1305d1f3d6dbf9aec9c9b7e.png?size=1024",
    "pfp": null,
-   "reports": 7,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:52:04",
-   "last_report": "2026-12-07 03:56:23",
+   "last_report": "2026-12-07 04:00:23",
    "messages": [
     {
      "report_id": "1579344719857844284",
@@ -19881,6 +19881,30 @@
      "filed_at": "2026-12-07 03:56:23",
      "status": "rejected",
      "responded_at": "2026-12-07 03:58:48"
+    },
+    {
+     "report_id": "1579346575099035809",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga is obsessed",
+     "message_id": "1579346570619527261",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579346570619527261",
+     "filed_at": "2026-12-07 03:59:26",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:00:51"
+    },
+    {
+     "report_id": "1579346812723003435",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_csam",
+     "content": "val ur a pedo",
+     "message_id": "1579346808373518337",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579346808373518337",
+     "filed_at": "2026-12-07 04:00:23",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:00:51"
     }
    ]
   },
@@ -19951,8 +19975,8 @@
      "message_id": "1579346370987561022",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579346370987561022",
      "filed_at": "2026-12-07 03:58:44",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:00:52"
     }
    ]
   },
@@ -19961,10 +19985,10 @@
    "display_name": "Pro2",
    "avatar_url": "https://cdn.discordapp.com/avatars/1384649633652932708/f3fa05efa3805a71529ecdf0c4e54f68.png?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:57:06",
-   "last_report": "2026-12-07 03:57:42",
+   "last_report": "2026-12-07 04:00:50",
    "messages": [
     {
      "report_id": "1579345987095236738",
@@ -19987,8 +20011,20 @@
      "message_id": "1579346135007502420",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579346135007502420",
      "filed_at": "2026-12-07 03:57:42",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:58:49"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:00:52"
+    },
+    {
+     "report_id": "1579346925948502147",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga be going on alts acc to talk shit",
+     "message_id": "1579346921540030525",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579346921540030525",
+     "filed_at": "2026-12-07 04:00:50",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -19998,7 +20034,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1323075939390984254/f23b53f3f1a1ac10d92fbe654ebde96b.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 03:57:30",
    "last_report": "2026-12-07 03:57:30",
    "messages": [
@@ -20011,12 +20047,12 @@
      "message_id": "1579346076937359401",
      "jump_url": "https://discord.com/channels/1574897410688294914/1579312170477551679/1579346076937359401",
      "filed_at": "2026-12-07 03:57:30",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 03:58:45"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:00:50"
     }
    ]
   }
  },
  "count": 156,
- "updated_at": "2026-12-07 03:59:22"
+ "updated_at": "2026-12-07 04:00:58"
 }

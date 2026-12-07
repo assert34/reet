@@ -19397,10 +19397,10 @@
    "display_name": "nity grity",
    "avatar_url": "https://cdn.discordapp.com/avatars/864715115337220116/18ced30635504ca2a6c2b30b08741171.png?size=1024",
    "pfp": "assets/people/ilybleh/pfp.png",
-   "reports": 14,
+   "reports": 15,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:11:28",
-   "last_report": "2026-12-07 07:34:20",
+   "last_report": "2026-12-07 08:33:40",
    "messages": [
     {
      "report_id": "1579319400811466922",
@@ -19569,6 +19569,18 @@
      "filed_at": "2026-12-07 07:34:20",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:36:18"
+    },
+    {
+     "report_id": "1579415577259413532",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_icaam",
+     "content": "he just dm me saying he wants to have  priv ageplay session with you",
+     "message_id": "1579415565137616917",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579415565137616917",
+     "filed_at": "2026-12-07 08:33:40",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28495,8 +28507,8 @@
      "message_id": "1579414394318880779",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414394318880779",
      "filed_at": "2026-12-07 08:28:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:30:22"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:32:28"
     }
    ]
   },
@@ -28543,8 +28555,8 @@
      "message_id": "1579414781549477942",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579414781549477942",
      "filed_at": "2026-12-07 08:30:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:32:28"
     }
    ]
   },
@@ -28934,5 +28946,5 @@
   }
  },
  "count": 271,
- "updated_at": "2026-12-07 08:32:12"
+ "updated_at": "2026-12-07 08:33:49"
 }

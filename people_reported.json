@@ -25290,7 +25290,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1561726198449577985/184bf0f93847bcab814ca6a673c1dbbc.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 04:56:39",
    "last_report": "2026-12-07 10:58:28",
    "messages": [
@@ -25315,8 +25315,8 @@
      "message_id": "1579452021646295193",
      "jump_url": "https://discord.com/channels/1551200149248671824/1579389755328692284/1579452021646295193",
      "filed_at": "2026-12-07 10:58:28",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 10:59:44"
+     "status": "rejected",
+     "responded_at": "2026-12-07 11:01:46"
     }
    ]
   },
@@ -30854,5 +30854,5 @@
   }
  },
  "count": 304,
- "updated_at": "2026-12-07 11:01:30"
+ "updated_at": "2026-12-07 11:03:06"
 }

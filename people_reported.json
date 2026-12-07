@@ -15159,12 +15159,12 @@
   "1512922284950556743": {
    "username": "vv02489",
    "display_name": "king snake",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/5be39e2a484fb287a100511d9c40ecf2.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/a9c65f07c8bfcf94479732e4c4f08abe.png?size=1024",
    "pfp": "assets\\people\\vv02489\\pfp.png",
-   "reports": 2,
+   "reports": 3,
    "status": "filed",
    "first_report": "2026-12-07 01:46:01",
-   "last_report": "2026-12-07 01:46:19",
+   "last_report": "2026-12-07 02:04:09",
    "messages": [
     {
      "report_id": "1579282798722813994",
@@ -15187,6 +15187,18 @@
      "message_id": "1579282869707083937",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579282869707083937",
      "filed_at": "2026-12-07 01:46:19",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579287363786510487",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga leave it alone",
+     "message_id": "1579287356140158977",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579287356140158977",
+     "filed_at": "2026-12-07 02:04:09",
      "status": "filed",
      "responded_at": null
     }
@@ -15221,10 +15233,10 @@
    "display_name": "directing director santeezy",
    "avatar_url": "https://cdn.discordapp.com/avatars/1105714414969180261/bb11adcc772e6bc9edda77688ccbf159.png?size=1024",
    "pfp": "assets\\people\\jwcv\\pfp.png",
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:50:52",
-   "last_report": "2026-12-07 01:50:52",
+   "last_report": "2026-12-07 02:03:16",
    "messages": [
     {
      "report_id": "1579284018149593089",
@@ -15237,6 +15249,18 @@
      "filed_at": "2026-12-07 01:50:52",
      "status": "acknowledged",
      "responded_at": "2026-12-07 01:52:58"
+    },
+    {
+     "report_id": "1579287138518696047",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Who tryna start some FUCKING BEEF NIGGA",
+     "message_id": "1579287132802121819",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579287132802121819",
+     "filed_at": "2026-12-07 02:03:16",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -15245,10 +15269,10 @@
    "display_name": "petiette",
    "avatar_url": "https://cdn.discordapp.com/avatars/1577628359267983370/f00c698eaef3e975fcfe4add83ac8633.png?size=1024",
    "pfp": "assets\\people\\petiette\\pfp.png",
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:55:42",
-   "last_report": "2026-12-07 01:55:42",
+   "last_report": "2026-12-07 02:02:20",
    "messages": [
     {
      "report_id": "1579285237509259296",
@@ -15261,6 +15285,18 @@
      "filed_at": "2026-12-07 01:55:42",
      "status": "acknowledged",
      "responded_at": "2026-12-07 01:58:39"
+    },
+    {
+     "report_id": "1579286903394668605",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "Nigga ill send my kind to Kill u",
+     "message_id": "1579286895794593816",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579286895794593816",
+     "filed_at": "2026-12-07 02:02:20",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:03:02"
     }
    ]
   },
@@ -15270,7 +15306,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1499703574429569116/a0c702349b37382cc436f8a8dba699c6.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:01:32",
    "last_report": "2026-12-07 02:01:39",
    "messages": [
@@ -15283,8 +15319,8 @@
      "message_id": "1579286556617736306",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579286556617736306",
      "filed_at": "2026-12-07 02:01:32",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:03:05"
     },
     {
      "report_id": "1579286732254478447",
@@ -15295,12 +15331,12 @@
      "message_id": "1579286698767028255",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579286698767028255",
      "filed_at": "2026-12-07 02:01:39",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:03:03"
     }
    ]
   }
  },
  "count": 57,
- "updated_at": "2026-12-07 02:02:19"
+ "updated_at": "2026-12-07 02:04:10"
 }

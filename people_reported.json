@@ -29443,8 +29443,8 @@
      "message_id": "1579422373449433224",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579422373449433224",
      "filed_at": "2026-12-07 09:00:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 09:01:11"
+     "status": "rejected",
+     "responded_at": "2026-12-07 09:03:14"
     }
    ]
   },
@@ -29454,7 +29454,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1469436375542530252/9d34c2594fd735849cd228108deae66c.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 09:00:23",
    "last_report": "2026-12-07 09:00:23",
    "messages": [
@@ -29467,12 +29467,36 @@
      "message_id": "1579422293220917288",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579422293220917288",
      "filed_at": "2026-12-07 09:00:23",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 09:01:12"
+     "status": "rejected",
+     "responded_at": "2026-12-07 09:03:14"
+    }
+   ]
+  },
+  "1549630270481760286": {
+   "username": "privcall",
+   "display_name": "asd",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/5.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 09:04:13",
+   "last_report": "2026-12-07 09:04:13",
+   "messages": [
+    {
+     "report_id": "1579423275757338645",
+     "server": "/ways 1k",
+     "channel": "ㆍmsg",
+     "reason": "sub_illicit_goods",
+     "content": "yes ill give u my addy",
+     "message_id": "1579423251107684373",
+     "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579423251107684373",
+     "filed_at": "2026-12-07 09:04:13",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
- "count": 284,
- "updated_at": "2026-12-07 09:02:41"
+ "count": 285,
+ "updated_at": "2026-12-07 09:04:17"
 }

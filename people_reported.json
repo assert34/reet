@@ -15161,10 +15161,10 @@
    "display_name": "king snake",
    "avatar_url": "https://cdn.discordapp.com/avatars/1512922284950556743/a9c65f07c8bfcf94479732e4c4f08abe.png?size=1024",
    "pfp": "assets\\people\\vv02489\\pfp.png",
-   "reports": 4,
+   "reports": 5,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:46:01",
-   "last_report": "2026-12-07 02:05:52",
+   "last_report": "2026-12-07 02:07:48",
    "messages": [
     {
      "report_id": "1579282798722813994",
@@ -15199,8 +15199,8 @@
      "message_id": "1579287356140158977",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579287356140158977",
      "filed_at": "2026-12-07 02:04:09",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:05:29"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:50"
     },
     {
      "report_id": "1579287796575772722",
@@ -15211,6 +15211,18 @@
      "message_id": "1579287790858801314",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579287790858801314",
      "filed_at": "2026-12-07 02:05:52",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:07:48"
+    },
+    {
+     "report_id": "1579288281550430360",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "if isnt the new 764 server i aint intrested",
+     "message_id": "1579288274617376861",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579288274617376861",
+     "filed_at": "2026-12-07 02:07:48",
      "status": "filed",
      "responded_at": null
     }
@@ -15307,8 +15319,8 @@
      "message_id": "1579287735662018715",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579287735662018715",
      "filed_at": "2026-12-07 02:05:44",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:50"
     }
    ]
   },
@@ -15390,7 +15402,7 @@
    "avatar_url": "https://cdn.discordapp.com/guilds/1391707789830918154/users/1507862307328491682/avatars/e1a40ffb27140efe109713ae3f4834f1.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 02:05:15",
    "last_report": "2026-12-07 02:05:15",
    "messages": [
@@ -15403,8 +15415,8 @@
      "message_id": "1579287634558320641",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579287634558320641",
      "filed_at": "2026-12-07 02:05:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:05:26"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:47"
     }
    ]
   },
@@ -15414,7 +15426,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1360055274894790677/b7e003b9ea8fc8724a2a9a65be8ea72b.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "rejected",
    "first_report": "2026-12-07 02:05:38",
    "last_report": "2026-12-07 02:05:38",
    "messages": [
@@ -15427,12 +15439,12 @@
      "message_id": "1579287732725751829",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579287732725751829",
      "filed_at": "2026-12-07 02:05:38",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:07:51"
     }
    ]
   }
  },
  "count": 59,
- "updated_at": "2026-12-07 02:06:01"
+ "updated_at": "2026-12-07 02:07:52"
 }

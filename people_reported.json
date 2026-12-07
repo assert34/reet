@@ -13229,10 +13229,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 74,
+   "reports": 76,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 09:42:38",
+   "last_report": "2026-12-07 09:43:34",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14095,8 +14095,8 @@
      "message_id": "1579432813290070071",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432813290070071",
      "filed_at": "2026-12-07 09:42:08",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:08"
     },
     {
      "report_id": "1579432894823403522",
@@ -14107,8 +14107,8 @@
      "message_id": "1579432890909855745",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432890909855745",
      "filed_at": "2026-12-07 09:42:27",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:06"
     },
     {
      "report_id": "1579432941744947240",
@@ -14119,8 +14119,32 @@
      "message_id": "1579432937667956877",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432937667956877",
      "filed_at": "2026-12-07 09:42:38",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:06"
+    },
+    {
+     "report_id": "1579433071542014072",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "hes a poor retard",
+     "message_id": "1579433067058045001",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579433067058045001",
+     "filed_at": "2026-12-07 09:43:09",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:05"
+    },
+    {
+     "report_id": "1579433176441426013",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "nigga hes a 19 year old pedophile",
+     "message_id": "1579433172532469773",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579433172532469773",
+     "filed_at": "2026-12-07 09:43:34",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:05"
     }
    ]
   },
@@ -29874,7 +29898,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1498064524530421840/3797bae365ca85961f32109055e180f0.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 09:42:19",
    "last_report": "2026-12-07 09:42:45",
    "messages": [
@@ -29887,8 +29911,8 @@
      "message_id": "1579432859184275588",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432859184275588",
      "filed_at": "2026-12-07 09:42:19",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:07"
     },
     {
      "report_id": "1579432970182467686",
@@ -29899,12 +29923,12 @@
      "message_id": "1579432966084624496",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579432966084624496",
      "filed_at": "2026-12-07 09:42:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 09:44:05"
     }
    ]
   }
  },
  "count": 291,
- "updated_at": "2026-12-07 09:42:46"
+ "updated_at": "2026-12-07 09:44:22"
 }

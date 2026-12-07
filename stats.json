@@ -2,7 +2,7 @@
  "servers": {
   "1265805611908730931": {
    "name": "✯  𝙍𝘿𝙉𝘼",
-   "icon": "assets\\server\\pfp.png",
+   "icon": "assets/server/pfp.png",
    "reports": 9,
    "statuses": {
     "pending": 0,
@@ -46,7 +46,7 @@
   },
   "1391707789830918154": {
    "name": "Hood Customs",
-   "icon": "assets\\hood_customs\\pfp.png",
+   "icon": "assets/hood_customs/pfp.png",
    "reports": 140,
    "statuses": {
     "pending": 0,
@@ -78,7 +78,7 @@
   },
   "1551200149248671824": {
    "name": "Chatpacks #2026",
-   "icon": "assets\\chatpacks_2026\\pfp.png",
+   "icon": "assets/chatpacks_2026/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -90,7 +90,7 @@
   },
   "1561110406955794502": {
    "name": "ChatPacking",
-   "icon": "assets\\chatpacking\\pfp.png",
+   "icon": "assets/chatpacking/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -102,7 +102,7 @@
   },
   "1562944309416956024": {
    "name": "/achievex",
-   "icon": "assets\\achievex\\pfp.png",
+   "icon": "assets/achievex/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -114,7 +114,7 @@
   },
   "1563281124468330638": {
    "name": "..",
-   "icon": "assets\\server\\pfp.png",
+   "icon": "assets/server/pfp.png",
    "reports": 24,
    "statuses": {
     "pending": 13,
@@ -145,7 +145,7 @@
   },
   "1563563840619286610": {
    "name": "/strongest",
-   "icon": "assets\\strongest\\pfp.png",
+   "icon": "assets/strongest/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -157,7 +157,7 @@
   },
   "1565841598405939303": {
    "name": "/ways 1k",
-   "icon": "assets\\ways_1k\\pfp.png",
+   "icon": "assets/ways_1k/pfp.png",
    "reports": 1,
    "statuses": {
     "pending": 0,
@@ -184,7 +184,7 @@
   },
   "1566579500710371340": {
    "name": "study group",
-   "icon": "assets\\study_group\\pfp.png",
+   "icon": "assets/study_group/pfp.png",
    "reports": 4,
    "statuses": {
     "pending": 0,
@@ -211,7 +211,7 @@
   },
   "1567792710851498057": {
    "name": "avengers drop",
-   "icon": "assets\\avengers_drop\\pfp.png",
+   "icon": "assets/avengers_drop/pfp.png",
    "reports": 27,
    "statuses": {
     "pending": 0,
@@ -422,7 +422,7 @@
   },
   "1576288565447491715": {
    "name": "chatpack",
-   "icon": "assets\\chatpack\\pfp.png",
+   "icon": "assets/chatpack/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -434,7 +434,7 @@
   },
   "1578581853332570173": {
    "name": "reports",
-   "icon": "assets\\reports\\pfp.png",
+   "icon": "assets/reports/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -542,7 +542,7 @@
   },
   "1572830699705344122": {
    "name": "@msgs🎄🎁",
-   "icon": "assets\\msgs\\pfp.png",
+   "icon": "assets/msgs/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -644,7 +644,19 @@
   },
   "1527925090661175316": {
    "name": "oh",
-   "icon": "assets\\oh\\pfp.png",
+   "icon": "assets/oh/pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1337095566550896663": {
+   "name": "Der Hood Entertainment",
+   "icon": "assets/der_hood_entertainment/pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -12657,7 +12669,7 @@
    "responded_at": null
   }
  ],
- "messages_analyzed": 139114,
+ "messages_analyzed": 139146,
  "violations_found": 6694,
  "reports_queued": 6694,
  "reports_filed": 3954,
@@ -12667,7 +12679,7 @@
  "outcome_closed": 1510,
  "outcome_received": 2135,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 01:18:24",
+ "saved_at": "2026-12-07 01:26:30",
  "summary": {
   "filed": 3954,
   "accepted": 303,

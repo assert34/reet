@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 15:15:50",
+ "updated_at": "2026-12-07 15:17:26",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -976,8 +976,8 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41404,
-   "reports": 802,
+   "member_count": 41405,
+   "reports": 803,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1132,7 +1132,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 802
+     "reports": 803
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -2324,6 +2324,11 @@
     },
     "1579511260825788478": {
      "name": "VI's room",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579516806182338631": {
+     "name": "xxx's room",
      "type": "voice",
      "reports": 0
     }

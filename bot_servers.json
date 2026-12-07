@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 15:06:06",
+ "updated_at": "2026-12-07 15:07:43",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -972,7 +972,7 @@
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
    "member_count": 41402,
-   "reports": 778,
+   "reports": 787,
    "channels": {
     "1391711444860407929": {
      "name": "giveaways",
@@ -1127,7 +1127,7 @@
     "1572699396192210995": {
      "name": "text",
      "type": "text",
-     "reports": 778
+     "reports": 787
     },
     "1391707791068233738": {
      "name": "___hidden___",
@@ -2327,7 +2327,7 @@
   "1565841598405939303": {
    "name": "/ways 1k",
    "icon": "https://cdn.discordapp.com/icons/1565841598405939303/a_38aef7a07f10852b7e63767a2e0f745c.gif?size=1024",
-   "member_count": 1289,
+   "member_count": 1288,
    "reports": 26,
    "channels": {
     "1577740715134558288": {
@@ -2612,6 +2612,11 @@
     },
     "1579501599125020844": {
      "name": "cats92's channel",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579514703959302234": {
+     "name": "pw8z's channel",
      "type": "voice",
      "reports": 0
     }

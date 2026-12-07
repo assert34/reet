@@ -32513,10 +32513,10 @@
    "display_name": "0_o",
    "avatar_url": "https://cdn.discordapp.com/avatars/777672200643018774/a_25dd27fdbc8de3f90c2b0b55ead2aa77.gif?size=1024",
    "pfp": null,
-   "reports": 2,
+   "reports": 3,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:45:47",
-   "last_report": "2026-12-07 12:48:28",
+   "last_report": "2026-12-07 13:00:18",
    "messages": [
     {
      "report_id": "1579479034721730630",
@@ -32541,6 +32541,18 @@
      "filed_at": "2026-12-07 12:48:28",
      "status": "acknowledged",
      "responded_at": "2026-12-07 12:50:25"
+    },
+    {
+     "report_id": "1579482685653524600",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "U stupid idiot",
+     "message_id": "1579482679093633037",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579482679093633037",
+     "filed_at": "2026-12-07 13:00:18",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32702,5 +32714,5 @@
   }
  },
  "count": 338,
- "updated_at": "2026-12-07 12:58:45"
+ "updated_at": "2026-12-07 13:00:22"
 }

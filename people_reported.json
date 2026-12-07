@@ -27029,10 +27029,10 @@
    "display_name": "shanquisha's baby doll",
    "avatar_url": "https://cdn.discordapp.com/avatars/1531618521237164065/e8d91715659d36e6e457894194cda4bb.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "filed",
    "first_report": "2026-12-07 06:12:52",
-   "last_report": "2026-12-07 06:12:52",
+   "last_report": "2026-12-07 12:51:33",
    "messages": [
     {
      "report_id": "1579380147813879850",
@@ -27045,6 +27045,18 @@
      "filed_at": "2026-12-07 06:12:52",
      "status": "rejected",
      "responded_at": "2026-12-07 06:15:08"
+    },
+    {
+     "report_id": "1579480483316760647",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "Hello cuck land",
+     "message_id": "1579480479403343943",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579480479403343943",
+     "filed_at": "2026-12-07 12:51:33",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32582,5 +32594,5 @@
   }
  },
  "count": 336,
- "updated_at": "2026-12-07 12:50:43"
+ "updated_at": "2026-12-07 12:52:19"
 }

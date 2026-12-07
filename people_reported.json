@@ -15329,10 +15329,10 @@
    "display_name": "directing director santeezy",
    "avatar_url": "https://cdn.discordapp.com/avatars/1105714414969180261/bb11adcc772e6bc9edda77688ccbf159.png?size=1024",
    "pfp": "assets\\people\\jwcv\\pfp.png",
-   "reports": 10,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:50:52",
-   "last_report": "2026-12-07 02:18:15",
+   "last_report": "2026-12-07 02:19:06",
    "messages": [
     {
      "report_id": "1579284018149593089",
@@ -15453,6 +15453,18 @@
      "filed_at": "2026-12-07 02:18:15",
      "status": "acknowledged",
      "responded_at": "2026-12-07 02:18:38"
+    },
+    {
+     "report_id": "1579321322759262288",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": ",hardban prodigyzxx nifty pussy ass nigger",
+     "message_id": "1579321311543697452",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579321311543697452",
+     "filed_at": "2026-12-07 02:19:06",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -17639,8 +17651,32 @@
      "responded_at": null
     }
    ]
+  },
+  "406466030920269836": {
+   "username": "sdhgsdgfy72wey",
+   "display_name": "/",
+   "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 02:19:12",
+   "last_report": "2026-12-07 02:19:12",
+   "messages": [
+    {
+     "report_id": "1579321347337752667",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "how does that work if i cucked her",
+     "message_id": "1579321340454772798",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579321340454772798",
+     "filed_at": "2026-12-07 02:19:12",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 104,
- "updated_at": "2026-12-07 02:18:52"
+ "count": 105,
+ "updated_at": "2026-12-07 02:20:28"
 }

@@ -292,10 +292,10 @@
    "icon": "assets/study_group/pfp.png",
    "reports": 119,
    "statuses": {
-    "pending": 1,
+    "pending": 0,
     "actioned": 0,
     "closed": 108,
-    "received": 115
+    "received": 116
    },
    "channels": {
     "1579252250084376707": {
@@ -380,10 +380,10 @@
      "name": "・msg",
      "reports": 23,
      "statuses": {
-      "pending": 1,
+      "pending": 0,
       "actioned": 0,
       "closed": 21,
-      "received": 22
+      "received": 23
      },
      "reasons": {
       "sub_other_threats": 14,
@@ -12930,11 +12930,11 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 09:24:47",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 09:25:43"
   }
  ],
- "messages_analyzed": 185900,
+ "messages_analyzed": 185988,
  "violations_found": 7650,
  "reports_queued": 7650,
  "reports_filed": 4969,
@@ -12942,9 +12942,9 @@
  "last_report_time": "2026-12-07 09:24:47",
  "outcome_actioned": 310,
  "outcome_closed": 2314,
- "outcome_received": 3089,
+ "outcome_received": 3091,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 09:25:06",
+ "saved_at": "2026-12-07 09:26:42",
  "summary": {
   "filed": 4969,
   "accepted": 310,

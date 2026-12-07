@@ -15331,8 +15331,8 @@
      "message_id": "1579329225557545115",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579329225557545115",
      "filed_at": "2026-12-07 02:50:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:51:51"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:54:01"
     }
    ]
   },
@@ -15943,8 +15943,8 @@
      "message_id": "1579329699778138246",
      "jump_url": "https://discord.com/channels/1565841598405939303/1579187535618252953/1579329699778138246",
      "filed_at": "2026-12-07 02:52:26",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:54:03"
     }
    ]
   },
@@ -17957,10 +17957,10 @@
    "display_name": "cdlw",
    "avatar_url": "https://cdn.discordapp.com/avatars/1125819638371057684/a63ee81dbb3d2553444c2e11482a631b.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 3,
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:22:45",
-   "last_report": "2026-12-07 02:22:45",
+   "last_report": "2026-12-07 02:53:59",
    "messages": [
     {
      "report_id": "1579322240892281016",
@@ -17973,6 +17973,30 @@
      "filed_at": "2026-12-07 02:22:45",
      "status": "rejected",
      "responded_at": "2026-12-07 02:25:19"
+    },
+    {
+     "report_id": "1579329793508507679",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga just sent me 2 bands and. I sent him 6 😭😭😭😭",
+     "message_id": "1579329709320306894",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579329709320306894",
+     "filed_at": "2026-12-07 02:52:45",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:54:02"
+    },
+    {
+     "report_id": "1579330104620752916",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga in the video it’s 1 band r u dumb",
+     "message_id": "1579330019728302233",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579330019728302233",
+     "filed_at": "2026-12-07 02:53:59",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:54:02"
     }
    ]
   },
@@ -18386,5 +18410,5 @@
   }
  },
  "count": 122,
- "updated_at": "2026-12-07 02:52:29"
+ "updated_at": "2026-12-07 02:54:05"
 }

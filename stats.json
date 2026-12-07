@@ -990,26 +990,26 @@
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
    "icon": "assets/der_hood_entertainment/pfp.png",
-   "reports": 101,
+   "reports": 103,
    "statuses": {
-    "pending": 0,
+    "pending": 1,
     "actioned": 1,
     "closed": 88,
-    "received": 100
+    "received": 101
    },
    "channels": {
     "1513347498708701206": {
      "name": "﹕chat",
-     "reports": 101,
+     "reports": 103,
      "statuses": {
-      "pending": 0,
+      "pending": 1,
       "actioned": 1,
       "closed": 88,
-      "received": 100
+      "received": 101
      },
      "reasons": {
       "threatening_behavior": 5,
-      "sub_other_threats": 71,
+      "sub_other_threats": 73,
       "sub_icaam": 5,
       "sub_self_harm_encouragement": 1,
       "sub_coppa": 13,
@@ -1017,7 +1017,7 @@
       "sub_csam": 1,
       "sub_racist_or_discriminatory_language_or_imagery": 2
      },
-     "last_report": "2026-12-07 14:21:13"
+     "last_report": "2026-12-07 14:30:17"
     }
    }
   },
@@ -1066,30 +1066,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579353534087036988",
-   "server_id": "1265805611908730931",
-   "server": "✯  𝙍𝘿𝙉𝘼",
-   "channel_id": "1526313291645718608",
-   "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
-   "reason": "sub_racist_or_discriminatory_language_or_imagery",
-   "confidence": 0.88,
-   "filed_at": "2026-12-07 04:27:05",
-   "status": "closed",
-   "responded_at": "2026-12-07 04:30:06"
-  },
-  {
-   "id": "1579353547622055987",
-   "server_id": "1563281124468330638",
-   "server": "..",
-   "channel_id": "1577791053933846711",
-   "channel": "txt",
-   "reason": "sub_illicit_goods",
-   "confidence": 0.82,
-   "filed_at": "2026-12-07 04:27:09",
-   "status": "closed",
-   "responded_at": "2026-12-07 04:30:05"
-  },
   {
    "id": "1579353658917785631",
    "server_id": "1563281124468330638",
@@ -13065,26 +13041,50 @@
    "filed_at": "2026-12-07 14:25:55",
    "status": "closed",
    "responded_at": "2026-12-07 14:28:09"
+  },
+  {
+   "id": "1579505139557859349",
+   "server_id": "1337095566550896663",
+   "server": "Der Hood Entertainment",
+   "channel_id": "1513347498708701206",
+   "channel": "﹕chat",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 14:29:31",
+   "status": "received",
+   "responded_at": "2026-12-07 14:30:11"
+  },
+  {
+   "id": "1579505330214281277",
+   "server_id": "1337095566550896663",
+   "server": "Der Hood Entertainment",
+   "channel_id": "1513347498708701206",
+   "channel": "﹕chat",
+   "reason": "sub_other_threats",
+   "confidence": 0.63,
+   "filed_at": "2026-12-07 14:30:17",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 207838,
- "violations_found": 8087,
- "reports_queued": 8087,
- "reports_filed": 5496,
+ "messages_analyzed": 207918,
+ "violations_found": 8089,
+ "reports_queued": 8089,
+ "reports_filed": 5499,
  "reports_failed": 76,
- "last_report_time": "2026-12-07 14:25:55",
+ "last_report_time": "2026-12-07 14:30:17",
  "outcome_actioned": 314,
  "outcome_closed": 2689,
- "outcome_received": 3565,
+ "outcome_received": 3567,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 14:28:58",
+ "saved_at": "2026-12-07 14:30:34",
  "summary": {
-  "filed": 5496,
+  "filed": 5499,
   "accepted": 314,
   "denied": 2689,
   "failed": 76,
-  "pending": 2417,
+  "pending": 2420,
   "accept_rate": 5.71,
-  "markdown": "## Reporter\n5,496 filed\n314 accepted · 2,689 denied · 76 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,499 filed\n314 accepted · 2,689 denied · 76 failed\n-# 6% accepted"
  }
 }

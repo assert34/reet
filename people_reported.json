@@ -24941,10 +24941,10 @@
    "display_name": "y",
    "avatar_url": "https://cdn.discordapp.com/avatars/1146313638567760002/bbc5a14a192d33fcbb92c80a312ccdad.png?size=1024",
    "pfp": null,
-   "reports": 5,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 05:04:42",
-   "last_report": "2026-12-07 08:13:23",
+   "last_report": "2026-12-07 08:19:49",
    "messages": [
     {
      "report_id": "1579362997564870767",
@@ -25005,6 +25005,18 @@
      "filed_at": "2026-12-07 08:13:23",
      "status": "rejected",
      "responded_at": "2026-12-07 08:15:57"
+    },
+    {
+     "report_id": "1579412100709621790",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "bro ur such a cuck bro 😭😭😭",
+     "message_id": "1579412078936985801",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579412078936985801",
+     "filed_at": "2026-12-07 08:19:49",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -26537,10 +26549,10 @@
    "display_name": "filip",
    "avatar_url": "https://cdn.discordapp.com/avatars/1358005456047706232/15048428b5712d9197eee4a98b7a8f4b.png?size=1024",
    "pfp": null,
-   "reports": 10,
+   "reports": 12,
    "status": "acknowledged",
    "first_report": "2026-12-07 06:30:11",
-   "last_report": "2026-12-07 08:15:58",
+   "last_report": "2026-12-07 08:20:56",
    "messages": [
     {
      "report_id": "1579384511895183450",
@@ -26661,6 +26673,30 @@
      "filed_at": "2026-12-07 08:15:58",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:18:03"
+    },
+    {
+     "report_id": "1579412368666927225",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579412362677723187",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579412362677723187",
+     "filed_at": "2026-12-07 08:20:53",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579412381434642443",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "dumb ass fuck",
+     "message_id": "1579412375851896934",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579412375851896934",
+     "filed_at": "2026-12-07 08:20:56",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -28667,8 +28703,56 @@
      "responded_at": "2026-12-07 08:16:00"
     }
    ]
+  },
+  "1158092965508554902": {
+   "username": "cute_otter261718",
+   "display_name": "hawraa main suspended",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1158092965508554902/52e3c86a28a56a58f8f6231c9dd5dcb5.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 08:19:51",
+   "last_report": "2026-12-07 08:19:51",
+   "messages": [
+    {
+     "report_id": "1579412108653764622",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "Loser",
+     "message_id": "1579412087690494013",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579412087690494013",
+     "filed_at": "2026-12-07 08:19:51",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:20:07"
+    }
+   ]
+  },
+  "1411256228960665623": {
+   "username": "bitesy",
+   "display_name": "emi",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1411256228960665623/fdbbb68089650db60fe669df4cb10665.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 08:19:54",
+   "last_report": "2026-12-07 08:19:54",
+   "messages": [
+    {
+     "report_id": "1579412121207447564",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "i’m gonna kill kaan bro",
+     "message_id": "1579412114651619341",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579401702765756496/1579412114651619341",
+     "filed_at": "2026-12-07 08:19:54",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:20:07"
+    }
+   ]
   }
  },
- "count": 266,
- "updated_at": "2026-12-07 08:19:21"
+ "count": 268,
+ "updated_at": "2026-12-07 08:20:58"
 }

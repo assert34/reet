@@ -34855,8 +34855,8 @@
      "message_id": "1579503035229405226",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579503035229405226",
      "filed_at": "2026-12-07 14:21:13",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 14:22:01"
+     "status": "rejected",
+     "responded_at": "2026-12-07 14:24:04"
     }
    ]
   },
@@ -35015,8 +35015,32 @@
      "responded_at": "2026-12-07 14:22:02"
     }
    ]
+  },
+  "1271196994282586125": {
+   "username": "morwu",
+   "display_name": "morwu",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1271196994282586125/8a4be975c41e70788fe9069ad89f5829.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 14:23:39",
+   "last_report": "2026-12-07 14:23:39",
+   "messages": [
+    {
+     "report_id": "1579503662395433145",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ok nigga",
+     "message_id": "1579503630271385652",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579503630271385652",
+     "filed_at": "2026-12-07 14:23:39",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:24:04"
+    }
+   ]
   }
  },
- "count": 372,
- "updated_at": "2026-12-07 14:22:33"
+ "count": 373,
+ "updated_at": "2026-12-07 14:24:09"
 }

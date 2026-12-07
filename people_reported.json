@@ -13241,10 +13241,10 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 92,
+   "reports": 94,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 13:02:44",
+   "last_report": "2026-12-07 13:06:50",
    "messages": [
     {
      "report_id": "1579217693528293388",
@@ -14349,6 +14349,30 @@
      "filed_at": "2026-12-07 13:02:44",
      "status": "acknowledged",
      "responded_at": "2026-12-07 13:04:51"
+    },
+    {
+     "report_id": "1579484319704027179",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga zor when will u shut the fuck up",
+     "message_id": "1579484267950514269",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579484267950514269",
+     "filed_at": "2026-12-07 13:06:47",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579484331418853396",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1579484300594909247",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579484300594909247",
+     "filed_at": "2026-12-07 13:06:50",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -32915,8 +32939,32 @@
      "responded_at": "2026-12-07 13:04:54"
     }
    ]
+  },
+  "1505669457668866110": {
+   "username": "qnkml",
+   "display_name": "Jason",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1505669457668866110/fc94666060ad2bfbca6a852fdda78357.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:05:24",
+   "last_report": "2026-12-07 13:05:24",
+   "messages": [
+    {
+     "report_id": "1579483968934510652",
+     "server": "Chatpacks #2026",
+     "channel": "txt",
+     "reason": "sub_csam",
+     "content": "rizler is a pedo name",
+     "message_id": "1579483939893153904",
+     "jump_url": "https://discord.com/channels/1551200149248671824/1579470050367111291/1579483939893153904",
+     "filed_at": "2026-12-07 13:05:24",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 341,
- "updated_at": "2026-12-07 13:05:14"
+ "count": 342,
+ "updated_at": "2026-12-07 13:06:51"
 }

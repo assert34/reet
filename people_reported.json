@@ -32311,8 +32311,8 @@
      "message_id": "1579511696593002628",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579511696593002628",
      "filed_at": "2026-12-07 14:55:36",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:56:37"
     }
    ]
   },
@@ -35285,10 +35285,10 @@
    "display_name": "...",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "acknowledged",
    "first_report": "2026-12-07 14:34:28",
-   "last_report": "2026-12-07 14:34:28",
+   "last_report": "2026-12-07 14:57:07",
    "messages": [
     {
      "report_id": "1579506384100397086",
@@ -35301,6 +35301,18 @@
      "filed_at": "2026-12-07 14:34:28",
      "status": "acknowledged",
      "responded_at": "2026-12-07 14:36:24"
+    },
+    {
+     "report_id": "1579512086629720235",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ur muslim retard nigga",
+     "message_id": "1579512080896360549",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579512080896360549",
+     "filed_at": "2026-12-07 14:57:07",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -35354,5 +35366,5 @@
   }
  },
  "count": 380,
- "updated_at": "2026-12-07 14:56:22"
+ "updated_at": "2026-12-07 14:57:58"
 }

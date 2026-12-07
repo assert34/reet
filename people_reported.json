@@ -15149,10 +15149,10 @@
    "display_name": "awake",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/3.png",
    "pfp": "assets\\people\\79784773733792\\pfp.png",
-   "reports": 9,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 01:09:22",
-   "last_report": "2026-12-07 08:39:04",
+   "last_report": "2026-12-07 08:43:34",
    "messages": [
     {
      "report_id": "1579273578153779270",
@@ -15261,6 +15261,18 @@
      "filed_at": "2026-12-07 08:39:04",
      "status": "acknowledged",
      "responded_at": "2026-12-07 08:40:40"
+    },
+    {
+     "report_id": "1579418076351439029",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Faggot",
+     "message_id": "1579418071519469640",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579418071519469640",
+     "filed_at": "2026-12-07 08:43:34",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:44:45"
     }
    ]
   },
@@ -21821,10 +21833,10 @@
    "display_name": "how things used to be",
    "avatar_url": "https://cdn.discordapp.com/avatars/917935821984792617/55a145ebe510ae92a0fe739d2e9b50e2.png?size=1024",
    "pfp": null,
-   "reports": 9,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:32:48",
-   "last_report": "2026-12-07 08:42:13",
+   "last_report": "2026-12-07 08:43:40",
    "messages": [
     {
      "report_id": "1579339868004163686",
@@ -21931,8 +21943,20 @@
      "message_id": "1579417731046838324",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579417731046838324",
      "filed_at": "2026-12-07 08:42:13",
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:44:52"
+    },
+    {
+     "report_id": "1579418103438245949",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "U dumb nigga",
+     "message_id": "1579418095733317775",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579418095733317775",
+     "filed_at": "2026-12-07 08:43:40",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 08:42:43"
+     "responded_at": "2026-12-07 08:44:51"
     }
    ]
   },
@@ -29093,10 +29117,10 @@
    "display_name": "apr",
    "avatar_url": "https://cdn.discordapp.com/avatars/805667937960329246/5d448820ce856bb25a9b54fa78a18981.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 08:39:14",
-   "last_report": "2026-12-07 08:39:14",
+   "last_report": "2026-12-07 08:43:46",
    "messages": [
     {
      "report_id": "1579416986361004154",
@@ -29109,6 +29133,18 @@
      "filed_at": "2026-12-07 08:39:14",
      "status": "rejected",
      "responded_at": "2026-12-07 08:42:42"
+    },
+    {
+     "report_id": "1579418129174499399",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_other_threats",
+     "content": "no one can doxx me",
+     "message_id": "1579418124887916647",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579413889043664906/1579418124887916647",
+     "filed_at": "2026-12-07 08:43:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:44:45"
     }
    ]
   },
@@ -29131,8 +29167,8 @@
      "message_id": "1579417734586830890",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579417734586830890",
      "filed_at": "2026-12-07 08:42:14",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:42:43"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:44:52"
     },
     {
      "report_id": "1579417779998560370",
@@ -29143,8 +29179,8 @@
      "message_id": "1579417772260196513",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579417772260196513",
      "filed_at": "2026-12-07 08:42:24",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 08:42:42"
+     "status": "rejected",
+     "responded_at": "2026-12-07 08:44:50"
     },
     {
      "report_id": "1579417791486894131",
@@ -29155,8 +29191,8 @@
      "message_id": "1579417778803314801",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579417778803314801",
      "filed_at": "2026-12-07 08:42:26",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:44:54"
     }
    ]
   },
@@ -29166,7 +29202,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1579100952781258852/0f798cfc62fd0bc27faf27faa4cd2614.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 08:42:56",
    "last_report": "2026-12-07 08:42:56",
    "messages": [
@@ -29179,8 +29215,8 @@
      "message_id": "1579417907962712085",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579417907962712085",
      "filed_at": "2026-12-07 08:42:56",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:44:53"
     }
    ]
   },
@@ -29190,7 +29226,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1163436936145403904/eb8e94a2d1edbd9bdda991eb61f316be.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 08:43:01",
    "last_report": "2026-12-07 08:43:01",
    "messages": [
@@ -29203,12 +29239,12 @@
      "message_id": "1579417914400972861",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579417914400972861",
      "filed_at": "2026-12-07 08:43:01",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 08:44:52"
     }
    ]
   }
  },
  "count": 276,
- "updated_at": "2026-12-07 08:43:26"
+ "updated_at": "2026-12-07 08:45:03"
 }

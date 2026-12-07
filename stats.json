@@ -12868,24 +12868,24 @@
    "responded_at": "2026-12-07 06:44:23"
   }
  ],
- "messages_analyzed": 172116,
- "violations_found": 7369,
- "reports_queued": 7369,
+ "messages_analyzed": 172267,
+ "violations_found": 7370,
+ "reports_queued": 7370,
  "reports_filed": 4609,
- "reports_failed": 44,
+ "reports_failed": 45,
  "last_report_time": "2026-12-07 06:41:46",
  "outcome_actioned": 305,
  "outcome_closed": 2069,
  "outcome_received": 2754,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 06:49:28",
+ "saved_at": "2026-12-07 06:51:05",
  "summary": {
   "filed": 4609,
   "accepted": 305,
   "denied": 2069,
-  "failed": 44,
-  "pending": 2191,
+  "failed": 45,
+  "pending": 2190,
   "accept_rate": 6.62,
-  "markdown": "## Reporter\n4,609 filed\n305 accepted · 2,069 denied · 44 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,609 filed\n305 accepted · 2,069 denied · 45 failed\n-# 7% accepted"
  }
 }

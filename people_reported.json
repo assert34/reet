@@ -18917,10 +18917,10 @@
    "display_name": "-",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
    "pfp": "assets/people/annualize/pfp.png",
-   "reports": 4,
+   "reports": 6,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:18:03",
-   "last_report": "2026-12-07 03:23:15",
+   "last_report": "2026-12-07 03:24:27",
    "messages": [
     {
      "report_id": "1579336158415167603",
@@ -18967,8 +18967,32 @@
      "message_id": "1579337458775236611",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579337458775236611",
      "filed_at": "2026-12-07 03:23:15",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:25:07"
+    },
+    {
+     "report_id": "1579337665768067163",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "rced nigga",
+     "message_id": "1579337658960842783",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579337658960842783",
+     "filed_at": "2026-12-07 03:24:02",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:24:27"
+    },
+    {
+     "report_id": "1579337769673818194",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "BTICHA SS NIGGA",
+     "message_id": "1579337763805995139",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579337763805995139",
+     "filed_at": "2026-12-07 03:24:27",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:25:07"
     }
    ]
   },
@@ -18978,7 +19002,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "rejected",
    "first_report": "2026-12-07 03:22:40",
    "last_report": "2026-12-07 03:22:40",
    "messages": [
@@ -18991,8 +19015,8 @@
      "message_id": "1579337313895456881",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579337313895456881",
      "filed_at": "2026-12-07 03:22:40",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:25:08"
     }
    ]
   },
@@ -19002,7 +19026,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1555489714637639703/a59ad385bcb7be5c499b620047c498f6.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "rejected",
    "first_report": "2026-12-07 03:23:16",
    "last_report": "2026-12-07 03:23:16",
    "messages": [
@@ -19015,8 +19039,8 @@
      "message_id": "1579337459613831191",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579331395212415068/1579337459613831191",
      "filed_at": "2026-12-07 03:23:16",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-07 03:25:06"
     }
    ]
   },
@@ -19026,7 +19050,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/2.png",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 03:23:55",
    "last_report": "2026-12-07 03:23:55",
    "messages": [
@@ -19039,12 +19063,12 @@
      "message_id": "1579337625385308303",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579337625385308303",
      "filed_at": "2026-12-07 03:23:55",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 03:24:27"
     }
    ]
   }
  },
  "count": 138,
- "updated_at": "2026-12-07 03:23:58"
+ "updated_at": "2026-12-07 03:25:45"
 }

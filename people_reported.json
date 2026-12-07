@@ -22361,10 +22361,10 @@
    "display_name": "akii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1315159331087585301/cd078b146e1117bf1681520d11c69aee.png?size=1024",
    "pfp": null,
-   "reports": 19,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:05:23",
-   "last_report": "2026-12-07 06:08:55",
+   "last_report": "2026-12-07 07:35:38",
    "messages": [
     {
      "report_id": "1579348070393446410",
@@ -22591,6 +22591,18 @@
      "message_id": "1579379156167430176",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579379156167430176",
      "filed_at": "2026-12-07 06:08:55",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579400980473061398",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga fuck you dork",
+     "message_id": "1579400975834284115",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579400975834284115",
+     "filed_at": "2026-12-07 07:35:38",
      "status": "filed",
      "responded_at": null
     }
@@ -24041,10 +24053,10 @@
    "display_name": "⸝⸝× ·̫ ×⸝⸝",
    "avatar_url": "https://cdn.discordapp.com/avatars/1110984042284859442/96628a7dc1334a68d307c7e709d96ba1.png?size=1024",
    "pfp": null,
-   "reports": 19,
+   "reports": 20,
    "status": "acknowledged",
    "first_report": "2026-12-07 04:56:18",
-   "last_report": "2026-12-07 07:30:06",
+   "last_report": "2026-12-07 07:35:41",
    "messages": [
     {
      "report_id": "1579360883862413312",
@@ -24273,6 +24285,18 @@
      "filed_at": "2026-12-07 07:30:06",
      "status": "acknowledged",
      "responded_at": "2026-12-07 07:32:14"
+    },
+    {
+     "report_id": "1579400994721243227",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga",
+     "message_id": "1579400990472540261",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579400990472540261",
+     "filed_at": "2026-12-07 07:35:41",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -27263,8 +27287,56 @@
      "responded_at": "2026-12-07 07:34:16"
     }
    ]
+  },
+  "1564435371776016397": {
+   "username": "qz_013",
+   "display_name": "jam",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1564435371776016397/6992178e63cda926304cc80bb1de4518.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 07:35:03",
+   "last_report": "2026-12-07 07:35:03",
+   "messages": [
+    {
+     "report_id": "1579400833492189365",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "that is a faggot name ngl",
+     "message_id": "1579400828580790293",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579400828580790293",
+     "filed_at": "2026-12-07 07:35:03",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "282535722047635456": {
+   "username": "a29582",
+   "display_name": "nqu",
+   "avatar_url": "https://cdn.discordapp.com/avatars/282535722047635456/a651fa28564203a142ac0cacce9765b7.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 07:35:09",
+   "last_report": "2026-12-07 07:35:09",
+   "messages": [
+    {
+     "report_id": "1579400861765861417",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Niggas deadass sleepcalling in this shit",
+     "message_id": "1579400858028998737",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579400858028998737",
+     "filed_at": "2026-12-07 07:35:09",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 251,
- "updated_at": "2026-12-07 07:34:25"
+ "count": 253,
+ "updated_at": "2026-12-07 07:36:01"
 }

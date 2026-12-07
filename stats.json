@@ -131,9 +131,9 @@
   "1563281124468330638": {
    "name": "..",
    "icon": "assets/server/pfp.png",
-   "reports": 33,
+   "reports": 34,
    "statuses": {
-    "pending": 5,
+    "pending": 6,
     "actioned": 0,
     "closed": 19,
     "received": 20
@@ -141,21 +141,21 @@
    "channels": {
     "1577791053933846711": {
      "name": "txt",
-     "reports": 33,
+     "reports": 34,
      "statuses": {
-      "pending": 5,
+      "pending": 6,
       "actioned": 0,
       "closed": 19,
       "received": 20
      },
      "reasons": {
-      "sub_racist_or_discriminatory_language_or_imagery": 17,
+      "sub_racist_or_discriminatory_language_or_imagery": 18,
       "threatening_behavior": 1,
       "sub_illicit_goods": 1,
       "sub_other_threats": 11,
       "sub_csam": 3
      },
-     "last_report": "2026-12-07 02:22:42"
+     "last_report": "2026-12-07 02:23:52"
     }
    }
   },
@@ -762,18 +762,6 @@
   }
  },
  "reports": [
-  {
-   "id": "1579209016729673748",
-   "server_id": "dm",
-   "server": "Direct Messages",
-   "channel_id": "1576703718965911642",
-   "channel": "Why this random block me",
-   "reason": "sub_other_threats",
-   "confidence": 0.63,
-   "filed_at": "2026-12-06 20:52:50",
-   "status": "closed",
-   "responded_at": "2026-12-06 20:56:22"
-  },
   {
    "id": "1579209027684929726",
    "server_id": "dm",
@@ -12761,26 +12749,38 @@
    "filed_at": "2026-12-07 02:23:10",
    "status": "pending",
    "responded_at": null
+  },
+  {
+   "id": "1579322520572792974",
+   "server_id": "1563281124468330638",
+   "server": "..",
+   "channel_id": "1577791053933846711",
+   "channel": "txt",
+   "reason": "sub_racist_or_discriminatory_language_or_imagery",
+   "confidence": 0.88,
+   "filed_at": "2026-12-07 02:23:52",
+   "status": "pending",
+   "responded_at": null
   }
  ],
- "messages_analyzed": 144168,
- "violations_found": 6809,
- "reports_queued": 6809,
- "reports_filed": 4066,
+ "messages_analyzed": 144373,
+ "violations_found": 6810,
+ "reports_queued": 6810,
+ "reports_filed": 4067,
  "reports_failed": 19,
- "last_report_time": "2026-12-07 02:23:10",
+ "last_report_time": "2026-12-07 02:23:52",
  "outcome_actioned": 303,
  "outcome_closed": 1611,
  "outcome_received": 2244,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 02:23:38",
+ "saved_at": "2026-12-07 02:25:14",
  "summary": {
-  "filed": 4066,
+  "filed": 4067,
   "accepted": 303,
   "denied": 1611,
   "failed": 19,
-  "pending": 2133,
+  "pending": 2134,
   "accept_rate": 7.45,
-  "markdown": "## Reporter\n4,066 filed\n303 accepted · 1,611 denied · 19 failed\n-# 7% accepted"
+  "markdown": "## Reporter\n4,067 filed\n303 accepted · 1,611 denied · 19 failed\n-# 7% accepted"
  }
 }

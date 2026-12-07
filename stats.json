@@ -158,20 +158,20 @@
    "icon": "assets/server/pfp.png",
    "reports": 67,
    "statuses": {
-    "pending": 3,
+    "pending": 0,
     "actioned": 1,
-    "closed": 44,
-    "received": 48
+    "closed": 47,
+    "received": 51
    },
    "channels": {
     "1577791053933846711": {
      "name": "txt",
      "reports": 67,
      "statuses": {
-      "pending": 3,
+      "pending": 0,
       "actioned": 1,
-      "closed": 44,
-      "received": 48
+      "closed": 47,
+      "received": 51
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 46,
@@ -267,7 +267,7 @@
     "pending": 0,
     "actioned": 0,
     "closed": 14,
-    "received": 13
+    "received": 14
    },
    "channels": {
     "1579187535618252953": {
@@ -277,7 +277,7 @@
       "pending": 0,
       "actioned": 0,
       "closed": 14,
-      "received": 13
+      "received": 14
      },
      "reasons": {
       "sub_other_threats": 13,
@@ -12912,8 +12912,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 09:35:25",
-   "status": "received",
-   "responded_at": "2026-12-07 09:35:52"
+   "status": "closed",
+   "responded_at": "2026-12-07 09:37:57"
   },
   {
    "id": "1579431235116335164",
@@ -12924,8 +12924,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 09:35:51",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 09:37:58"
   },
   {
    "id": "1579431357979955282",
@@ -12936,7 +12936,7 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-07 09:36:20",
-   "status": "closed",
+   "status": "received",
    "responded_at": "2026-12-07 09:37:56"
   },
   {
@@ -12948,8 +12948,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 09:36:25",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 09:37:58"
   },
   {
    "id": "1579431663547584613",
@@ -12960,28 +12960,28 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-07 09:37:33",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-07 09:37:57"
   }
  ],
- "messages_analyzed": 186484,
+ "messages_analyzed": 186546,
  "violations_found": 7661,
  "reports_queued": 7661,
  "reports_filed": 4982,
  "reports_failed": 56,
  "last_report_time": "2026-12-07 09:37:33",
  "outcome_actioned": 310,
- "outcome_closed": 2324,
- "outcome_received": 3100,
+ "outcome_closed": 2327,
+ "outcome_received": 3104,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-07 09:37:56",
+ "saved_at": "2026-12-07 09:39:32",
  "summary": {
   "filed": 4982,
   "accepted": 310,
-  "denied": 2324,
+  "denied": 2327,
   "failed": 56,
-  "pending": 2292,
+  "pending": 2289,
   "accept_rate": 6.22,
-  "markdown": "## Reporter\n4,982 filed\n310 accepted · 2,324 denied · 56 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n4,982 filed\n310 accepted · 2,327 denied · 56 failed\n-# 6% accepted"
  }
 }

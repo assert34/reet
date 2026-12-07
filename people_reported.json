@@ -33522,7 +33522,7 @@
    "avatar_url": "https://cdn.discordapp.com/guilds/1563563840619286610/users/1570908247395799040/avatars/04607cfd1fd7c80d8955fe29c546e5c9.png?size=1024",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 13:21:02",
    "last_report": "2026-12-07 14:02:50",
    "messages": [
@@ -33547,8 +33547,8 @@
      "message_id": "1579498417154170952",
      "jump_url": "https://discord.com/channels/1563563840619286610/1579416030437179453/1579498417154170952",
      "filed_at": "2026-12-07 14:02:50",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 14:03:28"
+     "status": "rejected",
+     "responded_at": "2026-12-07 14:07:39"
     }
    ]
   },
@@ -34709,10 +34709,10 @@
    "display_name": "I'm not sure",
    "avatar_url": "https://cdn.discordapp.com/avatars/1436414953207763064/b8bbcca8d5511ba08964de29f9538ec8.png?size=1024",
    "pfp": null,
-   "reports": 2,
-   "status": "rejected",
+   "reports": 3,
+   "status": "filed",
    "first_report": "2026-12-07 14:01:16",
-   "last_report": "2026-12-07 14:02:54",
+   "last_report": "2026-12-07 14:07:38",
    "messages": [
     {
      "report_id": "1579498026270068799",
@@ -34737,10 +34737,22 @@
      "filed_at": "2026-12-07 14:02:54",
      "status": "rejected",
      "responded_at": "2026-12-07 14:05:37"
+    },
+    {
+     "report_id": "1579499627156078723",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "DMCA BECAUSE YOUR A CUCK",
+     "message_id": "1579499615592517804",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579499615592517804",
+     "filed_at": "2026-12-07 14:07:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   }
  },
  "count": 366,
- "updated_at": "2026-12-07 14:06:26"
+ "updated_at": "2026-12-07 14:08:02"
 }

@@ -32775,12 +32775,12 @@
   "1566548598790033478": {
    "username": "golden_fox_712e",
    "display_name": "¿",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1566548598790033478/6e0a6051b13ad87c668ff61102cfffeb.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1566548598790033478/a0ee364316a99012b34ba85bb68044cf.png?size=1024",
    "pfp": null,
-   "reports": 4,
+   "reports": 5,
    "status": "acknowledged",
    "first_report": "2026-12-07 12:36:43",
-   "last_report": "2026-12-07 12:47:07",
+   "last_report": "2026-12-07 14:13:41",
    "messages": [
     {
      "report_id": "1579476752873431111",
@@ -32829,6 +32829,18 @@
      "filed_at": "2026-12-07 12:47:07",
      "status": "rejected",
      "responded_at": "2026-12-07 12:50:25"
+    },
+    {
+     "report_id": "1579501152968507482",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga",
+     "message_id": "1579501147306070077",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579501147306070077",
+     "filed_at": "2026-12-07 14:13:41",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:13:44"
     }
    ]
   },
@@ -34783,12 +34795,36 @@
      "message_id": "1579500864190808258",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579500864190808258",
      "filed_at": "2026-12-07 14:12:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:13:47"
+    }
+   ]
+  },
+  "832867480937562122": {
+   "username": "allievntg",
+   "display_name": "alliee",
+   "avatar_url": "https://cdn.discordapp.com/avatars/832867480937562122/27e742094b717ae0911ff64bbdf1e2b1.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 14:13:32",
+   "last_report": "2026-12-07 14:13:32",
+   "messages": [
+    {
+     "report_id": "1579501114930495550",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_coppa",
+     "content": "r u 12 yo<:noway:1430438673672966256>",
+     "message_id": "1579501099298193440",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579501099298193440",
+     "filed_at": "2026-12-07 14:13:32",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 14:13:46"
     }
    ]
   }
  },
- "count": 366,
- "updated_at": "2026-12-07 14:12:53"
+ "count": 367,
+ "updated_at": "2026-12-07 14:14:30"
 }

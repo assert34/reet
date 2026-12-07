@@ -15821,10 +15821,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 11,
+   "reports": 12,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 03:58:58",
+   "last_report": "2026-12-07 04:02:56",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -15957,6 +15957,18 @@
      "filed_at": "2026-12-07 03:58:58",
      "status": "acknowledged",
      "responded_at": "2026-12-07 04:00:52"
+    },
+    {
+     "report_id": "1579347453637828710",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ill punch ur head in nigga",
+     "message_id": "1579347449313632340",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579347449313632340",
+     "filed_at": "2026-12-07 04:02:56",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -19793,10 +19805,10 @@
    "display_name": "reflectivediary",
    "avatar_url": "https://cdn.discordapp.com/avatars/1397627075418132680/daf78fb8c1305d1f3d6dbf9aec9c9b7e.png?size=1024",
    "pfp": null,
-   "reports": 9,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 03:52:04",
-   "last_report": "2026-12-07 04:00:23",
+   "last_report": "2026-12-07 04:03:22",
    "messages": [
     {
      "report_id": "1579344719857844284",
@@ -19891,8 +19903,8 @@
      "message_id": "1579346570619527261",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579346570619527261",
      "filed_at": "2026-12-07 03:59:26",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 04:00:51"
+     "status": "rejected",
+     "responded_at": "2026-12-07 04:02:54"
     },
     {
      "report_id": "1579346812723003435",
@@ -19905,6 +19917,18 @@
      "filed_at": "2026-12-07 04:00:23",
      "status": "acknowledged",
      "responded_at": "2026-12-07 04:00:51"
+    },
+    {
+     "report_id": "1579347561691615302",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_other_threats",
+     "content": "acid bro u got cucked bro",
+     "message_id": "1579347557031870546",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347557031870546",
+     "filed_at": "2026-12-07 04:03:22",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -20023,8 +20047,8 @@
      "message_id": "1579346921540030525",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579346921540030525",
      "filed_at": "2026-12-07 04:00:50",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:02:54"
     }
    ]
   },
@@ -20058,7 +20082,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1474893242423185449/f06f766172ee7a250d3e7d425fe51480.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:01:35",
    "last_report": "2026-12-07 04:01:35",
    "messages": [
@@ -20071,8 +20095,8 @@
      "message_id": "1579347108333490279",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347108333490279",
      "filed_at": "2026-12-07 04:01:35",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:02:54"
     }
    ]
   },
@@ -20082,7 +20106,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1576022417690591301/38f7f9b3469ba95688e85ceff58acb8b.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:02:10",
    "last_report": "2026-12-07 04:02:10",
    "messages": [
@@ -20095,12 +20119,60 @@
      "message_id": "1579347258506350726",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579347258506350726",
      "filed_at": "2026-12-07 04:02:10",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 04:02:53"
+    }
+   ]
+  },
+  "1429876911135396011": {
+   "username": "wingstopbunni",
+   "display_name": "wingstop",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1429876911135396011/8706880d2eb9e72a5ba26f9d123d8f7c.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:03:08",
+   "last_report": "2026-12-07 04:03:08",
+   "messages": [
+    {
+     "report_id": "1579347502618902538",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Nigga diaper boy that’s Not me retard",
+     "message_id": "1579347475402072166",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347475402072166",
+     "filed_at": "2026-12-07 04:03:08",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1563951015382753374": {
+   "username": "cpollo.",
+   "display_name": "Cwazz",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1563951015382753374/cd619516477b218459c8a07adc0836c0.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 04:04:10",
+   "last_report": "2026-12-07 04:04:10",
+   "messages": [
+    {
+     "report_id": "1579347763089375323",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "June July better nigga",
+     "message_id": "1579347758530175008",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579347758530175008",
+     "filed_at": "2026-12-07 04:04:10",
      "status": "filed",
      "responded_at": null
     }
    ]
   }
  },
- "count": 158,
- "updated_at": "2026-12-07 04:02:34"
+ "count": 160,
+ "updated_at": "2026-12-07 04:04:10"
 }

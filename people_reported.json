@@ -16122,7 +16122,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/256465275833155594/82c4da4f93b980ac8188b949b6dc3ba5.png?size=1024",
    "pfp": "assets/people/lavirint/pfp.png",
    "reports": 3,
-   "status": "acknowledged",
+   "status": "filed",
    "first_report": "2026-12-07 02:21:44",
    "last_report": "2026-12-07 02:23:52",
    "messages": [
@@ -16159,8 +16159,8 @@
      "message_id": "1579322509017219215",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579322509017219215",
      "filed_at": "2026-12-07 02:23:52",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 02:25:18"
+     "status": "rejected",
+     "responded_at": "2026-12-07 02:27:30"
     }
    ]
   },
@@ -16939,8 +16939,8 @@
      "message_id": "1579323240952893575",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579323240952893575",
      "filed_at": "2026-12-07 02:26:45",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:27:29"
     }
    ]
   },
@@ -17743,8 +17743,8 @@
      "message_id": "1579323154751561891",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579310156079038534/1579323154751561891",
      "filed_at": "2026-12-07 02:26:30",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:27:29"
     }
    ]
   },
@@ -17862,7 +17862,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1532893991576539226/55fb6fdbf2c9c21bfb50febd62f82ca5.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "filed",
+   "status": "acknowledged",
    "first_report": "2026-12-07 02:26:29",
    "last_report": "2026-12-07 02:26:29",
    "messages": [
@@ -17875,12 +17875,12 @@
      "message_id": "1579323126477492258",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579323126477492258",
      "filed_at": "2026-12-07 02:26:29",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 02:27:29"
     }
    ]
   }
  },
  "count": 110,
- "updated_at": "2026-12-07 02:26:52"
+ "updated_at": "2026-12-07 02:28:28"
 }

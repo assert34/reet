@@ -16277,10 +16277,10 @@
    "display_name": "sick",
    "avatar_url": "https://cdn.discordapp.com/avatars/318579620926586880/f760bac4e388fbf9fec499cbf937bcd0.png?size=1024",
    "pfp": "assets/people/x3bq8tn0lw_29571/pfp.png",
-   "reports": 31,
+   "reports": 32,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:08:47",
-   "last_report": "2026-12-07 06:37:58",
+   "last_report": "2026-12-07 06:39:36",
    "messages": [
     {
      "report_id": "1579288527093628949",
@@ -16651,6 +16651,18 @@
      "message_id": "1579386464062410854",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386464062410854",
      "filed_at": "2026-12-07 06:37:58",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579386880049549403",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "ur a retard",
+     "message_id": "1579386874827509822",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579386874827509822",
+     "filed_at": "2026-12-07 06:39:36",
      "status": "filed",
      "responded_at": null
     }
@@ -25478,5 +25490,5 @@
   }
  },
  "count": 228,
- "updated_at": "2026-12-07 06:38:16"
+ "updated_at": "2026-12-07 06:39:53"
 }

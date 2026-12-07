@@ -21607,8 +21607,8 @@
      "message_id": "1579362131415924787",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313358972948542/1579362131415924787",
      "filed_at": "2026-12-07 05:01:17",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:03:19"
     }
    ]
   },
@@ -22442,13 +22442,13 @@
   },
   "1192383760864395288": {
    "username": "smhimy",
-   "display_name": "sickxd_9xq72znxcxzxq",
+   "display_name": "sickxd_8zqv62xcxvxcq",
    "avatar_url": "https://cdn.discordapp.com/avatars/1192383760864395288/ec98dbf1d715897f485fe1aac9fc9248.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:43:49",
-   "last_report": "2026-12-07 04:43:49",
+   "last_report": "2026-12-07 05:01:56",
    "messages": [
     {
      "report_id": "1579357739535040604",
@@ -22461,6 +22461,18 @@
      "filed_at": "2026-12-07 04:43:49",
      "status": "rejected",
      "responded_at": "2026-12-07 04:46:39"
+    },
+    {
+     "report_id": "1579362299196612668",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga im with toji",
+     "message_id": "1579362291588014261",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579362291588014261",
+     "filed_at": "2026-12-07 05:01:56",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:03:18"
     }
    ]
   },
@@ -22615,8 +22627,8 @@
      "message_id": "1579362097765159027",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579362097765159027",
      "filed_at": "2026-12-07 05:01:09",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 05:01:16"
+     "status": "rejected",
+     "responded_at": "2026-12-07 05:03:18"
     },
     {
      "report_id": "1579362179881242747",
@@ -22627,8 +22639,8 @@
      "message_id": "1579362175334621266",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579362175334621266",
      "filed_at": "2026-12-07 05:01:27",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:03:19"
     }
    ]
   },
@@ -22727,8 +22739,32 @@
      "responded_at": "2026-12-07 04:59:14"
     }
    ]
+  },
+  "1459756603103379477": {
+   "username": "vuleeccr0",
+   "display_name": "vxqurc",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1459756603103379477/d272dca7d7aa82c0ac46ae4c3d908819.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 05:02:29",
+   "last_report": "2026-12-07 05:02:29",
+   "messages": [
+    {
+     "report_id": "1579362442146746398",
+     "server": "..",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "LOOK AT NIGGAS PFP",
+     "message_id": "1579362310621896776",
+     "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579362310621896776",
+     "filed_at": "2026-12-07 05:02:29",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 05:03:17"
+    }
+   ]
   }
  },
- "count": 191,
- "updated_at": "2026-12-07 05:01:52"
+ "count": 192,
+ "updated_at": "2026-12-07 05:03:28"
 }

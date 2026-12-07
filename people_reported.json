@@ -13241,35 +13241,11 @@
    "display_name": "aiiii",
    "avatar_url": "https://cdn.discordapp.com/avatars/1576713933572808886/45eec5b2c583a6ae8c2a987c466dd9f7.png?size=1024",
    "pfp": "assets\\people\\sghehsfdnaj\\pfp.png",
-   "reports": 142,
+   "reports": 144,
    "status": "suspended",
    "first_report": "2026-12-06 21:27:18",
-   "last_report": "2026-12-07 13:24:01",
+   "last_report": "2026-12-07 13:25:40",
    "messages": [
-    {
-     "report_id": "1579221357370286081",
-     "server": "DM",
-     "channel": "gc link?",
-     "reason": "sub_other_threats",
-     "content": "ur a fucking loser",
-     "message_id": "1577828539577802834",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1577828539577802834",
-     "filed_at": "2026-12-06 21:41:52",
-     "status": "rejected",
-     "responded_at": "2026-12-06 21:44:42"
-    },
-    {
-     "report_id": "1579221378727411712",
-     "server": "DM",
-     "channel": "gc link?",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "ur a fucking faggot",
-     "message_id": "1577828472380985395",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1577828472380985395",
-     "filed_at": "2026-12-06 21:41:57",
-     "status": "suspended",
-     "responded_at": "2026-12-06 22:02:20"
-    },
     {
      "report_id": "1579221389414637608",
      "server": "DM",
@@ -14443,6 +14419,30 @@
      "message_id": "1579488522379731006",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579488522379731006",
      "filed_at": "2026-12-07 13:24:01",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579488808745832589",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga bought a eldorado token",
+     "message_id": "1579488799153590313",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579488799153590313",
+     "filed_at": "2026-12-07 13:24:38",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579489069300449311",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "faggot",
+     "message_id": "1579489060504731711",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579489060504731711",
+     "filed_at": "2026-12-07 13:25:40",
      "status": "filed",
      "responded_at": null
     }
@@ -33461,10 +33461,10 @@
    "display_name": "ven",
    "avatar_url": "https://cdn.discordapp.com/avatars/995205070679453789/169a223389984de2d908dad87ef24db3.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 2,
    "status": "filed",
    "first_report": "2026-12-07 13:22:27",
-   "last_report": "2026-12-07 13:22:27",
+   "last_report": "2026-12-07 13:25:18",
    "messages": [
     {
      "report_id": "1579488259262775409",
@@ -33475,6 +33475,18 @@
      "message_id": "1579488252363280506",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579488252363280506",
      "filed_at": "2026-12-07 13:22:27",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579488978330058834",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "u a loser <@1578929652083327004>",
+     "message_id": "1579488970109362258",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579488970109362258",
+     "filed_at": "2026-12-07 13:25:18",
      "status": "filed",
      "responded_at": null
     }
@@ -33527,8 +33539,116 @@
      "responded_at": null
     }
    ]
+  },
+  "1564174889303154692": {
+   "username": "asfwd95wc94w",
+   "display_name": "ibs",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1564174889303154692/0b6d7a2b088e356e726e4bd456fb9c85.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "filed",
+   "first_report": "2026-12-07 13:24:34",
+   "last_report": "2026-12-07 13:25:45",
+   "messages": [
+    {
+     "report_id": "1579488795856740483",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "'xvp' you named some shitty 3 letter",
+     "message_id": "1579488786893774849",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579488786893774849",
+     "filed_at": "2026-12-07 13:24:34",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579489091131539477",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "he came on his shitty 3letter",
+     "message_id": "1579489069468094465",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579489069468094465",
+     "filed_at": "2026-12-07 13:25:45",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1519345008765833337": {
+   "username": "cute_armadillo_54448",
+   "display_name": "⸜(｡˃ ᵕ ˂ )⸝♡",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1519345008765833337/993ce73e875b21cbfd21cb79034f0135.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:24:42",
+   "last_report": "2026-12-07 13:24:42",
+   "messages": [
+    {
+     "report_id": "1579488825485557772",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "Bye why are we flexing shitty 3ls",
+     "message_id": "1579488817046364290",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579488817046364290",
+     "filed_at": "2026-12-07 13:24:42",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "793236689644552193": {
+   "username": "go4lazzyyy",
+   "display_name": "Lazy",
+   "avatar_url": "https://cdn.discordapp.com/avatars/793236689644552193/63eba0a538115bc45df0efc9c29b0b82.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:25:42",
+   "last_report": "2026-12-07 13:25:42",
+   "messages": [
+    {
+     "report_id": "1579489075990102237",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "threatening_behavior",
+     "content": "# imma drag u on all server wanna be ass packer imma end you pull up \n\n<@1557145002973339779> <@1536042078507638804> <@1565085883827224667> <@1578461106387820569>",
+     "message_id": "1579489062530719869",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579489062530719869",
+     "filed_at": "2026-12-07 13:25:42",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "949492526891544676": {
+   "username": "zynsure",
+   "display_name": "zyn",
+   "avatar_url": "https://cdn.discordapp.com/avatars/949492526891544676/8a1b84c8c65de59258fdc20dcf48199a.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 13:25:47",
+   "last_report": "2026-12-07 13:25:47",
+   "messages": [
+    {
+     "report_id": "1579489098102472715",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas wanna fight they think they real bold",
+     "message_id": "1579489082915037259",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579489082915037259",
+     "filed_at": "2026-12-07 13:25:47",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 351,
- "updated_at": "2026-12-07 13:24:33"
+ "count": 355,
+ "updated_at": "2026-12-07 13:26:09"
 }

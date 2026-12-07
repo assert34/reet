@@ -30677,10 +30677,10 @@
    "display_name": "Fkn Up A Check",
    "avatar_url": "https://cdn.discordapp.com/avatars/1551033499903852657/bb6c13388dba5b7ce2115a87f8a724ae.png?size=1024",
    "pfp": null,
-   "reports": 19,
+   "reports": 21,
    "status": "acknowledged",
    "first_report": "2026-12-07 10:45:30",
-   "last_report": "2026-12-07 11:50:29",
+   "last_report": "2026-12-07 11:52:34",
    "messages": [
     {
      "report_id": "1579448765906165831",
@@ -30907,6 +30907,30 @@
      "message_id": "1579465112316674089",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579465112316674089",
      "filed_at": "2026-12-07 11:50:29",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579465405477560352",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "u niggas asking to join vc",
+     "message_id": "1579465401400561685",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579465401400561685",
+     "filed_at": "2026-12-07 11:51:38",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579465642610790461",
+     "server": "study group",
+     "channel": "・msg",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas really wanna dickride",
+     "message_id": "1579465638894768224",
+     "jump_url": "https://discord.com/channels/1566579500710371340/1579452511914565687/1579465638894768224",
+     "filed_at": "2026-12-07 11:52:34",
      "status": "filed",
      "responded_at": null
     }
@@ -31703,8 +31727,56 @@
      "responded_at": "2026-12-07 11:51:01"
     }
    ]
+  },
+  "1252926739227873324": {
+   "username": "offalx",
+   "display_name": "⃟",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1252926739227873324/b342f0f7e9e917ad30009c65d53bc6ac.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 11:51:33",
+   "last_report": "2026-12-07 11:51:33",
+   "messages": [
+    {
+     "report_id": "1579465383809781873",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "ew triple cuck why tf r u speaking LFMASO",
+     "message_id": "1579465375551201332",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579465375551201332",
+     "filed_at": "2026-12-07 11:51:33",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
+  },
+  "1122877410468180108": {
+   "username": "bdyplush",
+   "display_name": "chloe .˚♡‧₊˚",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1122877410468180108/335399752ac279a28e47d2fdde13a6ee.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "filed",
+   "first_report": "2026-12-07 11:52:21",
+   "last_report": "2026-12-07 11:52:21",
+   "messages": [
+    {
+     "report_id": "1579465588668108801",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_other_threats",
+     "content": "no gif perms loser",
+     "message_id": "1579465553532293173",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579465553532293173",
+     "filed_at": "2026-12-07 11:52:21",
+     "status": "filed",
+     "responded_at": null
+    }
+   ]
   }
  },
- "count": 318,
- "updated_at": "2026-12-07 11:51:17"
+ "count": 320,
+ "updated_at": "2026-12-07 11:52:53"
 }

@@ -25287,12 +25287,12 @@
   "1561726198449577985": {
    "username": "gravempathy16",
    "display_name": "rizzler",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1561726198449577985/a_da209ba7a818a41d7f61a02636e01437.gif?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1561726198449577985/184bf0f93847bcab814ca6a673c1dbbc.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "rejected",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 04:56:39",
-   "last_report": "2026-12-07 04:56:39",
+   "last_report": "2026-12-07 10:58:28",
    "messages": [
     {
      "report_id": "1579360970281844897",
@@ -25305,6 +25305,18 @@
      "filed_at": "2026-12-07 04:56:39",
      "status": "rejected",
      "responded_at": "2026-12-07 04:59:06"
+    },
+    {
+     "report_id": "1579452025673093235",
+     "server": "Chatpacks #2026",
+     "channel": "txt",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga ur the one whos indian here 😭 im crine",
+     "message_id": "1579452021646295193",
+     "jump_url": "https://discord.com/channels/1551200149248671824/1579389755328692284/1579452021646295193",
+     "filed_at": "2026-12-07 10:58:28",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 10:59:44"
     }
    ]
   },
@@ -30842,5 +30854,5 @@
   }
  },
  "count": 304,
- "updated_at": "2026-12-07 10:58:18"
+ "updated_at": "2026-12-07 10:59:54"
 }

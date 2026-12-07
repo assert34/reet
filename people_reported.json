@@ -32238,7 +32238,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/4.png",
    "pfp": null,
    "reports": 2,
-   "status": "acknowledged",
+   "status": "suspended",
    "first_report": "2026-12-07 11:20:06",
    "last_report": "2026-12-07 13:54:40",
    "messages": [
@@ -32263,8 +32263,8 @@
      "message_id": "1579496358417666134",
      "jump_url": "https://discord.com/channels/1563281124468330638/1577791053933846711/1579496358417666134",
      "filed_at": "2026-12-07 13:54:40",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:55:16"
+     "status": "suspended",
+     "responded_at": "2026-12-07 14:01:25"
     }
    ]
   },
@@ -34614,7 +34614,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1336359015956873257/5a235b23bbb71a7641b0bab5b6543b64.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 13:58:27",
    "last_report": "2026-12-07 13:58:27",
    "messages": [
@@ -34627,12 +34627,36 @@
      "message_id": "1579497307785666704",
      "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579497307785666704",
      "filed_at": "2026-12-07 13:58:27",
+     "status": "rejected",
+     "responded_at": "2026-12-07 14:01:27"
+    }
+   ]
+  },
+  "1436414953207763064": {
+   "username": "noticeing",
+   "display_name": "I'm not sure",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1436414953207763064/b8bbcca8d5511ba08964de29f9538ec8.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-07 14:01:16",
+   "last_report": "2026-12-07 14:01:16",
+   "messages": [
+    {
+     "report_id": "1579498026270068799",
+     "server": "Der Hood Entertainment",
+     "channel": "﹕chat",
+     "reason": "sub_other_threats",
+     "content": "if you have foreskin your a cuck",
+     "message_id": "1579497974390853744",
+     "jump_url": "https://discord.com/channels/1337095566550896663/1513347498708701206/1579497974390853744",
+     "filed_at": "2026-12-07 14:01:16",
      "status": "acknowledged",
-     "responded_at": "2026-12-07 13:59:24"
+     "responded_at": "2026-12-07 14:01:26"
     }
    ]
   }
  },
- "count": 365,
- "updated_at": "2026-12-07 13:59:58"
+ "count": 366,
+ "updated_at": "2026-12-07 14:01:35"
 }

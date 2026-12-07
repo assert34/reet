@@ -30643,8 +30643,8 @@
      "message_id": "1579493472694697986",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493472694697986",
      "filed_at": "2026-12-07 13:43:11",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:44:55"
     }
    ]
   },
@@ -33869,10 +33869,10 @@
    "display_name": "f",
    "avatar_url": "https://cdn.discordapp.com/avatars/427137957976342529/98f6d943418bfe101b4fd241ecd4cd28.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:31:04",
-   "last_report": "2026-12-07 13:42:54",
+   "last_report": "2026-12-07 13:45:13",
    "messages": [
     {
      "report_id": "1579490429156728913",
@@ -33895,8 +33895,8 @@
      "message_id": "1579493083765145661",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493083765145661",
      "filed_at": "2026-12-07 13:41:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:42:50"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:44:56"
     },
     {
      "report_id": "1579493406550532136",
@@ -33907,6 +33907,18 @@
      "message_id": "1579493400896610515",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493400896610515",
      "filed_at": "2026-12-07 13:42:54",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 13:44:56"
+    },
+    {
+     "report_id": "1579493989386555466",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "LMAO NIGGA CANT AFFORD 1 GIFT",
+     "message_id": "1579493959544348855",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493959544348855",
+     "filed_at": "2026-12-07 13:45:13",
      "status": "filed",
      "responded_at": null
     }
@@ -33917,10 +33929,10 @@
    "display_name": "x",
    "avatar_url": "https://cdn.discordapp.com/avatars/1321045374982426624/07b8a1f963d55b36b6bee06e5f46f45a.png?size=1024",
    "pfp": null,
-   "reports": 9,
+   "reports": 10,
    "status": "acknowledged",
    "first_report": "2026-12-07 13:31:36",
-   "last_report": "2026-12-07 13:39:23",
+   "last_report": "2026-12-07 13:45:27",
    "messages": [
     {
      "report_id": "1579490565203034185",
@@ -34029,6 +34041,18 @@
      "filed_at": "2026-12-07 13:39:23",
      "status": "rejected",
      "responded_at": "2026-12-07 13:42:51"
+    },
+    {
+     "report_id": "1579494051118579833",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "Faggot",
+     "message_id": "1579494045602807934",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579494045602807934",
+     "filed_at": "2026-12-07 13:45:27",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -34087,8 +34111,8 @@
      "message_id": "1579493027905404990",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493027905404990",
      "filed_at": "2026-12-07 13:41:25",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:42:51"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:44:57"
     },
     {
      "report_id": "1579493082859045018",
@@ -34099,8 +34123,8 @@
      "message_id": "1579493075863208049",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493075863208049",
      "filed_at": "2026-12-07 13:41:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:42:51"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:44:56"
     },
     {
      "report_id": "1579493313705152562",
@@ -34111,12 +34135,12 @@
      "message_id": "1579493307870871735",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579493307870871735",
      "filed_at": "2026-12-07 13:42:32",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 13:42:50"
+     "status": "rejected",
+     "responded_at": "2026-12-07 13:44:55"
     }
    ]
   }
  },
  "count": 359,
- "updated_at": "2026-12-07 13:43:52"
+ "updated_at": "2026-12-07 13:45:28"
 }

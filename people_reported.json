@@ -18401,10 +18401,10 @@
    "display_name": "huge",
    "avatar_url": "https://cdn.discordapp.com/avatars/419082723504947200/baa8187f57979991d38812e415d41191.png?size=1024",
    "pfp": "assets/people/kurayei/pfp.png",
-   "reports": 27,
+   "reports": 28,
    "status": "acknowledged",
    "first_report": "2026-12-07 02:03:37",
-   "last_report": "2026-12-07 07:16:29",
+   "last_report": "2026-12-07 07:19:44",
    "messages": [
     {
      "report_id": "1579317425197944892",
@@ -18727,8 +18727,20 @@
      "message_id": "1579396151042510959",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579396151042510959",
      "filed_at": "2026-12-07 07:16:29",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:17:28"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:19:32"
+    },
+    {
+     "report_id": "1579396980252213409",
+     "server": "✯  𝙍𝘿𝙉𝘼",
+     "channel": "✧「𝑮𝒆𝒏𝒆𝒓𝒂𝒍」⌑",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "niggas fooled me with a fake telegram acc",
+     "message_id": "1579396970710048801",
+     "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579396970710048801",
+     "filed_at": "2026-12-07 07:19:44",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -21211,8 +21223,8 @@
      "message_id": "1579396101281292373",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579396101281292373",
      "filed_at": "2026-12-07 07:16:17",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:17:30"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:19:33"
     }
    ]
   },
@@ -25722,7 +25734,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1358005456047706232/15048428b5712d9197eee4a98b7a8f4b.png?size=1024",
    "pfp": null,
    "reports": 4,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-07 06:30:11",
    "last_report": "2026-12-07 07:17:10",
    "messages": [
@@ -25771,8 +25783,8 @@
      "message_id": "1579396329313144964",
      "jump_url": "https://discord.com/channels/1566579500710371340/1579351463598096486/1579396329313144964",
      "filed_at": "2026-12-07 07:17:10",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:17:25"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:19:31"
     }
    ]
   },
@@ -25951,8 +25963,8 @@
      "message_id": "1579396231568957582",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579396231568957582",
      "filed_at": "2026-12-07 07:16:48",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:17:29"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:19:32"
     },
     {
      "report_id": "1579396385378402306",
@@ -25963,8 +25975,8 @@
      "message_id": "1579396375676723281",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579396375676723281",
      "filed_at": "2026-12-07 07:17:22",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:17:28"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:19:32"
     }
    ]
   },
@@ -26406,7 +26418,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/208290287431188480/a4686a35e8d6ac470510266e5cd5472e.png?size=1024",
    "pfp": null,
    "reports": 5,
-   "status": "acknowledged",
+   "status": "suspended",
    "first_report": "2026-12-07 07:04:16",
    "last_report": "2026-12-07 07:08:11",
    "messages": [
@@ -26455,8 +26467,8 @@
      "message_id": "1579393517472456787",
      "jump_url": "https://discord.com/channels/1265805611908730931/1526313291645718608/1579393517472456787",
      "filed_at": "2026-12-07 07:06:01",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:07:04"
+     "status": "suspended",
+     "responded_at": "2026-12-07 07:19:32"
     },
     {
      "report_id": "1579394071535943731",
@@ -26618,5 +26630,5 @@
   }
  },
  "count": 245,
- "updated_at": "2026-12-07 07:18:24"
+ "updated_at": "2026-12-07 07:20:00"
 }

@@ -22819,8 +22819,8 @@
      "message_id": "1579405250161418301",
      "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405250161418301",
      "filed_at": "2026-12-07 07:52:37",
-     "status": "acknowledged",
-     "responded_at": "2026-12-07 07:53:04"
+     "status": "rejected",
+     "responded_at": "2026-12-07 07:55:07"
     }
    ]
   },
@@ -27629,10 +27629,10 @@
    "display_name": "happy",
    "avatar_url": "https://cdn.discordapp.com/avatars/1051314543470596136/b34c64e06d2d1fd8e62e5d3477d283aa.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "filed",
+   "reports": 2,
+   "status": "acknowledged",
    "first_report": "2026-12-07 07:36:55",
-   "last_report": "2026-12-07 07:36:55",
+   "last_report": "2026-12-07 07:54:31",
    "messages": [
     {
      "report_id": "1579401303354908733",
@@ -27645,6 +27645,18 @@
      "filed_at": "2026-12-07 07:36:55",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579405735098318880",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_csam",
+     "content": "How u gon be a pedo and a racist",
+     "message_id": "1579405728043503771",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405728043503771",
+     "filed_at": "2026-12-07 07:54:31",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:55:07"
     }
    ]
   },
@@ -27653,10 +27665,10 @@
    "display_name": "wjsq",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
-   "reports": 21,
+   "reports": 23,
    "status": "acknowledged",
    "first_report": "2026-12-07 07:37:57",
-   "last_report": "2026-12-07 07:52:09",
+   "last_report": "2026-12-07 07:54:59",
    "messages": [
     {
      "report_id": "1579401563288633344",
@@ -27909,6 +27921,30 @@
      "filed_at": "2026-12-07 07:52:09",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579405729520029769",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "ur beggin for niggas to buy fn acc",
+     "message_id": "1579405723404865628",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405723404865628",
+     "filed_at": "2026-12-07 07:54:30",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:55:07"
+    },
+    {
+     "report_id": "1579405851326816327",
+     "server": "Hood Customs",
+     "channel": "text",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "stfu and stop ttm dork ass nigga go sell ur shitty acc for 10 dollars and go back to ur indian village and eat some curry bitch",
+     "message_id": "1579405844934828053",
+     "jump_url": "https://discord.com/channels/1391707789830918154/1572699396192210995/1579405844934828053",
+     "filed_at": "2026-12-07 07:54:59",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 07:55:06"
     }
    ]
   },
@@ -28022,5 +28058,5 @@
   }
  },
  "count": 259,
- "updated_at": "2026-12-07 07:53:37"
+ "updated_at": "2026-12-07 07:55:13"
 }

@@ -29043,12 +29043,12 @@
   "1504387264606900355": {
    "username": "ruinedarms",
    "display_name": "Holy World Babymuzan™ 正",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1504387264606900355/374dbae7e75c03b9b9122f3fdc9897c4.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1504387264606900355/3d3639cd9e1de2c2ec9752b8a7cbad0d.png?size=1024",
    "pfp": null,
-   "reports": 1,
+   "reports": 3,
    "status": "suspended",
    "first_report": "2026-12-07 07:51:50",
-   "last_report": "2026-12-07 07:51:50",
+   "last_report": "2026-12-07 10:30:30",
    "messages": [
     {
      "report_id": "1579405058116947978",
@@ -29061,6 +29061,30 @@
      "filed_at": "2026-12-07 07:51:50",
      "status": "suspended",
      "responded_at": "2026-12-07 07:57:08"
+    },
+    {
+     "report_id": "1579444981590925342",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "ong i will break your jaw",
+     "message_id": "1579444966080381010",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579416030437179453/1579444966080381010",
+     "filed_at": "2026-12-07 10:30:28",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579444988545073182",
+     "server": "/strongest",
+     "channel": "・txt",
+     "reason": "threatening_behavior",
+     "content": "i will hunt you down",
+     "message_id": "1579444979921719498",
+     "jump_url": "https://discord.com/channels/1563563840619286610/1579416030437179453/1579444979921719498",
+     "filed_at": "2026-12-07 10:30:30",
+     "status": "acknowledged",
+     "responded_at": "2026-12-07 10:30:52"
     }
    ]
   },
@@ -30254,5 +30278,5 @@
   }
  },
  "count": 295,
- "updated_at": "2026-12-07 10:29:19"
+ "updated_at": "2026-12-07 10:30:55"
 }

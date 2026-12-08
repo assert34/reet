@@ -5563,8 +5563,8 @@
      "message_id": "1579129246415069306",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579129246415069306",
      "filed_at": "2026-12-08 06:43:18",
-     "status": "acknowledged",
-     "responded_at": "2026-12-08 06:43:58"
+     "status": "rejected",
+     "responded_at": "2026-12-08 06:45:04"
     },
     {
      "report_id": "1579720230287052937",
@@ -5575,8 +5575,8 @@
      "message_id": "1579129076214538316",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579129076214538316",
      "filed_at": "2026-12-08 06:44:12",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:45:04"
     }
    ]
   },
@@ -5753,10 +5753,10 @@
    "display_name": "shalom mudd",
    "avatar_url": "https://cdn.discordapp.com/avatars/1537258817404797001/a_b46abfa399405089ef07025f289fe66d.gif?size=1024",
    "pfp": "assets\\people\\fricktsa\\pfp.png",
-   "reports": 58,
+   "reports": 59,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:46",
-   "last_report": "2026-12-08 06:39:48",
+   "last_report": "2026-12-08 06:45:30",
    "messages": [
     {
      "report_id": "1579184589208027177",
@@ -6453,6 +6453,18 @@
      "filed_at": "2026-12-08 06:39:48",
      "status": "acknowledged",
      "responded_at": "2026-12-08 06:40:15"
+    },
+    {
+     "report_id": "1579720515101397184",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga  i js want the gc link",
+     "message_id": "1579128898879492218",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579128898879492218",
+     "filed_at": "2026-12-08 06:45:30",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:46:09"
     }
    ]
   },
@@ -6761,23 +6773,11 @@
    "display_name": ",limited",
    "avatar_url": "https://cdn.discordapp.com/avatars/1487815143747354696/9897668af4d37775b23267eb9b2961e4.png?size=1024",
    "pfp": "assets\\people\\sextorals\\pfp.png",
-   "reports": 286,
+   "reports": 287,
    "status": "suspended",
    "first_report": "2026-12-06 19:15:55",
-   "last_report": "2026-12-08 06:42:45",
+   "last_report": "2026-12-08 06:45:16",
    "messages": [
-    {
-     "report_id": "1579208983808315583",
-     "server": "DM",
-     "channel": "Jon can u stip fuckinf reporting me now",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "HOEING U IS SOMETHING I DO ENTIRELY FOR FUN NIGGA THIS IS PURE ENTERTAINMENT AND I DONT TAKE DISCORD SERIOUSLY WHATSOEVER BUT I HAVE A POINT TO PROVE TO ALL U RETARDED LITTLE UGLY FUCKING SLUGS AND NOW IM THRASING U THE FUCK IN AND RAGDOLLING U PUSSY ASS FUCK NIGGA ILL FORCE U TO KISS MY FEET LIKE THE PAWN U ARE DOGSHIT ASS FUCK NIGGA UR A FUCKING LOSER AND I DONT EVEN KNOW THIS UGLY LITTLE RETARDED FUCKING OUTCAST LMFAO UR MISERABLE AS FUCK FAGGOT ASS NIGGA U DONT HOLD ANY ACTUAL REAL VALUE TOWARDS UR PEERS OR ME FOR THAT MATTER ITS WHY I CAN GET RID OF U WITH ACTUAL EASE",
-     "message_id": "1578146366251729017",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578146366251729017",
-     "filed_at": "2026-12-06 20:52:42",
-     "status": "suspended",
-     "responded_at": "2026-12-06 20:58:42"
-    },
     {
      "report_id": "1579208995036602479",
      "server": "DM",
@@ -7965,6 +7965,18 @@
      "filed_at": "2026-12-08 06:42:45",
      "status": "acknowledged",
      "responded_at": "2026-12-08 06:42:55"
+    },
+    {
+     "report_id": "1579720455693279383",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga so are u",
+     "message_id": "1579129000692023461",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579129000692023461",
+     "filed_at": "2026-12-08 06:45:16",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -17102,5 +17114,5 @@
   }
  },
  "count": 72,
- "updated_at": "2026-12-08 06:44:12"
+ "updated_at": "2026-12-08 06:46:33"
 }

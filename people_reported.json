@@ -3879,12 +3879,12 @@
   "1549176248411103255": {
    "username": "toteshit",
    "display_name": "u",
-   "avatar_url": "https://cdn.discordapp.com/avatars/1549176248411103255/14905f43ba3aa2be4e270735df99a77b.png?size=1024",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1549176248411103255/d7c97f82a0c57256ed53b5374d92343b.png?size=1024",
    "pfp": "assets\\people\\toteshit\\pfp.png",
-   "reports": 12,
+   "reports": 13,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:23",
-   "last_report": "2026-12-08 04:50:03",
+   "last_report": "2026-12-08 06:37:08",
    "messages": [
     {
      "report_id": "1579184495502823617",
@@ -4027,6 +4027,18 @@
      "message_id": "1579173986426949648",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579173986426949648",
      "filed_at": "2026-12-08 04:50:03",
+     "status": "filed",
+     "responded_at": null
+    },
+    {
+     "report_id": "1579718426270900305",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_other_threats",
+     "content": "“No?” Ur a fucking retard",
+     "message_id": "1579174183357776014",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579174183357776014",
+     "filed_at": "2026-12-08 06:37:08",
      "status": "filed",
      "responded_at": null
     }
@@ -4349,47 +4361,11 @@
    "display_name": "shalom the jewish way",
    "avatar_url": "https://cdn.discordapp.com/avatars/1573592011582349417/e3d11e0c5105d88053dc781410b31d34.png?size=1024",
    "pfp": "assets\\people\\xvxzxvczxvxxz\\pfp.png",
-   "reports": 168,
+   "reports": 171,
    "status": "suspended",
    "first_report": "2026-12-06 19:15:32",
-   "last_report": "2026-12-08 04:49:41",
+   "last_report": "2026-12-08 06:36:38",
    "messages": [
-    {
-     "report_id": "1579207458587676814",
-     "server": "DM",
-     "channel": "it’s a happy taco tuesday",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "i wanna pull out this niggas organs and play w them like slime",
-     "message_id": "1578173105992507464",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173105992507464",
-     "filed_at": "2026-12-06 20:46:38",
-     "status": "suspended",
-     "responded_at": "2026-12-06 20:56:27"
-    },
-    {
-     "report_id": "1579207468758868069",
-     "server": "DM",
-     "channel": "it’s a happy taco tuesday",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "i deadass wanna punch on this niggas pregnant mother or wife to relieve my stress",
-     "message_id": "1578173060937293916",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578173060937293916",
-     "filed_at": "2026-12-06 20:46:41",
-     "status": "suspended",
-     "responded_at": "2026-12-06 20:56:26"
-    },
-    {
-     "report_id": "1579207487511330889",
-     "server": "DM",
-     "channel": "it’s a happy taco tuesday",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "dumbass nigga",
-     "message_id": "1578172978041069800",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578172978041069800",
-     "filed_at": "2026-12-06 20:46:45",
-     "status": "suspended",
-     "responded_at": "2026-12-06 20:56:23"
-    },
     {
      "report_id": "1579207499045937222",
      "server": "DM",
@@ -5553,6 +5529,42 @@
      "filed_at": "2026-12-08 04:49:41",
      "status": "filed",
      "responded_at": null
+    },
+    {
+     "report_id": "1579717991329828986",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_other_threats",
+     "content": "she says arigato after pok cucks her",
+     "message_id": "1579231635868749886",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579231635868749886",
+     "filed_at": "2026-12-08 06:35:28",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:36:10"
+    },
+    {
+     "report_id": "1579718103636639777",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "js vc that nigga for a minute and he will be on his knees for u",
+     "message_id": "1579195564560617534",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579195564560617534",
+     "filed_at": "2026-12-08 06:35:56",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:36:10"
+    },
+    {
+     "report_id": "1579718326245130312",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "jaiden kick jon nigga",
+     "message_id": "1579188527927664852",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579188527927664852",
+     "filed_at": "2026-12-08 06:36:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -5561,10 +5573,10 @@
    "display_name": "jaiden",
    "avatar_url": "https://cdn.discordapp.com/avatars/1368671427158343704/7a08c1a2358f5822b0977403eb0fc5ac.png?size=1024",
    "pfp": "assets\\people\\despair63\\pfp.png",
-   "reports": 10,
+   "reports": 11,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:35",
-   "last_report": "2026-12-08 06:34:46",
+   "last_report": "2026-12-08 06:36:35",
    "messages": [
     {
      "report_id": "1579184545557909648",
@@ -5683,6 +5695,18 @@
      "message_id": "1579581211838513246",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579581211838513246",
      "filed_at": "2026-12-08 06:34:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:35:05"
+    },
+    {
+     "report_id": "1579718270301241436",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "threatening_behavior",
+     "content": "“i’ll end you”",
+     "message_id": "1579190353964179566",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579190353964179566",
+     "filed_at": "2026-12-08 06:36:35",
      "status": "filed",
      "responded_at": null
     }
@@ -5693,10 +5717,10 @@
    "display_name": "shalom mudd",
    "avatar_url": "https://cdn.discordapp.com/avatars/1537258817404797001/a_b46abfa399405089ef07025f289fe66d.gif?size=1024",
    "pfp": "assets\\people\\fricktsa\\pfp.png",
-   "reports": 55,
+   "reports": 56,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:46",
-   "last_report": "2026-12-08 06:34:54",
+   "last_report": "2026-12-08 06:36:50",
    "messages": [
     {
      "report_id": "1579184589208027177",
@@ -6355,6 +6379,18 @@
      "message_id": "1579580469668749353",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579580469668749353",
      "filed_at": "2026-12-08 06:34:54",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:35:04"
+    },
+    {
+     "report_id": "1579718379504148545",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga got a body like big chungus",
+     "message_id": "1579188191427039333",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579188191427039333",
+     "filed_at": "2026-12-08 06:36:50",
      "status": "filed",
      "responded_at": null
     }
@@ -6653,23 +6689,11 @@
    "display_name": ",limited",
    "avatar_url": "https://cdn.discordapp.com/avatars/1487815143747354696/9897668af4d37775b23267eb9b2961e4.png?size=1024",
    "pfp": "assets\\people\\sextorals\\pfp.png",
-   "reports": 277,
+   "reports": 278,
    "status": "suspended",
    "first_report": "2026-12-06 19:15:55",
-   "last_report": "2026-12-08 04:49:27",
+   "last_report": "2026-12-08 06:36:09",
    "messages": [
-    {
-     "report_id": "1579208654723481772",
-     "server": "DM",
-     "channel": "Jon can u stip fuckinf reporting me now",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "i dont and wont ever take this nigga tyler serious",
-     "message_id": "1578149262254936145",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578149262254936145",
-     "filed_at": "2026-12-06 20:51:24",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:53:58"
-    },
     {
      "report_id": "1579208677359886490",
      "server": "DM",
@@ -7857,6 +7881,18 @@
      "filed_at": "2026-12-08 04:49:27",
      "status": "acknowledged",
      "responded_at": "2026-12-08 04:49:40"
+    },
+    {
+     "report_id": "1579718162788778116",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "dumb nigga seeking validation like shut the fuck up",
+     "message_id": "1579194524318564556",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579194524318564556",
+     "filed_at": "2026-12-08 06:36:09",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:36:11"
     }
    ]
   },
@@ -16987,12 +17023,12 @@
      "message_id": "1579232646029123655",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579232646029123655",
      "filed_at": "2026-12-08 06:35:03",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:35:04"
     }
    ]
   }
  },
  "count": 72,
- "updated_at": "2026-12-08 06:35:03"
+ "updated_at": "2026-12-08 06:37:17"
 }

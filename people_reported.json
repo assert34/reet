@@ -5561,10 +5561,10 @@
    "display_name": "jaiden",
    "avatar_url": "https://cdn.discordapp.com/avatars/1368671427158343704/7a08c1a2358f5822b0977403eb0fc5ac.png?size=1024",
    "pfp": "assets\\people\\despair63\\pfp.png",
-   "reports": 8,
+   "reports": 9,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:15:35",
-   "last_report": "2026-12-08 04:49:38",
+   "last_report": "2026-12-08 06:29:46",
    "messages": [
     {
      "report_id": "1579184545557909648",
@@ -5661,6 +5661,18 @@
      "filed_at": "2026-12-08 04:49:38",
      "status": "acknowledged",
      "responded_at": "2026-12-08 04:49:40"
+    },
+    {
+     "report_id": "1579716567136997590",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_other_threats",
+     "content": "shitty ass wifi",
+     "message_id": "1579679606049472513",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579679606049472513",
+     "filed_at": "2026-12-08 06:29:46",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:30:18"
     }
    ]
   },
@@ -6307,8 +6319,8 @@
      "message_id": "1579715344224882689",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579715344224882689",
      "filed_at": "2026-12-08 06:26:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-08 06:27:53"
+     "status": "rejected",
+     "responded_at": "2026-12-08 06:29:16"
     },
     {
      "report_id": "1579715947705671733",
@@ -6319,8 +6331,8 @@
      "message_id": "1579715159109410990",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579715159109410990",
      "filed_at": "2026-12-08 06:27:15",
-     "status": "acknowledged",
-     "responded_at": "2026-12-08 06:27:53"
+     "status": "rejected",
+     "responded_at": "2026-12-08 06:29:07"
     }
    ]
   },
@@ -9209,10 +9221,10 @@
    "display_name": "maria",
    "avatar_url": "https://cdn.discordapp.com/avatars/944860355539116063/3bba6a9ae17e4dc88166fb7dc3175b9f.png?size=1024",
    "pfp": "assets\\people\\btclarp9e7nqz0f3e8\\pfp.png",
-   "reports": 50,
+   "reports": 55,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:34:24",
-   "last_report": "2026-12-08 06:28:32",
+   "last_report": "2026-12-08 06:30:09",
    "messages": [
     {
      "report_id": "1579189278339235840",
@@ -9739,8 +9751,8 @@
      "message_id": "1579694070702542849",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579694070702542849",
      "filed_at": "2026-12-08 06:27:24",
-     "status": "acknowledged",
-     "responded_at": "2026-12-08 06:27:52"
+     "status": "rejected",
+     "responded_at": "2026-12-08 06:29:07"
     },
     {
      "report_id": "1579716041888632882",
@@ -9775,8 +9787,8 @@
      "message_id": "1579682775420768287",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579682775420768287",
      "filed_at": "2026-12-08 06:27:53",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:29:07"
     },
     {
      "report_id": "1579716169793933492",
@@ -9787,8 +9799,8 @@
      "message_id": "1579682428186918963",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579682428186918963",
      "filed_at": "2026-12-08 06:28:04",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:29:17"
     },
     {
      "report_id": "1579716218204590144",
@@ -9799,8 +9811,8 @@
      "message_id": "1579682124548542565",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579682124548542565",
      "filed_at": "2026-12-08 06:28:22",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:29:07"
     },
     {
      "report_id": "1579716260046962858",
@@ -9811,8 +9823,68 @@
      "message_id": "1579682011977883871",
      "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579682011977883871",
      "filed_at": "2026-12-08 06:28:32",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:29:07"
+    },
+    {
+     "report_id": "1579716300781920449",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "if u can get a ss of me begging for a nigga on discord dot comm or anywhere else",
+     "message_id": "1579681982894317761",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579681982894317761",
+     "filed_at": "2026-12-08 06:28:43",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:29:07"
+    },
+    {
+     "report_id": "1579716439055802531",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_other_threats",
+     "content": "uve been mad at the world since ami cucked u",
+     "message_id": "1579680836079329431",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579680836079329431",
+     "filed_at": "2026-12-08 06:29:16",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:30:26"
+    },
+    {
+     "report_id": "1579716484450754723",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_other_threats",
+     "content": "u got cucked by ami",
+     "message_id": "1579680800167821475",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579680800167821475",
+     "filed_at": "2026-12-08 06:29:26",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:30:26"
+    },
+    {
+     "report_id": "1579716524753551487",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "look at the way u look nigga",
+     "message_id": "1579680705770688513",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579680705770688513",
+     "filed_at": "2026-12-08 06:29:36",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:30:18"
+    },
+    {
+     "report_id": "1579716696179220523",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "u deadass might be the most awkward nigga in this gc",
+     "message_id": "1579679383151706275",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579679383151706275",
+     "filed_at": "2026-12-08 06:30:09",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:30:25"
     }
    ]
   },
@@ -13397,10 +13469,10 @@
    "display_name": "VŸ",
    "avatar_url": "https://cdn.discordapp.com/avatars/1427090951578583212/2c5ed844211651ed87e7c21639acc4e3.png?size=1024",
    "pfp": "assets\\people\\vampiremurder\\pfp.png",
-   "reports": 7,
+   "reports": 8,
    "status": "acknowledged",
    "first_report": "2026-12-06 20:27:39",
-   "last_report": "2026-12-08 04:45:36",
+   "last_report": "2026-12-08 06:28:54",
    "messages": [
     {
      "report_id": "1579202678435880980",
@@ -13485,6 +13557,18 @@
      "filed_at": "2026-12-08 04:45:36",
      "status": "acknowledged",
      "responded_at": "2026-12-08 04:45:59"
+    },
+    {
+     "report_id": "1579716346134925513",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "threatening_behavior",
+     "content": "Nah, Ami beat him into submission to be her pay pig & made him buy circular patterned socks & he got on his knees, that’s how there is leaks of him.",
+     "message_id": "1579680974059601943",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579680974059601943",
+     "filed_at": "2026-12-08 06:28:54",
+     "status": "acknowledged",
+     "responded_at": "2026-12-08 06:29:08"
     }
    ]
   },
@@ -16541,10 +16625,10 @@
    "display_name": "xin",
    "avatar_url": "https://cdn.discordapp.com/avatars/693906347544019097/f50a001d7fa5e46992bb6fba48c53f5d.png?size=1024",
    "pfp": "assets\\people\\shutupgeek\\pfp.png",
-   "reports": 15,
+   "reports": 16,
    "status": "acknowledged",
    "first_report": "2026-12-08 04:43:01",
-   "last_report": "2026-12-08 04:48:31",
+   "last_report": "2026-12-08 06:30:18",
    "messages": [
     {
      "report_id": "1579689733959979101",
@@ -16725,6 +16809,18 @@
      "filed_at": "2026-12-08 04:48:31",
      "status": "rejected",
      "responded_at": "2026-12-08 04:51:03"
+    },
+    {
+     "report_id": "1579716729980846101",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "This nigga frying me",
+     "message_id": "1579679114288300044",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1579679114288300044",
+     "filed_at": "2026-12-08 06:30:18",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -16754,5 +16850,5 @@
   }
  },
  "count": 72,
- "updated_at": "2026-12-08 06:28:32"
+ "updated_at": "2026-12-08 06:30:37"
 }

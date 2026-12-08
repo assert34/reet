@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-08 06:22:29",
- "count": 5,
+ "updated_at": "2026-12-08 06:26:48",
+ "count": 6,
  "servers": {
   "1466124243799642339": {
    "name": "Heist",
    "icon": "https://cdn.discordapp.com/icons/1466124243799642339/2f747da18795a1cc079460ed8dfd3320.png?size=1024",
-   "member_count": 64134,
+   "member_count": 64135,
    "reports": 0,
    "channels": {
     "1466124245179306107": {
@@ -298,6 +298,39 @@
     "1579172113246458060": {
      "name": "General",
      "type": "voice",
+     "reports": 0
+    }
+   }
+  },
+  "1579714815776002070": {
+   "name": "o's server",
+   "icon": null,
+   "member_count": 1,
+   "reports": 0,
+   "channels": {
+    "1579714816870711348": {
+     "name": "Text channels",
+     "type": "category",
+     "reports": 0
+    },
+    "1579714816870711349": {
+     "name": "Voice channels",
+     "type": "category",
+     "reports": 0
+    },
+    "1579714816870711350": {
+     "name": "general",
+     "type": "text",
+     "reports": 0
+    },
+    "1579714816870711351": {
+     "name": "General",
+     "type": "voice",
+     "reports": 0
+    },
+    "1579714956193173666": {
+     "name": "hi",
+     "type": "text",
      "reports": 0
     }
    }

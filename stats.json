@@ -942,20 +942,20 @@
    "icon": null,
    "reports": 1570,
    "statuses": {
-    "pending": 4,
+    "pending": 0,
     "actioned": 115,
-    "closed": 920,
-    "received": 1452
+    "closed": 923,
+    "received": 1453
    },
    "channels": {
     "1576703718965911642": {
      "name": "Why this random block me",
      "reports": 1567,
      "statuses": {
-      "pending": 4,
+      "pending": 0,
       "actioned": 115,
-      "closed": 917,
-      "received": 1449
+      "closed": 920,
+      "received": 1450
      },
      "reasons": {
       "sub_racist_or_discriminatory_language_or_imagery": 1243,
@@ -12976,8 +12976,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-08 04:48:31",
-   "status": "received",
-   "responded_at": "2026-12-08 04:49:51"
+   "status": "closed",
+   "responded_at": "2026-12-08 04:51:03"
   },
   {
    "id": "1579691129035690014",
@@ -13012,8 +13012,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-08 04:48:49",
-   "status": "received",
-   "responded_at": "2026-12-08 04:49:41"
+   "status": "closed",
+   "responded_at": "2026-12-08 04:50:55"
   },
   {
    "id": "1579691235403235339",
@@ -13048,8 +13048,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-08 04:49:12",
-   "status": "received",
-   "responded_at": "2026-12-08 04:49:41"
+   "status": "closed",
+   "responded_at": "2026-12-08 04:50:54"
   },
   {
    "id": "1579691302495461508",
@@ -13120,8 +13120,8 @@
    "reason": "sub_other_threats",
    "confidence": 0.63,
    "filed_at": "2026-12-08 04:49:54",
-   "status": "pending",
-   "responded_at": null
+   "status": "received",
+   "responded_at": "2026-12-08 04:50:55"
   },
   {
    "id": "1579691506501943546",
@@ -13136,24 +13136,24 @@
    "responded_at": null
   }
  ],
- "messages_analyzed": 219318,
- "violations_found": 8503,
- "reports_queued": 8503,
+ "messages_analyzed": 220700,
+ "violations_found": 8581,
+ "reports_queued": 8581,
  "reports_filed": 5676,
  "reports_failed": 80,
  "last_report_time": "2026-12-08 04:50:03",
  "outcome_actioned": 314,
- "outcome_closed": 2795,
- "outcome_received": 3730,
+ "outcome_closed": 2798,
+ "outcome_received": 3731,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-08 04:50:17",
+ "saved_at": "2026-12-08 05:04:16",
  "summary": {
   "filed": 5676,
   "accepted": 314,
-  "denied": 2795,
+  "denied": 2798,
   "failed": 80,
-  "pending": 2487,
+  "pending": 2484,
   "accept_rate": 5.53,
-  "markdown": "## Reporter\n5,676 filed\n314 accepted · 2,795 denied · 80 failed\n-# 6% accepted"
+  "markdown": "## Reporter\n5,676 filed\n314 accepted · 2,798 denied · 80 failed\n-# 6% accepted"
  }
 }

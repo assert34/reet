@@ -2537,23 +2537,11 @@
    "display_name": "nenas helper",
    "avatar_url": "https://cdn.discordapp.com/avatars/1455949180970336399/4087f27d81e2a3ac74f8624d47d05bda.png?size=1024",
    "pfp": "assets\\people\\needlecalifornia\\pfp.png",
-   "reports": 126,
+   "reports": 127,
    "status": "acknowledged",
    "first_report": "2026-12-06 19:11:12",
-   "last_report": "2026-12-08 07:03:41",
+   "last_report": "2026-12-08 07:05:38",
    "messages": [
-    {
-     "report_id": "1579198389151727840",
-     "server": "DM",
-     "channel": "damn kyra ian know u can throw it back",
-     "reason": "sub_racist_or_discriminatory_language_or_imagery",
-     "content": "i don’t edate niggas who chatpack",
-     "message_id": "1578583154711593084",
-     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578583154711593084",
-     "filed_at": "2026-12-06 20:10:36",
-     "status": "acknowledged",
-     "responded_at": "2026-12-06 20:11:34"
-    },
     {
      "report_id": "1579198445149880392",
      "server": "DM",
@@ -3741,6 +3729,18 @@
      "filed_at": "2026-12-08 07:03:41",
      "status": "acknowledged",
      "responded_at": "2026-12-08 07:03:48"
+    },
+    {
+     "report_id": "1579725623243571314",
+     "server": "DM",
+     "channel": "too far and idk Addison",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga sent 5 msgs at once cuz he’s sad",
+     "message_id": "1578584760643752019",
+     "jump_url": "https://discord.com/channels/@me/1576703718965911642/1578584760643752019",
+     "filed_at": "2026-12-08 07:05:38",
+     "status": "filed",
+     "responded_at": null
     }
    ]
   },
@@ -17198,5 +17198,5 @@
   }
  },
  "count": 72,
- "updated_at": "2026-12-08 07:04:04"
+ "updated_at": "2026-12-08 07:05:47"
 }

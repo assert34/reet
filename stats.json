@@ -13142,18 +13142,18 @@
  "reports_filed": 5676,
  "reports_failed": 80,
  "last_report_time": "2026-12-08 04:50:03",
- "outcome_actioned": 314,
- "outcome_closed": 2798,
- "outcome_received": 3731,
+ "outcome_actioned": 315,
+ "outcome_closed": 2800,
+ "outcome_received": 3732,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-08 06:22:19",
+ "saved_at": "2026-12-08 06:26:39",
  "summary": {
   "filed": 5676,
-  "accepted": 314,
-  "denied": 2798,
+  "accepted": 315,
+  "denied": 2800,
   "failed": 80,
-  "pending": 2484,
-  "accept_rate": 5.53,
-  "markdown": "## Reporter\n5,676 filed\n314 accepted · 2,798 denied · 80 failed\n-# 6% accepted"
+  "pending": 2481,
+  "accept_rate": 5.55,
+  "markdown": "## Reporter\n5,676 filed\n315 accepted · 2,800 denied · 80 failed\n-# 6% accepted"
  }
 }

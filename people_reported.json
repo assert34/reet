@@ -20670,7 +20670,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1569399802196926494/6f4498c9acf3bdb3e9cf74f374d6a061.png?size=1024",
    "pfp": null,
    "reports": 1,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-09 08:49:41",
    "last_report": "2026-12-09 08:49:41",
    "messages": [
@@ -20683,8 +20683,8 @@
      "message_id": "1580114169938706475",
      "jump_url": "https://discord.com/channels/1560628092001591397/1580113922667708538/1580114169938706475",
      "filed_at": "2026-12-09 08:49:41",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:49:54"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:51:11"
     }
    ]
   },
@@ -20719,8 +20719,8 @@
      "message_id": "1570839059910361129",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1570839059910361129",
      "filed_at": "2026-12-09 08:51:01",
-     "status": "filed",
-     "responded_at": null
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:51:11"
     }
    ]
   },
@@ -20729,10 +20729,10 @@
    "display_name": "i",
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/0.png",
    "pfp": null,
-   "reports": 2,
-   "status": "acknowledged",
+   "reports": 3,
+   "status": "rejected",
    "first_report": "2026-12-09 08:50:04",
-   "last_report": "2026-12-09 08:50:18",
+   "last_report": "2026-12-09 08:51:09",
    "messages": [
     {
      "report_id": "1580114290474614896",
@@ -20743,8 +20743,8 @@
      "message_id": "1566581441037471817",
      "jump_url": "https://discord.com/channels/1560628092001591397/1565732714378829855/1566581441037471817",
      "filed_at": "2026-12-09 08:50:04",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:13"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:51:32"
     },
     {
      "report_id": "1580114351019397150",
@@ -20755,8 +20755,20 @@
      "message_id": "1566581200406052925",
      "jump_url": "https://discord.com/channels/1560628092001591397/1565732714378829855/1566581200406052925",
      "filed_at": "2026-12-09 08:50:18",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:22"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:02"
+    },
+    {
+     "report_id": "1580114563662090315",
+     "server": "808",
+     "channel": "annc",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "i declare 1100 the worst clan for getting bullied by a single nigga that wasnt even on pc until i really decided to bully them they were all on wordlists and dupes yet they decided to give up ill continue beating them and i put this on god nobody is stopping me dracok vanishk myak jahk dracok 1100k\nhttps://streamable.com/uarku4",
+     "message_id": "1572896746093412362",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1565732869865742397/1572896746093412362",
+     "filed_at": "2026-12-09 08:51:09",
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:43"
     }
    ]
   },
@@ -20765,10 +20777,10 @@
    "display_name": "sahil",
    "avatar_url": "https://cdn.discordapp.com/avatars/1518406936108994844/f24d7d178c715345c36c7c42a5cacd4a.png?size=1024",
    "pfp": null,
-   "reports": 1,
-   "status": "acknowledged",
+   "reports": 3,
+   "status": "rejected",
    "first_report": "2026-12-09 08:50:22",
-   "last_report": "2026-12-09 08:50:22",
+   "last_report": "2026-12-09 08:51:16",
    "messages": [
     {
      "report_id": "1580114369235255466",
@@ -20779,8 +20791,32 @@
      "message_id": "1565742527212945431",
      "jump_url": "https://discord.com/channels/1560628092001591397/1565732772671131688/1565742527212945431",
      "filed_at": "2026-12-09 08:50:22",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:32"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:51:51"
+    },
+    {
+     "report_id": "1580114578665381898",
+     "server": "808",
+     "channel": "main-chat",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "YASH FINNA HOE EVERY NIGGAS ICL",
+     "message_id": "1580114157255008358",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1580113922667708538/1580114157255008358",
+     "filed_at": "2026-12-09 08:51:12",
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:44"
+    },
+    {
+     "report_id": "1580114596285521931",
+     "server": "808",
+     "channel": "main-chat",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "YASH MY RAGNAROK NIGGA",
+     "message_id": "1580114113789431809",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1580113922667708538/1580114113789431809",
+     "filed_at": "2026-12-09 08:51:16",
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:44"
     }
    ]
   },
@@ -20789,10 +20825,10 @@
    "display_name": "sahil (new acc user at bio)",
    "avatar_url": "https://cdn.discordapp.com/avatars/1551254851084623873/012f6f03832820994e48b858c508f92d.png?size=1024",
    "pfp": null,
-   "reports": 3,
+   "reports": 4,
    "status": "acknowledged",
    "first_report": "2026-12-09 08:50:30",
-   "last_report": "2026-12-09 08:51:05",
+   "last_report": "2026-12-09 08:51:55",
    "messages": [
     {
      "report_id": "1580114401179205863",
@@ -20803,8 +20839,8 @@
      "message_id": "1575557965593714760",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1575557965593714760",
      "filed_at": "2026-12-09 08:50:30",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:32"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:02"
     },
     {
      "report_id": "1580114517008851086",
@@ -20827,8 +20863,20 @@
      "message_id": "1569996671868207144",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1569996671868207144",
      "filed_at": "2026-12-09 08:51:05",
-     "status": "filed",
-     "responded_at": null
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:34"
+    },
+    {
+     "report_id": "1580114757002723520",
+     "server": "808",
+     "channel": "cords",
+     "reason": "sub_other_cybercrime",
+     "content": "warning 🚨 do scan with Claude or DeepSeek if they have token grabber or not",
+     "message_id": "1573865585886892063",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1565732454684426261/1573865585886892063",
+     "filed_at": "2026-12-09 08:51:55",
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:52:02"
     }
    ]
   },
@@ -20838,7 +20886,7 @@
    "avatar_url": "https://cdn.discordapp.com/embed/avatars/1.png",
    "pfp": null,
    "reports": 4,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-09 08:50:38",
    "last_report": "2026-12-09 08:50:54",
    "messages": [
@@ -20851,8 +20899,8 @@
      "message_id": "1575422603617898557",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1575422603617898557",
      "filed_at": "2026-12-09 08:50:38",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:42"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:14"
     },
     {
      "report_id": "1580114467784761415",
@@ -20863,8 +20911,8 @@
      "message_id": "1575422598966415441",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1575422598966415441",
      "filed_at": "2026-12-09 08:50:46",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:51"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:13"
     },
     {
      "report_id": "1580114482376474706",
@@ -20875,8 +20923,8 @@
      "message_id": "1575422594495156347",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1575422594495156347",
      "filed_at": "2026-12-09 08:50:49",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:51"
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:24"
     },
     {
      "report_id": "1580114499732774942",
@@ -20887,12 +20935,144 @@
      "message_id": "1575422555215626281",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569384985033449554/1575422555215626281",
      "filed_at": "2026-12-09 08:50:54",
+     "status": "rejected",
+     "responded_at": "2026-12-09 08:52:23"
+    }
+   ]
+  },
+  "1539747896046387242": {
+   "username": "esexingext",
+   "display_name": "lucifer",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1539747896046387242/852bc6ba4e800189f017d2b18394706c.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-09 08:51:20",
+   "last_report": "2026-12-09 08:51:20",
+   "messages": [
+    {
+     "report_id": "1580114611980599366",
+     "server": "808",
+     "channel": "pressing-camp",
+     "reason": "sub_other_threats",
+     "content": "nga a retard",
+     "message_id": "1579014199886225491",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1577944557814030487/1579014199886225491",
+     "filed_at": "2026-12-09 08:51:20",
      "status": "acknowledged",
-     "responded_at": "2026-12-09 08:51:01"
+     "responded_at": "2026-12-09 08:51:32"
+    }
+   ]
+  },
+  "1560651009385308317": {
+   "username": "lycialwednesday",
+   "display_name": "Social/summrs",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1560651009385308317/c4d664d57324f70a178100db03fd2925.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-09 08:51:29",
+   "last_report": "2026-12-09 08:51:29",
+   "messages": [
+    {
+     "report_id": "1580114645945950391",
+     "server": "808",
+     "channel": "pressing-camp",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "My nigga",
+     "message_id": "1579014137260806255",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1577944557814030487/1579014137260806255",
+     "filed_at": "2026-12-09 08:51:29",
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:51:31"
+    }
+   ]
+  },
+  "323159614310842389": {
+   "username": "chantofvictory",
+   "display_name": "vhz",
+   "avatar_url": "https://cdn.discordapp.com/avatars/323159614310842389/ef15b304350e3e10ad84b006deb02bf7.png?size=1024",
+   "pfp": null,
+   "reports": 2,
+   "status": "acknowledged",
+   "first_report": "2026-12-09 08:51:36",
+   "last_report": "2026-12-09 08:51:44",
+   "messages": [
+    {
+     "report_id": "1580114677332058153",
+     "server": "808",
+     "channel": "pfp-vault",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "no nigga getting my pfps",
+     "message_id": "1565774625487720489",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1565732359666405578/1565774625487720489",
+     "filed_at": "2026-12-09 08:51:36",
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:51:42"
+    },
+    {
+     "report_id": "1580114711402389504",
+     "server": "808",
+     "channel": "pfp-vault",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "nigga take my shit off there LMFAOO",
+     "message_id": "1565774609930920067",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1565732359666405578/1565774609930920067",
+     "filed_at": "2026-12-09 08:51:44",
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:51:52"
+    }
+   ]
+  },
+  "1430268843640619069": {
+   "username": "egoisticpersonality",
+   "display_name": "Lenox",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1430268843640619069/516b7d236333ba9e66d542c5a164e327.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-09 08:51:47",
+   "last_report": "2026-12-09 08:51:47",
+   "messages": [
+    {
+     "report_id": "1580114724949856287",
+     "server": "808",
+     "channel": "general",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "both niggas ignoring me",
+     "message_id": "1579577393075720356",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1575188663464235170/1579577393075720356",
+     "filed_at": "2026-12-09 08:51:47",
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:51:51"
+    }
+   ]
+  },
+  "1570097315631599756": {
+   "username": "x_kalr",
+   "display_name": "soul",
+   "avatar_url": "https://cdn.discordapp.com/avatars/1570097315631599756/df77a4eb00bd233e93f12b6695595553.png?size=1024",
+   "pfp": null,
+   "reports": 1,
+   "status": "acknowledged",
+   "first_report": "2026-12-09 08:51:59",
+   "last_report": "2026-12-09 08:51:59",
+   "messages": [
+    {
+     "report_id": "1580114772601602093",
+     "server": "808",
+     "channel": "clips",
+     "reason": "sub_racist_or_discriminatory_language_or_imagery",
+     "content": "voidtalker is the only trash nigga i met",
+     "message_id": "1579571745785118821",
+     "jump_url": "https://discord.com/channels/1560628092001591397/1565732280394195004/1579571745785118821",
+     "filed_at": "2026-12-09 08:51:59",
+     "status": "acknowledged",
+     "responded_at": "2026-12-09 08:52:02"
     }
    ]
   }
  },
- "count": 85,
- "updated_at": "2026-12-09 08:51:07"
+ "count": 90,
+ "updated_at": "2026-12-09 08:52:53"
 }

@@ -1163,8 +1163,8 @@
    "reports": 244,
    "statuses": {
     "pending": 0,
-    "actioned": 0,
-    "closed": 89,
+    "actioned": 1,
+    "closed": 91,
     "received": 189
    },
    "channels": {
@@ -1173,8 +1173,8 @@
      "reports": 244,
      "statuses": {
       "pending": 0,
-      "actioned": 0,
-      "closed": 89,
+      "actioned": 1,
+      "closed": 91,
       "received": 189
      },
      "reasons": {
@@ -1189,6 +1189,42 @@
   "1578522406962725215": {
    "name": "SilentPixel7636's server",
    "icon": "assets\\silentpixel7636_s_server\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "953439572992339968": {
+   "name": "Stars",
+   "icon": "assets\\stars\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1559322470496997389": {
+   "name": "Archive",
+   "icon": "assets\\archive\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1576639983178088611": {
+   "name": "ningning11's server",
+   "icon": "assets\\ningning11_s_server\\pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -13113,8 +13149,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-09 02:09:44",
-   "status": "received",
-   "responded_at": "2026-12-09 02:10:45"
+   "status": "actioned",
+   "responded_at": "2026-12-09 08:30:04"
   },
   {
    "id": "1580013563362414723",
@@ -13125,8 +13161,8 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-09 02:09:49",
-   "status": "received",
-   "responded_at": "2026-12-09 02:10:45"
+   "status": "closed",
+   "responded_at": "2026-12-09 08:30:03"
   },
   {
    "id": "1580013609835036694",
@@ -13197,28 +13233,28 @@
    "reason": "sub_racist_or_discriminatory_language_or_imagery",
    "confidence": 0.88,
    "filed_at": "2026-12-09 02:11:27",
-   "status": "received",
-   "responded_at": "2026-12-09 02:17:51"
+   "status": "closed",
+   "responded_at": "2026-12-09 08:30:03"
   }
  ],
- "messages_analyzed": 252240,
- "violations_found": 10991,
- "reports_queued": 10991,
+ "messages_analyzed": 252286,
+ "violations_found": 10992,
+ "reports_queued": 10992,
  "reports_filed": 6339,
  "reports_failed": 84,
  "last_report_time": "2026-12-09 02:11:27",
- "outcome_actioned": 328,
- "outcome_closed": 3092,
+ "outcome_actioned": 329,
+ "outcome_closed": 3094,
  "outcome_received": 4548,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-09 03:29:14",
+ "saved_at": "2026-12-09 08:47:18",
  "summary": {
   "filed": 6339,
-  "accepted": 328,
-  "denied": 3092,
+  "accepted": 329,
+  "denied": 3094,
   "failed": 84,
-  "pending": 2835,
-  "accept_rate": 5.17,
-  "markdown": "## Reporter\n6,339 filed\n328 accepted · 3,092 denied · 84 failed\n-# 5% accepted"
+  "pending": 2832,
+  "accept_rate": 5.19,
+  "markdown": "## Reporter\n6,339 filed\n329 accepted · 3,094 denied · 84 failed\n-# 5% accepted"
  }
 }

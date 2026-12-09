@@ -1241,7 +1241,7 @@
    "statuses": {
     "pending": 0,
     "actioned": 0,
-    "closed": 23,
+    "closed": 24,
     "received": 24
    },
    "channels": {
@@ -1265,7 +1265,7 @@
      "statuses": {
       "pending": 0,
       "actioned": 0,
-      "closed": 0,
+      "closed": 1,
       "received": 1
      },
      "reasons": {
@@ -13139,8 +13139,8 @@
    "reason": "sub_other_cybercrime",
    "confidence": 0.78,
    "filed_at": "2026-12-09 08:49:57",
-   "status": "received",
-   "responded_at": "2026-12-09 08:50:03"
+   "status": "closed",
+   "responded_at": "2026-12-09 09:11:30"
   },
   {
    "id": "1580114290474614896",
@@ -13414,17 +13414,17 @@
  "reports_failed": 84,
  "last_report_time": "2026-12-09 08:57:32",
  "outcome_actioned": 329,
- "outcome_closed": 3126,
+ "outcome_closed": 3127,
  "outcome_received": 4585,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-09 09:10:47",
+ "saved_at": "2026-12-09 09:12:31",
  "summary": {
   "filed": 6376,
   "accepted": 329,
-  "denied": 3126,
+  "denied": 3127,
   "failed": 84,
-  "pending": 2837,
+  "pending": 2836,
   "accept_rate": 5.16,
-  "markdown": "## Reporter\n6,376 filed\n329 accepted · 3,126 denied · 84 failed\n-# 5% accepted"
+  "markdown": "## Reporter\n6,376 filed\n329 accepted · 3,127 denied · 84 failed\n-# 5% accepted"
  }
 }

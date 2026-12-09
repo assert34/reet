@@ -322,8 +322,8 @@
    }
   },
   "1565841598405939303": {
-   "name": "/ways 1k",
-   "icon": "assets\\ways_1k\\pfp.png",
+   "name": "/ways 💤",
+   "icon": "assets\\ways\\pfp.png",
    "reports": 26,
    "statuses": {
     "pending": 0,
@@ -992,8 +992,8 @@
    }
   },
   "1527925090661175316": {
-   "name": "oh",
-   "icon": "assets\\oh\\pfp.png",
+   "name": "egos",
+   "icon": "assets\\egos\\pfp.png",
    "reports": 3,
    "statuses": {
     "pending": 0,
@@ -1022,7 +1022,7 @@
   },
   "1337095566550896663": {
    "name": "Der Hood Entertainment",
-   "icon": "assets/der_hood_entertainment/pfp.png",
+   "icon": "assets\\der_hood_entertainment\\pfp.png",
    "reports": 110,
    "statuses": {
     "pending": 0,
@@ -1056,7 +1056,7 @@
   },
   "1574897410688294914": {
    "name": "stab part 2",
-   "icon": "assets/stab_part_2/pfp.png",
+   "icon": "assets\\stab_part_2\\pfp.png",
    "reports": 15,
    "statuses": {
     "pending": 0,
@@ -1225,6 +1225,18 @@
   "1576639983178088611": {
    "name": "ningning11's server",
    "icon": "assets\\ningning11_s_server\\pfp.png",
+   "reports": 0,
+   "statuses": {
+    "pending": 0,
+    "actioned": 0,
+    "closed": 0,
+    "received": 0
+   },
+   "channels": {}
+  },
+  "1560628092001591397": {
+   "name": "808",
+   "icon": "assets\\808\\pfp.png",
    "reports": 0,
    "statuses": {
     "pending": 0,
@@ -13247,7 +13259,7 @@
  "outcome_closed": 3094,
  "outcome_received": 4548,
  "first_seen": 1796465508.2318876,
- "saved_at": "2026-12-09 08:47:18",
+ "saved_at": "2026-12-09 08:49:23",
  "summary": {
   "filed": 6339,
   "accepted": 329,

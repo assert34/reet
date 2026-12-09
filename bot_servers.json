@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 09:04:01",
+ "updated_at": "2026-12-09 09:05:48",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -1015,13 +1015,18 @@
      "name": "___hidden___",
      "type": "text",
      "reports": 0
+    },
+    "1580117982158389308": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
     }
    }
   },
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41471,
+   "member_count": 41470,
    "reports": 810,
    "channels": {
     "1391711444860407929": {
@@ -2204,7 +2209,7 @@
   "1563563840619286610": {
    "name": "/strongest",
    "icon": "https://cdn.discordapp.com/icons/1563563840619286610/e897c7aade7ffeb04adb618215bb0dff.png?size=1024",
-   "member_count": 1391,
+   "member_count": 1392,
    "reports": 26,
    "channels": {
     "1579866029889163374": {
@@ -2460,6 +2465,11 @@
     "1572136878554091592": {
      "name": "$",
      "type": "category",
+     "reports": 0
+    },
+    "1580117918606168084": {
+     "name": "trick's room",
+     "type": "voice",
      "reports": 0
     }
    }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 08:49:33",
+ "updated_at": "2026-12-09 08:51:13",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -1005,6 +1005,11 @@
      "name": "📊 // GAME STATS",
      "type": "category",
      "reports": 0
+    },
+    "1580114520175550504": {
+     "name": "___hidden___",
+     "type": "text",
+     "reports": 0
     }
    }
   },
@@ -1691,7 +1696,7 @@
    "name": "808",
    "icon": "https://cdn.discordapp.com/icons/1560628092001591397/e18ce03754e752854e335d241ea4ae2b.png?size=1024",
    "member_count": 164,
-   "reports": 0,
+   "reports": 15,
    "channels": {
     "1579698072014028860": {
      "name": "guidelines",
@@ -1751,12 +1756,12 @@
     "1569339393930428537": {
      "name": "tools",
      "type": "text",
-     "reports": 0
+     "reports": 1
     },
     "1565732869865742397": {
      "name": "annc",
      "type": "text",
-     "reports": 0
+     "reports": 1
     },
     "1566667641110921332": {
      "name": "birthday-beating",
@@ -1816,7 +1821,7 @@
     "1565732772671131688": {
      "name": "clan-rules",
      "type": "text",
-     "reports": 0
+     "reports": 1
     },
     "1570379293148713000": {
      "name": "contact",
@@ -1831,7 +1836,7 @@
     "1565732714378829855": {
      "name": "hall-of-shame",
      "type": "text",
-     "reports": 0
+     "reports": 2
     },
     "1560628092538724372": {
      "name": "Text Channels",
@@ -1841,12 +1846,12 @@
     "1580113922667708538": {
      "name": "main-chat",
      "type": "text",
-     "reports": 0
+     "reports": 2
     },
     "1569384985033449554": {
      "name": "psa",
      "type": "text",
-     "reports": 0
+     "reports": 8
     },
     "1571449051617173515": {
      "name": "rosters",

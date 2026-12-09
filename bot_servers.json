@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 08:47:31",
+ "updated_at": "2026-12-09 08:49:33",
  "count": 16,
  "servers": {
   "1265805611908730931": {
@@ -1011,7 +1011,7 @@
   "1391707789830918154": {
    "name": "Hood Customs",
    "icon": "https://cdn.discordapp.com/icons/1391707789830918154/a_733f2eab75b2b22ad36bb21480f23de7.gif?size=1024",
-   "member_count": 41475,
+   "member_count": 41474,
    "reports": 810,
    "channels": {
     "1391711444860407929": {
@@ -1838,6 +1838,11 @@
      "type": "category",
      "reports": 0
     },
+    "1580113922667708538": {
+     "name": "main-chat",
+     "type": "text",
+     "reports": 0
+    },
     "1569384985033449554": {
      "name": "psa",
      "type": "text",
@@ -1861,11 +1866,6 @@
     "1565732150135750798": {
      "name": "clips",
      "type": "category",
-     "reports": 0
-    },
-    "1577944589418106921": {
-     "name": "main-chat",
-     "type": "text",
      "reports": 0
     },
     "1575188663464235170": {

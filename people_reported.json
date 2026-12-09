@@ -20694,7 +20694,7 @@
    "avatar_url": "https://cdn.discordapp.com/avatars/1548421024117293207/790f6e4e061256c6197fc138e5decd95.png?size=1024",
    "pfp": "assets\\people\\yx7_082\\pfp.png",
    "reports": 2,
-   "status": "acknowledged",
+   "status": "rejected",
    "first_report": "2026-12-09 08:49:57",
    "last_report": "2026-12-09 08:51:01",
    "messages": [
@@ -20707,8 +20707,8 @@
      "message_id": "1569340876566691933",
      "jump_url": "https://discord.com/channels/1560628092001591397/1569339393930428537/1569340876566691933",
      "filed_at": "2026-12-09 08:49:57",
-     "status": "acknowledged",
-     "responded_at": "2026-12-09 08:50:03"
+     "status": "rejected",
+     "responded_at": "2026-12-09 09:11:30"
     },
     {
      "report_id": "1580114532632764489",
@@ -21098,5 +21098,5 @@
   }
  },
  "count": 91,
- "updated_at": "2026-12-09 09:10:53"
+ "updated_at": "2026-12-09 09:12:36"
 }
